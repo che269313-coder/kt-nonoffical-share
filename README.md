@@ -58,7 +58,7 @@ docs/
 ## 来源与图片生成
 
 - **立绘**：`IMP-AOD`、`IMP-DKK` 两队由 AI 生成（Codex `image_gen`，提示词见 `tools/gen-kt-portraits-codex.mjs`）；其余队伍由官方 Datacards PDF 提取。
-- **2.5D 棋子贴片**：`IMP-AOD`、`IMP-DKK` 由 AI 生成（45° 斜俯视、纯白底、Flood-Fill 抠底，脚本与提示词见 `tools/gen-kt-minis-25d-codex.mjs`）；其余队伍由官方图集裁切抠图。
+- **2.5D 棋子贴片**：`IMP-AOD`、`IMP-DKK` 由 AI 生成（脚本提示词写的是 45° 斜俯视，纯白底 + Flood-Fill 抠底，见 `tools/gen-kt-minis-25d-codex.mjs`）；其余队伍由官方图集裁切抠图。注意当前 2.5D 沙盘的标准默认视角是 **58°**（水平面算，正上方算 32°），补图时建议按 58° 写，详见 `tools/README.md`。
 - **地形 / 战斗垫 / 装备 / 大厅背景**：2.5D 桌面用图，AI 生成（暂无留存的提示词脚本）。
 - 文字、规则名与规则原文版权属于 Games Workshop；本仓库的中文词条与数据整理为非官方同人翻译/整理。
 

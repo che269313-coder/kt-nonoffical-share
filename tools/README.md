@@ -26,9 +26,16 @@ blue plasma pistol, normal upright 3/4 heroic bust angle, smoky gothic ruins
 
 ## 2. 2.5D 棋子贴片 `gen-kt-minis-25d-codex.mjs`
 
+> **角度备注（重要）**：脚本注释和提示词里写的是 `HIGH 45-DEGREE`（42–48°），主项目 `sand3d.ts` 的底盘透视校准也是 `k = 0.72`（≈45°）；
+> 但当前 2.5D 沙盘的标准默认视角是 **58°**（`usePresentation.ts` 的 `tiltDeg: 32`，`MapSettings.vue` 标注「58° · 标准 2.5D」，`PLAYER_ACCEPTANCE.md` 写「默认斜视从水平面算约 58°、从正上方算约 32°」）。
+> 也就是说现有 `IMP-AOD`/`IMP-DKK` 的 AI 贴图是按 45° 出的，和 58° 默认桌面并不完全对齐。给缺的 42 队补图时建议把提示词里的
+> `HIGH 45-DEGREE ISOMETRIC TOP-DOWN TABLETOP VIEW (looking down at ~42-48 degrees from above...)` 改成
+> `HIGH ~58-DEGREE ELEVATION TOP-DOWN TABLETOP VIEW (camera ~58 degrees above the horizon / ~32 degrees off vertical, the round base reads as a clear ellipse under the model...)`，
+> 并把 `sand3d.ts` 里的 `k` 从 0.72 改到约 `sin(58°) ≈ 0.85` 重新校准底盘椭圆；3D 战桌视图（`table3d.ts`）默认 pitch 是 `0.74 rad ≈ 42.4°`，不受影响。
+
 - 目标：**1:1，1024×1024 出图 → 512×512 RGBA WebP q88**，Flood-Fill 抠纯白底（luma≥228、chroma≤26），2px 羽化 + 白色去污染，底部 488px 处居中贴底
 - 每个干员一条 `desc` + 一条 `base`（底盘尺寸）
-- 统一镜头/风格要求原文：
+- 统一镜头/风格要求原文（脚本里的 45° 版，补图时按上面的备注改角度）：
 
 ```
 - Camera Angle: HIGH 45-DEGREE ISOMETRIC TOP-DOWN TABLETOP VIEW (looking down at ~42-48
