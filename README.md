@@ -13,8 +13,8 @@
 
 ```
 art/
-├─ portraits/      干员立绘 72 张（4:3 webp，1024×768）
-├─ miniatures/     2.5D 桌面用棋子贴片 72 张（1:1 webp，512×512，透明底）
+├─ portraits/      干员立绘 499 张（webp，透明底，官方数据卡插画）—— 50 队全覆盖
+├─ miniatures/     2.5D 桌面用棋子贴片 72 张（1:1 webp，512×512，透明底）—— 仅 8 队
 ├─ terrain/        地形贴图 14 张
 ├─ mats/           战斗垫 4 张
 ├─ equipment/      装备图标 13 张
@@ -32,16 +32,20 @@ data/
 tools/
 ├─ gen-kt-portraits-codex.mjs   立绘批量生成脚本（含完整提示词）
 ├─ gen-kt-minis-25d-codex.mjs   2.5D 棋子贴片批量生成脚本（含完整提示词）
+├─ extract-portraits.mjs        从官方 06_人物立绘 PNG 补齐缺失立绘为 webp
+├─ build-coverage.mjs           生成 docs/coverage.md
 └─ README.md                    提示词与出图规范说明
 docs/
-└─ coverage.md                   美术覆盖情况（已有 / 缺失）
+├─ coverage.md                   美术覆盖情况（立绘 / 贴片，按队）
+└─ prompts-imp-aod.md            死亡天使 AI 提示词逐人清单
 ```
 
 ## 美术覆盖
 
-- 已有美术：**8 支队伍 / 72 名干员 / 144 张图**（立绘 + 棋子贴片一一对应）
-  `IMP-AOD` `IMP-DKK` `IMP-KAS` `CHAOS-PM` `TAU-SB` `AEL-MND` `VOT-HKS` `ORK-KOM`
-- 仍缺美术：**42 支队伍**，完整清单见 [docs/coverage.md](docs/coverage.md)
+- **立绘** `art/portraits/`：**499 / 507 个干员，50 / 50 队全覆盖**。唯一缺口是 8 个官方没有单独立绘的干员
+  （`CHAOS-GPI-CM` `CHAOS-WC-SOT` `CHAOS-WC-SOW` `IMP-INQ-INQ24-TS` `IMP-NOV-PUR` `IMP-SANC-MIR` `NEC-CAN-WAR` `TAU-FSKB-STK`）。
+- **2.5D 棋子贴片** `art/miniatures/`：**72 / 507 个干员，仅 8 队**（`IMP-AOD` `IMP-DKK` `IMP-KAS` `CHAOS-PM` `TAU-SB` `AEL-MND` `VOT-HKS` `ORK-KOM`），其余 42 队 / 435 个干员位待补。
+- 完整按队明细见 [docs/coverage.md](docs/coverage.md)
 
 命名规则（与原项目一致，勿改）：
 
@@ -57,8 +61,8 @@ docs/
 
 ## 来源与图片生成
 
-- **立绘**：`IMP-AOD`、`IMP-DKK` 两队由 AI 生成（Codex `image_gen`，提示词见 `tools/gen-kt-portraits-codex.mjs`）；其余队伍由官方 Datacards PDF 提取。
-- **2.5D 棋子贴片**：`IMP-AOD`、`IMP-DKK` 由 AI 生成（脚本提示词写的是 45° 斜俯视，纯白底 + Flood-Fill 抠底，见 `tools/gen-kt-minis-25d-codex.mjs`）；其余队伍由官方图集裁切抠图。注意当前 2.5D 沙盘的标准默认视角是 **58°**（水平面算，正上方算 32°），补图时建议按 58° 写，详见 `tools/README.md`。
+- **立绘**：全部为官方数据卡插画的抠图（`06_人物立绘`），或官方涂装实拍（`IMP-AOD`/`IMP-DKK` 的 72 张旧图里部分是 `07_涂装模型实拍`）。此前用 AI 生成过的 21 张立绘（AOD 9 + DKK 12）已被官方图覆盖，现仓库里不再有 AI 立绘；提示词仍保留在 `tools/gen-kt-portraits-codex.mjs`。
+- **2.5D 棋子贴片**：`IMP-AOD`、`IMP-DKK` 共 21 张为 AI 生成（脚本提示词写 45° 斜俯视，纯白底 + Flood-Fill 抠底，见 `tools/gen-kt-minis-25d-codex.mjs`）；其余 6 队 51 张由官方图集裁切抠图。注意当前 2.5D 沙盘的标准默认视角是 **58°**（水平面算，正上方算 32°），补图时建议按 58° 写，详见 `tools/README.md`。
 - **地形 / 战斗垫 / 装备 / 大厅背景**：2.5D 桌面用图，AI 生成（暂无留存的提示词脚本）。
 - 文字、规则名与规则原文版权属于 Games Workshop；本仓库的中文词条与数据整理为非官方同人翻译/整理。
 

@@ -69,3 +69,18 @@ base: 40mm dark grey rocky rubble round miniature base
 - 输出文件名 = 干员 ID 小写，`<id>.webp`，例如 `imp-aod-cpt.webp`
 - 主项目 `scripts/team-art.mjs` 的校验要求：宽高均 ≥100px；`miniatures` 必须有透明通道（alpha 最小 ≤5、最大 ≥248）；同队内立绘/棋子不得出现重复哈希
 - 其它 6 队（`IMP-KAS` `CHAOS-PM` `TAU-SB` `AEL-MND` `VOT-HKS` `ORK-KOM`）不是 AI 出的，是从官方 Datacards PDF（立绘）和整版图集 PNG（棋子抠图）提取的
+
+## 4. 立绘补齐 `extract-portraits.mjs`
+
+把官方语料 `杀戮小队规则资料/06_人物立绘/<NN_队名>/<NN_干员>.png` 转成 `art/portraits/<干员ID小写>.webp`（只补缺失，不覆盖已有文件）。
+
+```bash
+node tools/extract-portraits.mjs --dry        # 只打印映射与缺口
+SHARP_MODULE="C:/Users/che26/Desktop/killTeam/node_modules/sharp/dist/index.cjs" \
+  node tools/extract-portraits.mjs            # 真正转换（默认 quality 90，保留原尺寸/透明通道）
+```
+
+- 语料路径可用环境变量 `KT_WB_ROOT` 覆盖（默认 `C:/Users/che26/WorkBuddy/2026-12-25-21-28-37`）
+- 映射优先级：英文名 → 中文名 → 数据库 `opTypeId` → 剩余按顺序；`IMP-INB` / `IMP-SPEC` 整队按顺序对位，`IMP-INQ` 手工表 + 同盟干员借用所属队伍立绘（DKK24→死亡军团、KAS24→卡舍津、AES24→强征小队、INB24→帝国海军）
+- 结果：507 个干员里 499 个有立绘；8 个在官方语料中本身没有独立立绘（见 `docs/coverage.md`）
+- `build-coverage.mjs`：重新统计并写出 `docs/coverage.md`
