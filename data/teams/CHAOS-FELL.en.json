@@ -1,0 +1,1063 @@
+{
+  "killteamId": "CHAOS-FELL",
+  "factionId": "CHAOS",
+  "nameEn": "Fellgor Ravagers",
+  "version": "August '26",
+  "season": "Gallowdark",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A FELLGOR RAVAGERS kill team is composed of:\n\n- 1 FELLGOR RAVAGER IRONHORN operative with one of the following options:\n  - Corrupted pistol; corrupted chainsword\n  - Plasma pistol; bludgeon\n- 9 FELLGOR RAVAGER operatives selected from the following list:\n  - DEATHKNELL\n  - FLUXBRAY\n  - GNARLSCAR\n  - GOREHORN\n  - HERD-GOAD\n  - MANGLER\n  - SHAMAN\n  - TOXHORN\n  - VANDAL\n  - WARRIOR with one of the following options:\n    - Autopistol; bludgeon\n    - Autopistol; cleaver\n\nOther than WARRIOR operatives, your kill team can only include each operative on this list once.",
+  "operatives": [
+    {
+      "id": "CHAOS-FELL-IH",
+      "nameEn": "Fellgor Ironhorn",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 11,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "LEADER",
+        "IRONHORN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 65.0,
+        "silhouetteWidthMm": 37.3,
+        "headHeightMm": 55.25,
+        "torsoRadiusMm": 13.43,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-IH-CP-0",
+          "weaponId": "CHAOS-FELL-IH-CP",
+          "nameEn": "Corrupted Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-IH-PP-0",
+          "weaponId": "CHAOS-FELL-IH-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-IH-PP-1",
+          "weaponId": "CHAOS-FELL-IH-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-IH-BL-0",
+          "weaponId": "CHAOS-FELL-IH-BL",
+          "nameEn": "Bludgeon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-IH-CC-0",
+          "weaponId": "CHAOS-FELL-IH-CC",
+          "nameEn": "Corrupted Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-IH-A-CTA",
+          "nameEn": "Call The Attack",
+          "textEn": "**STRATEGIC GAMBIT** if this operative doesn't have one of your Frenzy tokens. Select one friendly FELLGOR RAVAGER operative visible to and within 6\" of this operative.\nThat selected operative, and each other friendly FELLGOR RAVAGER operative visible to and within 2\" of it, can immediately perform a free Dash action in an order of your choice.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-DK",
+      "nameEn": "Fellgor Deathknell",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "DEATHKNELL"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 48.9,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 41.56,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-DK-AP-0",
+          "weaponId": "CHAOS-FELL-DK-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-DK-BL-0",
+          "weaponId": "CHAOS-FELL-DK-BL",
+          "nameEn": "Bludgeon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-DK-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "This operative isn't affected by the marker control bullet point of the Frenzy faction rule. Whenever determining control of a marker, treat this\noperative's APL stat as 1 higher. Note this isn't a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-DK-A-WG",
+          "nameEn": "War Gong",
+          "textEn": "Whenever an attack dice would inflict Critical Dmg on a friendly FELLGOR RAVAGER operative within 3\" of this operative, if this operative doesn't have one of your Frenzy tokens, you can choose for that attack dice to inflict Normal Dmg instead.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-DK-GK",
+          "nameEn": "Gong Knell",
+          "textEn": "Until the start of this operative's next activation or until this operative is incapacitated (whichever comes first), whenever an operative is shooting this operative, improve this operative's Save stat by 1.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-FB",
+      "nameEn": "Fellgor Fluxbray",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "FLUXBRAY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 48.3,
+        "silhouetteWidthMm": 42.0,
+        "headHeightMm": 41.05,
+        "torsoRadiusMm": 15.12,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-FB-3C-0",
+          "weaponId": "CHAOS-FELL-FB-3C",
+          "nameEn": "Triple Cleavers",
+          "profileNameEn": "Offensive",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-FB-A-BW",
+          "nameEn": "Blade Whirl",
+          "textEn": "Whenever this operative is fighting or retaliating, if it doesn't have one of your Frenzy tokens, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-FB-CF",
+          "nameEn": "Cleaver Flurry",
+          "textEn": "Perform a free Reposition action with this operative. During that action, it can move an additional 2\", and can move within control range of enemy operatives (it cannot begin or end the move there).\nInflict D3+1 damage on each enemy operative it moved within control range of (roll separately for each after it's moved, in the order it moved within control range of them).\nThis operative cannot perform this action while it has a Conceal order.",
+          "apCost": 2
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-GS",
+      "nameEn": "Fellgor Gnarlscar",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "GNARLSCAR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.1,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 39.19,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-GS-AP-0",
+          "weaponId": "CHAOS-FELL-GS-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-GS-BF-0",
+          "weaponId": "CHAOS-FELL-GS-BF",
+          "nameEn": "Bionic Fist",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-GS-A-SAG",
+          "nameEn": "Sagacious",
+          "textEn": "At the end of this operative's activation, you can change its order.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-GS-UCA",
+          "nameEn": "Uncompromising Attack",
+          "textEn": "Perform a free Fight action with this operative, then perform a free Shoot action with this operative (or vice versa).\nThis operative can perform that Shoot action while within control range of an enemy operative, but if it does, it can and must target an enemy operative within its control range\n(even if other friendly operatives are within that enemy operative's control range). You can only select an autopistol for that Shoot action.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-GH",
+      "nameEn": "Fellgor Gorehorn",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "GOREHORN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.4,
+        "silhouetteWidthMm": 53.0,
+        "headHeightMm": 36.04,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-GH-AP-0",
+          "weaponId": "CHAOS-FELL-GH-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-GH-SC-0",
+          "weaponId": "CHAOS-FELL-GH-SC",
+          "nameEn": "Skullcleaver",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-CHAOS-FELL-HEADTAKER"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-GH-A-CHP",
+          "nameEn": "Champion",
+          "textEn": "This operative can perform two Fight actions during its activation.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-HG",
+      "nameEn": "Fellgor Herd-Goad",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "HERD-GOAD"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 49.1,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 41.73,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-HG-AP-0",
+          "weaponId": "CHAOS-FELL-HG-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-HG-CWR-0",
+          "weaponId": "CHAOS-FELL-HG-CWR",
+          "nameEn": "Crackthorn Whip",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-HG-CWM-0",
+          "weaponId": "CHAOS-FELL-HG-CWM",
+          "nameEn": "Crackthorn Whip",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-HG-A-WC",
+          "nameEn": "Whip Control",
+          "textEn": "Whenever an enemy operative is visible to and within 3\" of this operative, if this operative isn't within control range of any other enemy operatives:\n\n- Subtract 1 from the Atk stat of that enemy operative's melee weapons (to a minimum of 1).\n- Your opponent must spend 1 additional AP for that enemy operative to perform the Fall Back action.\n",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-HG-IF",
+          "nameEn": "Incite Fury",
+          "textEn": "Select one other friendly FELLGOR RAVAGER operative (excluding SHAMAN and IRONHORN) visible to and within 3\" of this operative.\nUntil the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-MNG",
+      "nameEn": "Fellgor Mangler",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "MANGLER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 41.5,
+        "silhouetteWidthMm": 35.4,
+        "headHeightMm": 35.27,
+        "torsoRadiusMm": 12.74,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-MNG-VC-0",
+          "weaponId": "CHAOS-FELL-MNG-VC",
+          "nameEn": "Vicious Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-CHAOS-FELL-TACTUAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-MNG-A-BSK",
+          "nameEn": "Berserker",
+          "textEn": "This operative cannot perform the Shoot action (other than Guard, but cannot then perform a free Shoot action during the interruption).\nYou must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Operate Hatch).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-MNG-A-SAV",
+          "nameEn": "Savage",
+          "textEn": "The first time this operative performs the Fight action during each of its activations, if it isn't incapacitated, it can immediately perform a free Fight action afterwards\n(you don't have to select the same enemy operative to fight against).\nThis takes precedence over action restrictions, and you cannot use the Ruthless Rampage firefight ploy between those two Fight actions.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-SHA",
+      "nameEn": "Fellgor Shaman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "SHAMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.1,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 46.84,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-SHA-AP-0",
+          "weaponId": "CHAOS-FELL-SHA-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-SHA-TC-0",
+          "weaponId": "CHAOS-FELL-SHA-TC",
+          "nameEn": "Tech-Curse",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 1,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SEEK",
+              "param": "Light"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-SHA-BS-0",
+          "weaponId": "CHAOS-FELL-SHA-BS",
+          "nameEn": "Braystave",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-SHA-ARJ",
+          "nameEn": "Apoplectic Rejuvenation",
+          "textEn": "Select one friendly FELLGOR RAVAGER operative that doesn't have one of your Frenzy tokens and is visible to and within 6\" of this operative.\nThat friendly operative regains 2D3 lost wounds; if that operative has incapacitated an enemy operative while fighting or retaliating during the battle,\nit regains 6 lost wounds instead.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "CHAOS-FELL-SHA-MOD",
+          "nameEn": "Mantle Of Darkness",
+          "textEn": "**PSYCHIC**\r Until the start of this operative's next activation or until it's incapacitated (whichever comes first), whenever a friendly FELLGOR RAVAGER operative is within 3\" of this operative,\r has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-TOX",
+      "nameEn": "Fellgor Toxhorn",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "TOXHORN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.4,
+        "silhouetteWidthMm": 48.9,
+        "headHeightMm": 40.29,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-TOX-AP-0",
+          "weaponId": "CHAOS-FELL-TOX-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-TOX-CL-0",
+          "weaponId": "CHAOS-FELL-TOX-CL",
+          "nameEn": "Cleaver",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-TOX-A-PB",
+          "nameEn": "Pox Bomb",
+          "textEn": "This operative can use stun grenades (see universal equipment).  \n\nDoing so doesn't count towards any limited uses you have (i.e. if you also select that grenade from equipment for other operatives).\nWhenever an enemy operative takes a stun test as a result of this operative performing the Stun Grenade action, if the result is a 3+, also inflict damage on that enemy operative equal to the D6 result halved (rounding up).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-FELL-TOX-A-TB",
+          "nameEn": "Toxic Blessings",
+          "textEn": "You can ignore any changes to this operative's APL stat and it's not affected by enemy operatives' Shock weapon rule. Whenever an attack dice inflicts Normal Dmg of 3 or more on this operative, roll one D6:\non a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-VND",
+      "nameEn": "Fellgor Vandal",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "VANDAL"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.7,
+        "silhouetteWidthMm": 34.9,
+        "headHeightMm": 38.0,
+        "torsoRadiusMm": 12.56,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-VND-MC-0",
+          "weaponId": "CHAOS-FELL-VND-MC",
+          "nameEn": "Mancrusher",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-CHAOS-FELL-VICIOUS"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-VND-SB",
+          "nameEn": "Sweeping Blow",
+          "textEn": "Inflict D3+1 damage on each other operative visible to and within 2\" of this operative.\nThis operative cannot perform this action while it has a Conceal order.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-FELL-WAR",
+      "nameEn": "Fellgor Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "FELLGOR RAVAGER",
+        "CHAOS",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 62.1,
+        "silhouetteWidthMm": 39.8,
+        "headHeightMm": 52.78,
+        "torsoRadiusMm": 14.33,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-FELL-WAR-AP-0",
+          "weaponId": "CHAOS-FELL-WAR-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-WAR-BL-0",
+          "weaponId": "CHAOS-FELL-WAR-BL",
+          "nameEn": "Bludgeon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-FELL-WAR-CL-0",
+          "weaponId": "CHAOS-FELL-WAR-CL",
+          "nameEn": "Cleaver",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-FELL-WAR-A-WF",
+          "nameEn": "Warrior Frenzy",
+          "textEn": "Whenever this operative has one of your Frenzy tokens, it cannot be injured. This takes precedence over the normal Frenzy rules.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-FELL-S-AMB",
+      "type": "strategy",
+      "nameEn": "Ambush",
+      "textEn": "Whenever a friendly FELLGOR RAVAGER operative is activated, if its order is changed from Conceal to Engage, it's ambushing for that activation. Whenever a friendly FELLGOR RAVAGER operative that's ambushing is fighting,\r you can retain one of your normal successes as a critical success instead. Note that an operative that has one of your Frenzy tokens cannot ambush.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-S-PFP",
+      "type": "strategy",
+      "nameEn": "Pelting Firepower",
+      "textEn": "Whenever a friendly FELLGOR RAVAGER operative is shooting an enemy operative that's been shot by another friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative's ranged weapons have the\nCeaseless weapon rule; if the enemy operative has been shot by more than one other friendly FELLGOR RAVAGER operative during this turning point, that first friendly operative's ranged weapons have the Relentless weapon rule instead.  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)  \n**Relentless:** Can re-roll any or all Attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-S-RD",
+      "type": "strategy",
+      "nameEn": "Reckless Determination",
+      "textEn": "Whenever an enemy operative is shooting an expended friendly FELLGOR RAVAGER operative, if you cannot retain any cover saves, you can retain one of your defence dice as a normal success without rolling it.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-S-VT",
+      "type": "strategy",
+      "nameEn": "Violent Temperament",
+      "textEn": "Whenever a friendly FELLGOR RAVAGER operative is fighting or retaliating, after rolling your attack dice, you can use this rule. If you do, you must re-roll all of your attack dice (you cannot only re-roll some).",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-T-AF",
+      "type": "firefight",
+      "nameEn": "Animalistic Fury",
+      "textEn": "Use this firefight ploy when a friendly FELLGOR RAVAGER operative is fighting or retaliating and you strike with a critical success. Inflict 1 additional damage with that strike.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-T-BS",
+      "type": "firefight",
+      "nameEn": "Bloodsense",
+      "textEn": "Use this firefight ploy during a friendly FELLGOR RAVAGER operative's activation, when it incapacitates an enemy operative within its control range. Select one other ready\nfriendly FELLGOR RAVAGER operative that's visible to and within 3\" of the incapacitated enemy operative. When that first friendly operative is expended, you can activate that\nother friendly operative before your opponent activates. When that other operative is expended, your opponent then activates as normal.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-T-RR",
+      "type": "firefight",
+      "nameEn": "Ruthless Rampage",
+      "textEn": "Use this firefight ploy after a friendly FELLGOR RAVAGER operative performs the Fight action, if it's no longer within control range of enemy operatives. That friendly operative can\nimmediately perform a free Charge action (even if it's already performed the Charge action during that activation), but cannot move more than 3\" during that action.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-FELL-T-WR",
+      "type": "firefight",
+      "nameEn": "Wild Rage",
+      "textEn": "Use this firefight ploy when a friendly FELLGOR RAVAGER operative is activated. Until the end of that operative's activation, add 1\" to its Move stat.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-FELL-BA",
+      "nameEn": "Brass Adornments",
+      "textEn": "Once per battle, you can use the Animalistic Fury and Wild Rage firefight ploys for 0CP each."
+    },
+    {
+      "id": "CHAOS-FELL-GM",
+      "nameEn": "Gore Marks",
+      "textEn": "Once per turning point, when a friendly FELLGOR RAVAGER operative is fighting or retaliating, you can use this rule.\nIf you do, inflict 1 damage on that friendly operative and re-roll one of your attack dice. If the result is a fail, inflict 1 additional damage on that friendly operative."
+    },
+    {
+      "id": "CHAOS-FELL-CS",
+      "nameEn": "Chaos Sigil",
+      "textEn": "Once per turning point, when an operative is shooting a friendly FELLGOR RAVAGER operative, at the start of the Roll Defence Dice step, you can use this rule.\nIf you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored."
+    },
+    {
+      "id": "CHAOS-FELL-WP",
+      "nameEn": "War Paint",
+      "textEn": "You can ignore any changes to the Move stat of friendly FELLGOR RAVAGER operatives from being injured."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-FELL-TA-FR",
+      "nameEn": "Frenzy",
+      "textEn": "Whenever a friendly FELLGOR RAVAGER operative that does not have one of your Frenzy tokens would be incapacitated during the battle, it is not incapacitated and it gains one of your Frenzy tokens.\nAll remaining attack dice are discarded (including yours if this operative is fighting or retaliating).\nIf it has a Conceal order, change it to Engage.  \n\nWhenever a friendly FELLGOR RAVAGER operative has one of your Frenzy tokens:\n\n- It's only incapacitated as detailed below.\n- It cannot have a Conceal order.\n- It's injured.\n- It cannot perform the Pick Up Marker, unique (excluding Sweeping Blow, see VANDAL) or mission actions (excluding Operate Hatch).\n- For the purpose of determining control of markers and areas of the killzone, treat its APL stat as 1. This takes precedence over any stat changes.\n\n\nA friendly FELLGOR RAVAGER operative that has one of your Frenzy tokens is incapacitated when one of the following is met:\n\n- Its activation or counteraction ends.\n- An enemy operative is fighting against or retaliating against it and your opponent strikes with a critical success.\n- An enemy operative is fighting against or retaliating against it and your opponent strikes it for a second time with a normal success. Note this can be strikes from two different Fight actions.\n- An enemy operative is shooting it and Critical Dmg is inflicted on it.\n- An enemy operative is shooting it and Normal Dmg from two or more attack dice is inflicted on it.\n- The battle ends (resolve this before any victory conditions that resolve at the end of the battle).\n\n\nYour opponent treats a FELLGOR RAVAGER operative as being incapacitated (instead of when it would be incapacitated normally) when it gains one of your Frenzy\ntokens for the purposes of scoring VPs (e.g. kill op) and faction rules that require it to be incapacitated (e.g. HAND OF THE ARCHON Power From Pain, CHAOS CULT Mutation, etc.)."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-CHAOS-FELL-HEADTAKER",
+      "nameEn": "Headtaker",
+      "textEn": "Whenever this operative incapacitates an operative with this weapon, roll one D3:\n\n- This operative regains a number of lost wounds equal to the result (unless it has one of your Frenzy tokens).\n- Until the end of the battle, add the result to the Critical Dmg stat of this operative's skullcleaver (to a maximum of 8).\n",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "2f03316688c54c48136341575d663eae8fcb12b3992da58b85cf280e823fb72d"
+    },
+    {
+      "id": "WR-CHAOS-FELL-TACTUAL",
+      "nameEn": "Tactual Hunter",
+      "textEn": "Whenever this operative is fighting with this weapon against an expended operative, the first time you strike with a critical success during that sequence,\nyou can immediately resolve another of your successes as a strike (before your opponent).",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "08436d729e609c9907f01e8ebe01d03e9ac529846ddec25b293ab44e9226448c"
+    },
+    {
+      "id": "WR-CHAOS-FELL-VICIOUS",
+      "nameEn": "Vicious Blows",
+      "textEn": "Whenever this operative is fighting, this weapon has the Ceaseless weapon rule.",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "dff3e42fe1df61847da0ec2ef7cae42586bd2ad6ebccf31ff53e0ebae093aced"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "2b408f801878aa8ffd6bd4c53bc9e898aa63adcb79490a1260af5d067fd23a51",
+    "version": "August '26",
+    "compositionHash": "a754fc3b425130e90cb585cf8ae0e62d50db1604b1f82bca91e6650e216818c4"
+  }
+}

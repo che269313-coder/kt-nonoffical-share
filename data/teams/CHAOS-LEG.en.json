@@ -1,0 +1,1350 @@
+{
+  "killteamId": "CHAOS-LEG",
+  "factionId": "CHAOS",
+  "nameEn": "Legionaries",
+  "version": "October '25",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Security",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A LEGIONARIES kill team is composed of:\n\n- 1 LEGIONARY operative selected from the following list:\n  - ASPIRING CHAMPION with one option from each of the following:\n    - Plasma pistol or tainted bolt pistol\n    - Power fist, power maul, power weapon or tainted chainsword  \n  - CHOSEN with one of the following options:\n    - Plasma pistol; daemon blade\n    - Tainted bolt pistol; daemon blade\n- 5 LEGIONARY operatives selected from the following list:\n  - ANOINTED\n  - BALEFIRE ACOLYTE\n  - BUTCHER\n  - ICON BEARER with one of the following options:\n    - Boltgun; fists\n    - Bolt pistol; chainsword  \n  - SHRIVETALON\n  - WARRIOR with one of the following options:\n    - Boltgun; fists\n    - Bolt pistol; chainsword\n  - GUNNER with one of the following options:\n    - Bolt pistol; flamer; fists\n    - Bolt pistol; meltagun; fists\n    - Bolt pistol; plasma gun; fists\n  - HEAVY GUNNER with one of the following options:\n    - Bolt pistol; heavy bolter; fists\n    - Bolt pistol; missile launcher; fists\n    - Bolt pistol; reaper chaincannon; fists\n\nOther than WARRIOR operatives, your kill team can only include each operative on this list once.",
+  "operatives": [
+    {
+      "id": "CHAOS-LEG-AC",
+      "nameEn": "Legionary Aspiring Champion",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "LEADER",
+        "ASPIRING CHAMPION"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 48.6,
+        "silhouetteWidthMm": 48.9,
+        "headHeightMm": 41.31,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-AC-PP-0",
+          "weaponId": "CHAOS-LEG-AC-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-AC-PP-1",
+          "weaponId": "CHAOS-LEG-AC-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-AC-TBP-0",
+          "weaponId": "CHAOS-LEG-AC-TBP",
+          "nameEn": "Tainted Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-AC-PF-0",
+          "weaponId": "CHAOS-LEG-AC-PF",
+          "nameEn": "Power Fist",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-AC-PM-0",
+          "weaponId": "CHAOS-LEG-AC-PM",
+          "nameEn": "Power Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-AC-PW-0",
+          "weaponId": "CHAOS-LEG-AC-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-AC-TCS-0",
+          "weaponId": "CHAOS-LEG-AC-TCS",
+          "nameEn": "Tainted Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-LEG-AC-A-ITEOTG",
+          "nameEn": "In The Eyes Of The Gods",
+          "textEn": "Once during each of this operative's activations, if it incapacitates an enemy operative, add 1 to its APL stat until the end of that activation.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-CHO",
+      "nameEn": "Legionary Chosen",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "LEADER",
+        "CHOSEN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 61.3,
+        "silhouetteWidthMm": 38.6,
+        "headHeightMm": 52.1,
+        "torsoRadiusMm": 13.9,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-CHO-PP-0",
+          "weaponId": "CHAOS-LEG-CHO-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-CHO-PP-1",
+          "weaponId": "CHAOS-LEG-CHO-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-CHO-TBP-0",
+          "weaponId": "CHAOS-LEG-CHO-TBP",
+          "nameEn": "Tainted Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-CHO-DB-0",
+          "weaponId": "CHAOS-LEG-CHO-DB",
+          "nameEn": "Daemon Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-LEG-CHO-A-DA",
+          "nameEn": "Daemonic Aura",
+          "textEn": "Whenever an enemy operative performs the Fall Back action while within control range of this operative, you can use this rule.\nIf you do, roll one D6: on a 3+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it is refunded).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-LEG-CHO-A-SG",
+          "nameEn": "Soul Gorge",
+          "textEn": "After this operative fights or retaliates, if it is not incapacitated, but it incapacitated an enemy operative during that sequence, it regains up to D3+1 lost wounds.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-ANO",
+      "nameEn": "Legionary Anointed",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "ANOINTED"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 49.4,
+        "silhouetteWidthMm": 36.5,
+        "headHeightMm": 41.99,
+        "torsoRadiusMm": 13.14,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-ANO-BP-0",
+          "weaponId": "CHAOS-LEG-ANO-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-ANO-DC-0",
+          "weaponId": "CHAOS-LEG-ANO-DC",
+          "nameEn": "Daemonic Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-LEG-ANO-A-UD",
+          "nameEn": "Unleash Daemon",
+          "textEn": "Once per battle, when this operative is activated, you can use this rule. If you do, until the end of the battle:\r \r - This operative cannot perform the Pick Up Marker or mission actions (excluding Operate Hatch). If it's carrying a marker, it must immediately perform the Place Marker action for 0AP (this takes precedence over all other rules).\r - Normal and Critical Dmg of 4 or more inflicts 1 less damage on this operative.  \nIf this operative has the NURGLE keyword, you cannot reduce the damage of an attack dice by more than 1. In other words, you cannot use both rules to reduce Normal Dmg of 4 or more by 2.\r - Its daemonic claw has the Ceaseless and Lethal 5+ weapon rules.\r ",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-BA",
+      "nameEn": "Legionary Balefire Acolyte",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "BALEFIRE ACOLYTE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 59.2,
+        "silhouetteWidthMm": 41.1,
+        "headHeightMm": 50.32,
+        "torsoRadiusMm": 14.8,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-BA-BP-0",
+          "weaponId": "CHAOS-LEG-BA-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-BA-FB-0",
+          "weaponId": "CHAOS-LEG-BA-FB",
+          "nameEn": "Fireblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-BA-LS-0",
+          "weaponId": "CHAOS-LEG-BA-LS",
+          "nameEn": "Life Syphon",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-CHAOS-LEG-SIPHON"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-BA-FD-0",
+          "weaponId": "CHAOS-LEG-BA-FD",
+          "nameEn": "Fell Dagger",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-CHAOS-LEG-SIPHON"
+            }
+          ]
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-BUT",
+      "nameEn": "Legionary Butcher",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "BUTCHER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.7,
+        "silhouetteWidthMm": 42.6,
+        "headHeightMm": 43.95,
+        "torsoRadiusMm": 15.34,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-BUT-BP-0",
+          "weaponId": "CHAOS-LEG-BUT-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-BUT-DHCA-0",
+          "weaponId": "CHAOS-LEG-BUT-DHCA",
+          "nameEn": "Double-Handed Chainaxe",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-GNR",
+      "nameEn": "Legionary Gunner",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.0,
+        "silhouetteWidthMm": 36.7,
+        "headHeightMm": 38.25,
+        "torsoRadiusMm": 13.21,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-GNR-BP-0",
+          "weaponId": "CHAOS-LEG-GNR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-GNR-FL-0",
+          "weaponId": "CHAOS-LEG-GNR-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-GNR-MG-0",
+          "weaponId": "CHAOS-LEG-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-GNR-PG-0",
+          "weaponId": "CHAOS-LEG-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-GNR-PG-1",
+          "weaponId": "CHAOS-LEG-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-GNR-F-0",
+          "weaponId": "CHAOS-LEG-GNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-HGNR",
+      "nameEn": "Legionary Heavy Gunner",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "HEAVY GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.3,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 37.65,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-HGNR-BP-0",
+          "weaponId": "CHAOS-LEG-HGNR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-HB-0",
+          "weaponId": "CHAOS-LEG-HGNR-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-HB-1",
+          "weaponId": "CHAOS-LEG-HGNR-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-ML-0",
+          "weaponId": "CHAOS-LEG-HGNR-ML",
+          "nameEn": "Missile Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-ML-1",
+          "weaponId": "CHAOS-LEG-HGNR-ML",
+          "nameEn": "Missile Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-RCC-0",
+          "weaponId": "CHAOS-LEG-HGNR-RCC",
+          "nameEn": "Reaper Chaincannon",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PUNISHING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-RCC-1",
+          "weaponId": "CHAOS-LEG-HGNR-RCC",
+          "nameEn": "Reaper Chaincannon",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PUNISHING"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-HGNR-F-0",
+          "weaponId": "CHAOS-LEG-HGNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-IB",
+      "nameEn": "Legionary Icon Bearer",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "ICON BEARER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 64.9,
+        "silhouetteWidthMm": 34.5,
+        "headHeightMm": 55.17,
+        "torsoRadiusMm": 12.42,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-IB-BP-0",
+          "weaponId": "CHAOS-LEG-IB-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-IB-BG-0",
+          "weaponId": "CHAOS-LEG-IB-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-LEG-IB-CS-0",
+          "weaponId": "CHAOS-LEG-IB-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-LEG-IB-F-0",
+          "weaponId": "CHAOS-LEG-IB-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-LEG-IB-A-FOTDG",
+          "nameEn": "Favoured Of The Dark Gods",
+          "textEn": "In the Ready step of each Strategy phase, if this operative controls an objective marker that isn't tainted, that objective marker is tainted for the battle and you gain 1CP. Note that if any operative (including enemy operatives) has tainted an objective marker, you cannot taint that objective marker.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-LEG-IB-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this is not a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-STL",
+      "nameEn": "Legionary Shrivetalon",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SHRIVETALON"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.2,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 40.12,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-STL-BP-0",
+          "weaponId": "CHAOS-LEG-STL-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-STL-FB-0",
+          "weaponId": "CHAOS-LEG-STL-FB",
+          "nameEn": "Flensing Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-LEG-STL-A-HDM",
+          "nameEn": "Horrifying Dismemberment",
+          "textEn": "Whenever this operative incapacitates an enemy operative while fighting or retaliating, select one other enemy operative visible to and within 3\" of either this operative or the incapacitated enemy\noperative. Subtract 1 from that enemy operative's APL stat until the end of its next activation.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-LEG-STL-A-VR",
+          "nameEn": "Vicious Reflexes",
+          "textEn": "Whenever this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-LEG-STL-GM",
+          "nameEn": "Grisly Mark",
+          "textEn": "Place your Grisly marker within this operative's control range.\n- Whenever an enemy operative is within 3\" of your Grisly marker, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.\n- Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of your Grisly marker.\nNote this is not a change to the APL stat, so any changes are cumulative with this.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 2
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-LEG-WAR",
+      "nameEn": "Legionary Warrior",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "LEGIONARY",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.7,
+        "silhouetteWidthMm": 42.3,
+        "headHeightMm": 38.84,
+        "torsoRadiusMm": 15.23,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-LEG-WAR-BP-0",
+          "weaponId": "CHAOS-LEG-WAR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-LEG-WAR-BG-0",
+          "weaponId": "CHAOS-LEG-WAR-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-LEG-WAR-CS-0",
+          "weaponId": "CHAOS-LEG-WAR-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-LEG-WAR-F-0",
+          "weaponId": "CHAOS-LEG-WAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-LEG-WAR-A-IP",
+          "nameEn": "Infernal Pact",
+          "textEn": "Once per battle, when a friendly LEGIONARY WARRIOR operative is activated, you can use this rule. If you do, change that operative's Marks of Chaos keyword.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-LEG-S-BFTBG",
+      "type": "strategy",
+      "nameEn": "Blood For The Blood God",
+      "textEn": "Whenever a friendly LEGIONARY operative (excluding KHORNE) is fighting, the first time you strike during that sequence, inflict 1 additional damage (to a maximum of 7).  \r \r Add 1 to both Dmg stats of friendly LEGIONARY KHORNE operatives' melee weapons (to a maximum of 7).",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-S-FF",
+      "type": "strategy",
+      "nameEn": "Fickle Fates",
+      "textEn": "Whenever a friendly LEGIONARY operative is shooting a ready enemy operative, that friendly operative's ranged weapons have the Balanced weapon rule.   \nWhenever an operative is shooting a ready friendly LEGIONARY TZEENTCH operative, in the Roll Defence Dice step, if you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.   \n \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-S-IMP",
+      "type": "strategy",
+      "nameEn": "Implacable",
+      "textEn": "Whenever an operative is shooting a friendly LEGIONARY operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.\n\nYou can ignore any changes to the stats of friendly LEGIONARY NURGLE operatives from being injured (including their weapons' stats).",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-S-QSS",
+      "type": "strategy",
+      "nameEn": "Quicksilver Speed",
+      "textEn": "Whenever a friendly LEGIONARY operative that performed an action in which it moved during this turning point is fighting, worsen the Hit stat of the enemy operative's melee weapons by 1.  \n\r Whenever an operative is shooting a friendly LEGIONARY SLAANESH operative more than 6\" from it that performed an action in which it moved during this turning point, worsen the Hit stat of the enemy operative's weapons by 1.  \n\r In all cases for this ploy, this is not cumulative with being injured.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-T-MA",
+      "type": "firefight",
+      "nameEn": "Malignant Aura",
+      "textEn": "Use this firefight ploy when a friendly LEGIONARY NURGLE operative is performing the Shoot action, when you select a valid target.\nUntil the end of that action, whenever that friendly operative is shooting an enemy operative within 3\" of it (i.e. including secondary targets, if any),\nthat friendly operative's ranged weapons have the Piercing 1 weapon rule.  \n\n**Piercing 1:** The defender collects 1 less Defence die.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-T-MAC",
+      "type": "firefight",
+      "nameEn": "Mutability And Change",
+      "textEn": "Use this firefight ploy when a friendly LEGIONARY TZEENTCH operative is activated. Until the end of that operative's activation, add 1 to its APL stat, but it cannot perform the same action more than once during that activation.\nIf it's a WARRIOR operative, that operative's Marks of Chaos keyword cannot be changed during this turning point (see Infernal Pact additional rule).",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-T-SC",
+      "type": "firefight",
+      "nameEn": "Sickening Captivation",
+      "textEn": "Use this firefight ploy during a friendly LEGIONARY SLAANESH operative's activation, before or after it performs an action.\nSelect one enemy operative visible to and within 4\" of that friendly operative. Until the end of that enemy operative's next activation, subtract 1 from its APL stat.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-LEG-T-UEBS",
+      "type": "firefight",
+      "nameEn": "Unending Bloodshed",
+      "textEn": "Use this firefight ploy when a friendly LEGIONARY KHORNE operative is incapacitated while fighting or retaliating.  \n\nYou can strike the enemy operative in that sequence with one of your unresolved successes before it's removed from the killzone.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-LEG-WA",
+      "nameEn": "Warded Armour",
+      "textEn": "**STRATEGIC GAMBIT** Select one friendly LEGIONARY operative. Until the Ready step of the next Strategy phase, change that operative's Save stat to 2+."
+    },
+    {
+      "id": "CHAOS-LEG-MB",
+      "nameEn": "Malefic Blades",
+      "textEn": "Friendly LEGIONARY operatives have the following melee weapon for the battle:"
+    },
+    {
+      "id": "CHAOS-LEG-TR",
+      "nameEn": "Tainted Rounds",
+      "textEn": "Once per turning point, when a friendly LEGIONARY operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule.\nIf you do, until the end of that action, that weapon has the Rending weapon rule."
+    },
+    {
+      "id": "CHAOS-LEG-CT",
+      "nameEn": "Chaos Talismans",
+      "textEn": "**STRATEGIC GAMBIT**\nSelect one Marks of Chaos keyword.\nOnce during each of their activations, when a friendly LEGIONARY operative that has that keyword is shooting, fighting or retaliating, if you roll two or more fails,\nyou can inflict D3 damage on that friendly operative to discard one of them and retain the other as a normal success instead.\nNote that if it is the Shoot action and that damage incapacitates that friendly operative, the action does not end (continue the sequence with your successful attack dice)."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-LEG-TA-AS",
+      "nameEn": "Astartes",
+      "textEn": "During each friendly LEGIONARY operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it is two Shoot actions, a bolt pistol, boltgun or tainted bolt pistol must be selected for at least one of them.  \n\nEach friendly LEGIONARY operative can counteract regardless of its order."
+    },
+    {
+      "id": "CHAOS-LEG-TA-MAOFCH",
+      "nameEn": "Mark Of Chaos",
+      "textEn": "Whenever you select a LEGIONARY operative for the battle, you must select one of the following keywords for it to have for that battle: KHORNE, NURGLE, SLAANESH, TZEENTCH, UNDIVIDED.\nEach operative's keyword can be different, but a BALEFIRE ACOLYTE operative cannot have the KHORNE keyword.  \n\nFriendly LEGIONARY operatives have an additional rule determined by this keyword. In addition, LEGIONARY ploys have additional benefits for operatives with the relevant keyword."
+    },
+    {
+      "id": "CHAOS-LEG-TA-KHWRON",
+      "nameEn": "Khorne - Wrathful Onslaught",
+      "textEn": "This operative's melee weapons have the Severe weapon rule.  \n**Severe:** If you do not retain any critical successes, you can change one of your normal successes to a critical success. Any rules that take effect as a result of retaining a critical success (e.g. Devastating, Piercing Crits, etc.) still do."
+    },
+    {
+      "id": "CHAOS-LEG-TA-NUDIVI",
+      "nameEn": "Nurgle - Disgusting Vigour",
+      "textEn": "Whenever Normal Dmg of 3 or more is inflicted on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage."
+    },
+    {
+      "id": "CHAOS-LEG-TA-SLUNAG",
+      "nameEn": "Slaanesh - Unnatural Agility",
+      "textEn": "Add 1\" to this operative's Move stat."
+    },
+    {
+      "id": "CHAOS-LEG-TA-TZEMGU",
+      "nameEn": "Tzeentch - Empyreal Guidance",
+      "textEn": "This operative's ranged weapons have the Severe weapon rule.  \n**Severe:** If you do not retain any critical successes, you can change one of your normal successes to a critical success. Any rules that take effect as a result of retaining a critical success (e.g. Devastating, Piercing Crits, etc.) still do."
+    },
+    {
+      "id": "CHAOS-LEG-TA-UNVIRE",
+      "nameEn": "Undivided - Vicious Reavers",
+      "textEn": "Whenever this operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, this operative's weapons have the Ceaseless weapon rule."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-CHAOS-LEG-SIPHON",
+      "nameEn": "Siphon Life",
+      "textEn": "When you select this weapon, you can use this rule. If you do, at the start of the Resolve Attack Dice step, select one friendly LEGIONARY operative visible to and within 6\" of this operative.\r For each attack die you resolve during that step that inflicts damage, that friendly operative regains 1 lost wound, or D3 lost wounds if it was a critical success. You cannot use this weapon rule more than once per Turning Point.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "d648279f198f2c2c2ae9a5a565b2f0fdd14229811f3caeb0cd0031edc47e4124"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "e99c14d7f7c8b5d96796120d3c177ec65f36cb4b359866cdfd28c020e2ae222d",
+    "version": "October '25",
+    "compositionHash": "1d3471444f69b8cc45fbacace37e396612e106c6fc0f41213616584624adb546"
+  }
+}

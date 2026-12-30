@@ -1,0 +1,5425 @@
+{
+  "killteamId": "IMP-INQ",
+  "factionId": "IMP",
+  "nameEn": "Inquisitorial Agents",
+  "version": "November '26",
+  "season": "BHETA-DECIMA",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Security",
+    "Seek & Destroy",
+    "Infiltration"
+  ],
+  "compositionEn": "An INQUISITORIAL AGENTS kill team is composed of:\n\n- 1 INQUISITORIAL AGENT INTERROGATOR operative\n- 1 INQUISITORIAL AGENT TOME-SKULL operative\n- 5 INQUISITORIAL AGENT operatives selected from the following list:\n  - AUTOSAVANT\n  - QUESTKEEPER\n  - DEATH WORLD VETERAN\n  - ENLIGHTENER\n  - HEXORCIST\n  - MYSTIC\n  - PENAL LEGIONNAIRE\n  - PISTOLIER\n  - GUN SERVITOR with one of the following options:\n    - Heavy bolter; servo-claw\n    - Multi-melta; servo-claw\n    - Plasma cannon; servo-claw\n- 5 INQUISITORIAL AGENT operatives selected from the list above, or REQUISITIONED operatives from one group in the Inquisitorial Requisition faction rule (you cannot select REQUISITIONED operatives from different groups).\n  \nYour kill team can only include each operative on this list once, unless you're not including any REQUISITIONED operatives, in which case you can include up to two GUN SERVITOR operatives, but each one must have different options.  \n\nYour kill team (including any REQUISITIONED operatives) cannot include more than one weapon with the Piercing 2 weapon rule, and cannot include more than three weapons with the Piercing X (excluding Piercing Crits X) weapon rule combined.",
+  "operatives": [
+    {
+      "id": "IMP-INQ-INQ24-INT",
+      "nameEn": "Interrogator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "LEADER",
+        "INTERROGATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.4,
+        "silhouetteWidthMm": 25.1,
+        "headHeightMm": 38.59,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-INT-ESAP-0",
+          "weaponId": "IMP-INQ-INQ24-INT-ESAP",
+          "nameEn": "Extended Stock AutoPistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 12
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-INT-F-0",
+          "weaponId": "IMP-INQ-INQ24-INT-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-INT-A-IT",
+          "nameEn": "Inquisitorial Tomes",
+          "textEn": "STRATEGIC GAMBIT if this operative is in the killzone and/or when this operative is activated. Select one of the following INQUISITORIAL TOME rules for this operative to have,\r and one for a friendly INQUISITORIAL AGENT TOME-SKULL operative to have (they cannot be the same, and ignore the rule you didn't select for each operative):\r \r - **Denunciation:** Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against an enemy operative within 2\" of friendly operatives with this rule, add 1 to the Atk stat of that friendly operative's weapons.\r - **Sanctification:** Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly INQUISITORIAL AGENT operative within 2\" of friendly operatives with this rule, subtract 1 from the Atk stat of that enemy operative's weapons (to a minimum of 2).\r ",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-TS",
+      "nameEn": "Tome-Skull",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "TOME-SKULL"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.3,
+        "silhouetteWidthMm": 36.2,
+        "headHeightMm": 39.35,
+        "torsoRadiusMm": 13.03,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-TS-A-CT",
+          "nameEn": "Consecrated Tome",
+          "textEn": "This operative can have an INQUISITORIAL TOME rule (see INTERROGATOR). Note it keeps that rule even if that friendly INTERROGATOR operative is removed from the killzone.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-TS-A-EXP",
+          "nameEn": "Expendable",
+          "textEn": "This operative is ignored for your opponent's kill/elimination op (when it's incapacitated, and when determining your starting number of operatives).\r It's also ignored for victory conditions and scoring VPs if either require operatives to 'escape', 'survive' or be incapacitated (if it escapes/survives/is incapacitated by enemy operatives, determining how many operatives must escape/survive/be incapacitated, etc.).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-TS-A-GA",
+          "nameEn": "Group Activation",
+          "textEn": "Whenever this operative is expended, you must then activate a ready friendly INQUISITORIAL AGENT INTERROGATOR operative (if able) before your opponent activates.\nThe same is true in reverse (INTERROGATOR followed by TOME-SKULL). When that other operative is expended, your opponent then activates as normal.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-TS-A-MAC",
+          "nameEn": "Machine",
+          "textEn": "\r - This operative cannot perform any actions other than Charge, Dash, Fall Back and Reposition.\r - It cannot retaliate or assist in a fight.\r - Whenever determining control of a marker, treat this operative's APL stat as 1 lower. Note this isn't a change to its APL stat, so any changes are cumulative with this.\r - Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\r ",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-AS",
+      "nameEn": "Autosavant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "AUTOSAVANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.1,
+        "silhouetteWidthMm": 25.8,
+        "headHeightMm": 35.79,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-AS-MA-0",
+          "weaponId": "IMP-INQ-INQ24-AS-MA",
+          "nameEn": "Mechanical Appendages",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-AS-A-IR",
+          "nameEn": "Irrefutable Report",
+          "textEn": "Whenever this operative contests an objective marker or one of your mission markers, it always controls that marker. This takes precedence over all other rules.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-AS-A-LA",
+          "nameEn": "Lightly Armed",
+          "textEn": "This operative cannot use any weapons that aren't on its datacard, or perform unique actions.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-AS-A-SC",
+          "nameEn": "Scrivener",
+          "textEn": "Each subsequent time your opponent uses each ploy during the battle (excluding Command Re-roll), if this operative is in the killzone, you gain 1CP (to a maximum of 2CP per turning point).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-QK",
+      "nameEn": "Questkeeper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "QUESTKEEPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 57.4,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 48.79,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-QK-AP-0",
+          "weaponId": "IMP-INQ-INQ24-QK-AP",
+          "nameEn": "AutoPistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-QK-EV-0",
+          "weaponId": "IMP-INQ-INQ24-QK-EV",
+          "nameEn": "Eviscerator",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-QK-A-IP",
+          "nameEn": "Irrepressible Purpose",
+          "textEn": "If this operative is incapacitated while fighting or retaliating, you can strike the enemy operative in that sequence with one of your unresolved successes before it's removed from the killzone.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-QK-A-ZLT",
+          "nameEn": "Zealot",
+          "textEn": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-VET",
+      "nameEn": "Deathworld Veteran",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "DEATH WORLD VETERAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.0,
+        "silhouetteWidthMm": 44.8,
+        "headHeightMm": 39.1,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-VET-AP-0",
+          "weaponId": "IMP-INQ-INQ24-VET-AP",
+          "nameEn": "AutoPistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-VET-K-0",
+          "weaponId": "IMP-INQ-INQ24-VET-K",
+          "nameEn": "Knifer",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 1,
+          "hit": 2,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-VET-PA-0",
+          "weaponId": "IMP-INQ-INQ24-VET-PA",
+          "nameEn": "Polearm",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-VET-A-HNT",
+          "nameEn": "Hunter",
+          "textEn": "This operative can perform the Charge action while it has a Conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-VET-A-WTH",
+          "nameEn": "Weathered",
+          "textEn": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-ENL",
+      "nameEn": "Enlightener",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "ENLIGHTENER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.1,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 33.23,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-ENL-AP-0",
+          "weaponId": "IMP-INQ-INQ24-ENL-AP",
+          "nameEn": "AutoPistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-ENL-PB-0",
+          "weaponId": "IMP-INQ-INQ24-ENL-PB",
+          "nameEn": "Paired Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BALANCED"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-ENL-A-EI",
+          "nameEn": "Extract Information",
+          "textEn": "Whenever an enemy operative is incapacitated within this operative's control range, you gain 1CP.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-ENL-A-NE",
+          "nameEn": "No Escape",
+          "textEn": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule.\nIf you do, roll one D6, subtracting 1 from the result if that enemy operative has a higher Wounds stat than this operative, and adding 1 if that enemy operative is wounded:\non a 4+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it isn't refunded).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-GUNS",
+      "nameEn": "Gun Servitor",
+      "moveIn": 6,
+      "apl": 1,
+      "save": 4,
+      "wounds": 11,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "GUN SERVITOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-GUNS-HB-0",
+          "weaponId": "IMP-INQ-INQ24-GUNS-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-GUNS-HB-1",
+          "weaponId": "IMP-INQ-INQ24-GUNS-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-GUNS-MM-0",
+          "weaponId": "IMP-INQ-INQ24-GUNS-MM",
+          "nameEn": "Multi-Melta",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-GUNS-PC-0",
+          "weaponId": "IMP-INQ-INQ24-GUNS-PC",
+          "nameEn": "Plasma Cannon",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-GUNS-PC-1",
+          "weaponId": "IMP-INQ-INQ24-GUNS-PC",
+          "nameEn": "Plasma Cannon",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-GUNS-SC-0",
+          "weaponId": "IMP-INQ-INQ24-GUNS-SC",
+          "nameEn": "Servo-Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-GUNS-A-LOB",
+          "nameEn": "Lobotomised",
+          "textEn": "Whenever this operative is activated, if it's visible to and within 3\" of another friendly INQUISITORIAL AGENT operative (excluding GUN SERVITOR) or vice versa, add 1 to this operative's APL stat until the end of that activation.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-HEX",
+      "nameEn": "Hexorcist",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "HEXORCIST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.8,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 33.83,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-HEX-SG-0",
+          "weaponId": "IMP-INQ-INQ24-HEX-SG",
+          "nameEn": "Shotgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-HEX-F-0",
+          "weaponId": "IMP-INQ-INQ24-HEX-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-HEX-A-HEX",
+          "nameEn": "Hexorcise",
+          "textEn": "Whenever an enemy operative is visible to and within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-HEX-CHA",
+          "nameEn": "Chasten",
+          "textEn": "Select one enemy operative that is a valid target for this operative and within 6\" of it, then select one additional rule (including a unique action) that enemy operative has on its datacard (excluding a weapon rule or a rule that states it is ignored for the kill/elimination op).\nUntil the end of that enemy operative's next activation, it's treated as not having that additional rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-MYS",
+      "nameEn": "Mystic",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "MYSTIC"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 58.7,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 49.9,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-MYS-AP-0",
+          "weaponId": "IMP-INQ-INQ24-MYS-AP",
+          "nameEn": "AutoPistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SEEK"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-MYS-F-0",
+          "weaponId": "IMP-INQ-INQ24-MYS-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-MYS-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this isn't a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-MYS-A-LA",
+          "nameEn": "Lightly Armed",
+          "textEn": "This operative cannot use any weapons that aren't on its datacard.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-MYS-SCRY",
+          "nameEn": "Scry",
+          "textEn": "**PSYCHIC**\r Select one friendly INQUISITORIAL AGENT operative within 6\" of this operative, then select one of the following effects to last until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first):\r \r - **Guidance:** PSYCHIC. Whenever the selected operative is shooting, fighting or retaliating, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.\r - **Protection:** PSYCHIC. Whenever an operative is shooting the selected operative, in the Roll Defence Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-PEN",
+      "nameEn": "Penal Legionnaire",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "PENAL LEGIONNAIRE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.3,
+        "silhouetteWidthMm": 31.7,
+        "headHeightMm": 32.55,
+        "torsoRadiusMm": 11.41,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-PEN-HF-0",
+          "weaponId": "IMP-INQ-INQ24-PEN-HF",
+          "nameEn": "Hand Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-PEN-CS-0",
+          "weaponId": "IMP-INQ-INQ24-PEN-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-PEN-A-CM",
+          "nameEn": "Chem-Mask",
+          "textEn": "You can ignore any changes to this operative's APL stat, and any changes to its stats from being injured. This operative isn't affected by enemy operatives' Shock and Stun weapon rules.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-PEN-A-CR",
+          "nameEn": "Cruel",
+          "textEn": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative's weapons have the Relentless weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INQ24-PST",
+      "nameEn": "Pistolier",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "INQUISITION",
+        "PISTOLIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.3,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 30.85,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ24-PST-SPP-0",
+          "weaponId": "IMP-INQ-INQ24-PST-SPP",
+          "nameEn": "Scoped Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 12
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-PST-SPP-1",
+          "weaponId": "IMP-INQ-INQ24-PST-SPP",
+          "nameEn": "Scoped Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 12
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-PST-SAP-0",
+          "weaponId": "IMP-INQ-INQ24-PST-SAP",
+          "nameEn": "Suppressed AutoPistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ24-PST-F-0",
+          "weaponId": "IMP-INQ-INQ24-PST-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ24-PST-A-PST",
+          "nameEn": "Pistolier",
+          "textEn": "You can ignore any changes to the Hit stat of this operative's ranged weapons.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ24-PST-PB",
+          "nameEn": "Pistol Barrage",
+          "textEn": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select a profile of its scoped plasma pistol for one action and its suppressed autopistol for the other (in any order).\nThis operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-SOS24-SOSPRO",
+      "nameEn": "Sister Of Silence Prosecutor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ANATHEMA PSYKANA",
+        "SISTER OF SILENCE",
+        "PROSECUTOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.0,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 39.95,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSPRO-BG-0",
+          "weaponId": "IMP-INQ-INQ-SOS24-SOSPRO-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSPRO-GB-0",
+          "weaponId": "IMP-INQ-INQ-SOS24-SOSPRO-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSPRO-A-PN",
+          "nameEn": "Psychic Null",
+          "textEn": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions' required distances.\nWhenever an operative is within 6\" of this operative:\n\n- That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n- That operative cannot use PSYCHIC ranged weapons.\n- PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-SOS24-SOSVIG",
+      "nameEn": "Sister Of Silence Vigilator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ANATHEMA PSYKANA",
+        "SISTER OF SILENCE",
+        "VIGILATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.0,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 39.95,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSVIG-EGB-0",
+          "weaponId": "IMP-INQ-INQ-SOS24-SOSVIG-EGB",
+          "nameEn": "Executor Greatblade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSVIG-A-PN",
+          "nameEn": "Psychic Null",
+          "textEn": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions' required distances.\nWhenever an operative is within 6\" of this operative:\n\n- That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n- That operative cannot use PSYCHIC ranged weapons.\n- PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-SOS24-SOSWSK",
+      "nameEn": "Sister Of Silence WitchSeeker",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ANATHEMA PSYKANA",
+        "SISTER OF SILENCE",
+        "WITCHSEEKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.0,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 39.95,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSWSK-FL-0",
+          "weaponId": "IMP-INQ-INQ-SOS24-SOSWSK-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSWSK-GB-0",
+          "weaponId": "IMP-INQ-INQ-SOS24-SOSWSK-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-SOS24-SOSWSK-A-PN",
+          "nameEn": "Psychic Null",
+          "textEn": "PSYCHIC ranged weapons cannot inflict damage on this operative. For the effects of PSYCHIC actions, this operative cannot be selected and is never treated as being within those actions' required distances.\nWhenever an operative is within 6\" of this operative:\n\n- That operative cannot perform PSYCHIC actions or use PSYCHIC additional rules.\n- That operative cannot use PSYCHIC ranged weapons.\n- PSYCHIC melee weapons have no weapon rules and cannot have Dmg stats higher than 3/4.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-BRU",
+      "nameEn": "Death Korps Bruiser",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BRUISER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-BRU-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-BRU-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-BRU-TC-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-BRU-TC",
+          "nameEn": "Trench Club",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-BRU-A-BRU",
+          "nameEn": "Bruiser",
+          "textEn": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-CON",
+      "nameEn": "Death Korps Confidant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "CONFIDANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-BP-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-CON-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-BG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-CON-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-CON-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-RLP-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-CON-RLP",
+          "nameEn": "Relic Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-CON-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-CS-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-CON-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-CON-A-DIR",
+          "nameEn": "Directive",
+          "textEn": "Whenever this operative is activated, if you have not used the Second in Command rule during the battle, you can select one other ready friendly DEATH KORPS operative visible to and within 6\" of it.\nWhen this operative is expended, activate that other friendly operative before your opponent activates (if that operative is a TROOPER, ignore its Group Activation rule).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-GNR",
+      "nameEn": "Death Korps Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-FL-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-GL-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-GL-1",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-MG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-PG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-PG-1",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-GNR-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-GNR-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-MDC",
+      "nameEn": "Death Korps Medic",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "MEDIC"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-MDC-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-MDC-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-MDC-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-MDC-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-MDC-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly DEATH KORPS operative would be removed from the killzone as incapacitated while visible to and within 3\" of this operative, you can use this rule,\nproviding neither this nor that operative is within control range of an enemy operative.\nIf you do, that friendly operative isn't incapacitated and has 1 wound remaining.\nThat friendly operative can then immediately perform a free Dash action, but must end that move within this operative's control range.\nSubtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends.  \n\nYou cannot use this rule if this operative is incapacitated.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-MDC-MDK",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly DEATH KORPS operative within this operative's control range to regain up to 2D3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-SAP",
+      "nameEn": "Death Korps Sapper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SAPPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-SAP-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-SAP-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-SAP-RD-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-SAP-RD",
+          "nameEn": "Remote Detonator",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-IMP-INQ-DKK24-DETONATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-SAP-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-SAP-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-SAP-A-DET",
+          "nameEn": "*Detonate",
+          "textEn": "Do not select a valid target. Instead, shoot against each operative within 2\" of your Mine marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Mine marker isn't in the killzone. At the end of the action, remove your Mine marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-SAP-A-ML",
+          "nameEn": "Mine Layer",
+          "textEn": "This operative is carrying your Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-SNP",
+      "nameEn": "Death Korps Sniper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNIPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-SNP-LL-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-SNP-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-SNP-LL-1",
+          "weaponId": "IMP-INQ-INQ-DKK24-SNP-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-SNP-LL-2",
+          "weaponId": "IMP-INQ-INQ-DKK24-SNP-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-SNP-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-SNP-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-TRP",
+      "nameEn": "Death Korps Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-TRP-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-TRP-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-TRP-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-TRP-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-TRP-A-GA",
+          "nameEn": "Group Activation",
+          "textEn": "Whenever this operative is expended, you must then activate one other ready friendly DEATH KORPS TROOPER operative (if able) before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-VET",
+      "nameEn": "Death Korps Veteran",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VETERAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-VET-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-VET-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-VET-BA-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-VET-BA",
+          "nameEn": "Bionic Arm",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-VET-A-BIO",
+          "nameEn": "Bionics",
+          "textEn": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-VET-A-VG",
+          "nameEn": "Veteran Guardsman",
+          "textEn": "Whenever this operative is activated, it can receive one GUARDSMAN ORDER.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-VOX",
+      "nameEn": "Death Korps Vox-Operator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-OPERATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-VOX-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-VOX-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-VOX-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-VOX-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-VOX-A-RO",
+          "nameEn": "Relay Orders",
+          "textEn": "Once per turning point, when this operative receives a GUARDSMAN ORDER, if it's not within control range of enemy operatives, it can relay that order.\nWhenever an order is relayed, all friendly DEATH KORPS operatives in the killzone receive that order, then subtract 1 from this operative's APL stat until the end of its next activation.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-VOX-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT**\nSelect one other friendly DEATH KORPS operative visible to and within 6\" of this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-DKK24-ZLT",
+      "nameEn": "Death Korps Zealot",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "ZEALOT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-ZLT-LG-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-ZLT-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-ZLT-B-0",
+          "weaponId": "IMP-INQ-INQ-DKK24-ZLT-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-DKK24-ZLT-A-TEP",
+          "nameEn": "The Emperor Protects",
+          "textEn": "Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-DKK24-ZLT-A-UP",
+          "nameEn": "Uplifting Primer",
+          "textEn": "**SUPPORT**\nWhenever a friendly DEATH KORPS operative is within 3\" of this operative, that friendly operative's weapons have the Severe weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-TS24-TSVOX",
+      "nameEn": "Tempestus Scion Vox-Operator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "COMMS"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSVOX-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSVOX-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSVOX-GB-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSVOX-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSVOX-SIG",
+          "nameEn": "Signal",
+          "textEn": "SUPPORT. Select one other friendly INQUISITORIAL AGENT operative in the killzone. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative can perform this action twice during its activation, but cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-TS24-TSGUN",
+      "nameEn": "Tempestus Scion Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-FL-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-GL-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-GL-1",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-HSVG-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-HSVG",
+          "nameEn": "Hot-Shot Volley Gun",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-HSVG-1",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-HSVG",
+          "nameEn": "Hot-Shot Volley Gun",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-MG-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-PG-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-PG-1",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSGUN-GB-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSGUN-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-TS24-TSMED",
+      "nameEn": "Tempestus Scion Medic",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "MEDIC"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSMED-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSMED-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSMED-GB-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSMED-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSMED-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly INQUISITORIAL AGENT operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn't incapacitated, has 1 wound remaining, and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's control range.\r Subtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends.\r You cannot use this rule if this operative is incapacitated or if it is a Shoot action and this operative would be a primary or secondary target.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSMED-MDC",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly INQUISITORIAL AGENT operative within this operative's control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-TS24-TSTRP",
+      "nameEn": "Tempestus Scion Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TEMPESTUS SCION",
+        "TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSTRP-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSTRP-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-TS24-TSTRP-GB-0",
+          "weaponId": "IMP-INQ-INQ-TS24-TSTRP-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-TS24-TSTRP-A-AE",
+          "nameEn": "Adaptive Equipment",
+          "textEn": "You can do each of the following once per turning point:\n\n- One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Smoke Grenade action.\n- One friendly INQUISITORIAL AGENT TEMPESTUS SCION TROOPER operative can perform the Stun Grenade action.\n\nThe rules for these actions are found in universal equipment. Performing these actions using this rule doesn't count towards their action limits (i.e. if you also select those grenades from equipment).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-CAST",
+      "nameEn": "Arbites Castigator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "CASTIGATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-CS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-CAST-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-CS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-CAST-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-EM-0",
+          "weaponId": "IMP-INQ-INQ-AES24-CAST-EM",
+          "nameEn": "Excruciator Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-A-CA",
+          "nameEn": "Castigator's Arrest",
+          "textEn": "Whenever an enemy operative is within control range of this operative, if no other enemy operatives are within this operative's control range, that enemy operative cannot perform the Fall Back action.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-A-EF",
+          "nameEn": "Engendered Focus",
+          "textEn": "You can ignore any changes to this operative's stats (including its weapons' stats, but excluding its Save stat).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CAST-A-ZD",
+          "nameEn": "Zealous Dedication",
+          "textEn": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-CHI",
+      "nameEn": "Arbites Chirurgant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "MEDIC",
+        "ARBITES",
+        "CHIRURGANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-CHI-CS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-CHI-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CHI-CS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-CHI-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CHI-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-CHI-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-CHI-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly EXACTION SQUAD operative would be removed from the killzone as incapacitated while visible to and within 3\" of this operative,\nyou can use this rule, providing neither this nor that operative is within control range of an enemy operative.\nIf you do, that friendly operative isn't incapacitated and has 1 wound remaining. That friendly operative can then immediately perform a free Dash action, but must end that move within this operative's\ncontrol range. Subtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that\nfriendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CHI-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-CHI-MDK",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly EXACTION SQUAD operative within this operative's control range to regain up to 2D3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-GNR",
+      "nameEn": "Arbites Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-GNR-GL-0",
+          "weaponId": "IMP-INQ-INQ-AES24-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-GNR-HS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-GNR-HS",
+          "nameEn": "Heavy Stubber",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-GNR-HS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-GNR-HS",
+          "nameEn": "Heavy Stubber",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-GNR-WEB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-GNR-WEB",
+          "nameEn": "Webber",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 12
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-GNR-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-GNR-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-GNR-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-LSH",
+      "nameEn": "Arbites Leashmaster",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "LEASHMASTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-CS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-LSH-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-CS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-LSH-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-LSH-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-A-AP",
+          "nameEn": "Attack Pattern",
+          "textEn": "STRATEGIC GAMBIT in the first turning point. Select one of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle:\n\n- Aggressive: Its melee weapons have the Relentless weapon rule.\n- Swift: Add 2\" to its Move stat.\n- Defensive: Improve its Save stat by 1.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-A-HND",
+          "nameEn": "Handler",
+          "textEn": "Whenever this operative is activated, you can activate a ready friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative at the same time. Complete their activations action by action in any order.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-LSH-RC",
+          "nameEn": "R-VR Command",
+          "textEn": "Select one friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative and change its attack pattern.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-RVR",
+      "nameEn": "R-VR Cyber-Mastiff",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "R-VR CYBER-MASTIFF"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-RVR-MB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-RVR-MB",
+          "nameEn": "Mechanical Bite",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-RVR-A-BST",
+          "nameEn": "Beast",
+          "textEn": "This operative cannot perform any actions other than Apprehend, Charge, Dash, Fall Back, Fight, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren't on its datacard.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-RVR-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-RVR-APP",
+          "nameEn": "Apprehend",
+          "textEn": "Select one enemy operative within this operative's control range.\nUntil that enemy operative is no longer within this operative's control range, or until this operative performs this action again (whichever comes first),\nworsen the Hit stat of that enemy operative's weapons by 1 (this isn't cumulative with being injured);\nin addition, that enemy operative cannot perform the Fall Back action.\nThis operative cannot perform this action unless an enemy operative is within its control range.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-MAL",
+      "nameEn": "Arbites Malocator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "MALOCATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-MAL-CS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-MAL-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MAL-CS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-MAL-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MAL-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-MAL-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-MAL-A-AF",
+          "nameEn": "Acute Focus",
+          "textEn": "Once during each of this operative's activations, it can perform the Pick Up Marker, Place Marker, Veriscant or a mission action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MAL-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MAL-VER",
+          "nameEn": "Veriscant",
+          "textEn": "Select one enemy operative visible to this operative. Until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first),\nwhenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative's weapons have the Severe weapon rule;\nif the weapon already has that weapon rule, it has the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-MRK",
+      "nameEn": "Arbites Marksman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "MARKSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-MRK-ESG-0",
+          "weaponId": "IMP-INQ-INQ-AES24-MRK-ESG",
+          "nameEn": "Executioner Shotgun",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MRK-ESG-1",
+          "weaponId": "IMP-INQ-INQ-AES24-MRK-ESG",
+          "nameEn": "Executioner Shotgun",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MRK-ESG-2",
+          "weaponId": "IMP-INQ-INQ-AES24-MRK-ESG",
+          "nameEn": "Executioner Shotgun",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MRK-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-MRK-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-MRK-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-MRK-OPT",
+          "nameEn": "Optics",
+          "textEn": "Until the start of this operative's next activation:\n- The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule.\n- Whenever it's shooting with its executioner shotgun, enemy operatives cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-REV",
+      "nameEn": "Arbites Revelatum",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "REVELATUM"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-REV-SSP-0",
+          "weaponId": "IMP-INQ-INQ-AES24-REV-SSP",
+          "nameEn": "Scoped Shot Pistol",
+          "profileNameEn": "Short Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-REV-SSP-1",
+          "weaponId": "IMP-INQ-INQ-AES24-REV-SSP",
+          "nameEn": "Scoped Shot Pistol",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-REV-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-REV-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-REV-A-FITF",
+          "nameEn": "First In The Field",
+          "textEn": "**STRATEGIC GAMBIT** in the first turning point.\nIf this operative is wholly within your drop zone, it can immediately perform a free Reposition action.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-REV-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-REV-SPT",
+          "nameEn": "Spot",
+          "textEn": "**SUPPORT**\nSelect one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative within 3\" of this operative is shooting that enemy operative,\nyou can use this effect. If you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-SUB",
+      "nameEn": "Arbites Subductor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "SUBDUCTOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-SUB-SP-0",
+          "weaponId": "IMP-INQ-INQ-AES24-SUB-SP",
+          "nameEn": "Shot Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-SUB-SMAS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-SUB-SMAS",
+          "nameEn": "Shock Maul & Assault Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-IMP-INQ-AES24-REPRESS"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-SUB-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-SUB-A-REP",
+          "nameEn": "*Repress",
+          "textEn": "Whenever this operative is using this weapon:\n\n- Each of your blocks can be allocated to block two unresolved successes (instead of one).\n- If this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker).\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-SUB-A-SS",
+          "nameEn": "Stubborn Subjugator",
+          "textEn": "You can ignore any changes to the Hit stat of this operative's melee weapons.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-VIG",
+      "nameEn": "Arbites Vigilant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "VIGILANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-VIG-CS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-VIG-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-VIG-CS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-VIG-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-VIG-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-VIG-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-VIG-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-VIG-A-SQV",
+          "nameEn": "Close Quarters Vigilance",
+          "textEn": "This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn't performed the Charge action during the activation,\nor if it's a counteraction. Note this operative isn't restricted from performing the Charge action after performing the Shoot action.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-AES24-VOX",
+      "nameEn": "Arbites Vox-Signifier",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "VOX-SIGNIFIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-AES24-VOX-CS-0",
+          "weaponId": "IMP-INQ-INQ-AES24-VOX-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-VOX-CS-1",
+          "weaponId": "IMP-INQ-INQ-AES24-VOX-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-VOX-RB-0",
+          "weaponId": "IMP-INQ-INQ-AES24-VOX-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-AES24-VOX-A-RE",
+          "nameEn": "Ruthless Efficiency",
+          "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-AES24-VOX-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT**\nSelect one other friendly EXACTION SQUAD operative visible to this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-ARM",
+      "nameEn": "Navis Armsman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "ARMSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-ARM-NS-0",
+          "weaponId": "IMP-INQ-INQ-INB24-ARM-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-ARM-NS-1",
+          "weaponId": "IMP-INQ-INQ-INB24-ARM-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-ARM-NH-0",
+          "weaponId": "IMP-INQ-INQ-INB24-ARM-NH",
+          "nameEn": "Navis Hatchet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-ARM-A-GA",
+          "nameEn": "Group Activation",
+          "textEn": "Whenever this operative is expended, you must then activate one other ready friendly IMPERIAL NAVY BREACHER ARMSMAN operative (if able) before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).\nIgnore this rule when you are using the Breach and Clear faction rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-ARM-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-AXE",
+      "nameEn": "Navis Axejack",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "AXEJACK"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-AXE-AP-0",
+          "weaponId": "IMP-INQ-INQ-INB24-AXE-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-AXE-PW-0",
+          "weaponId": "IMP-INQ-INQ-INB24-AXE-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-AXE-A-EMB",
+          "nameEn": "Emboldened",
+          "textEn": "Whenever an attack dice inflicts damage of 3 or more on this operative during a turning point in which it performed the Charge action, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-AXE-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-CAT",
+      "nameEn": "Navis C.A.T. Unit",
+      "moveIn": 8,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "C.A.T. UNIT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-CAT-A-EXP",
+          "nameEn": "Expendable",
+          "textEn": "This operative is ignored for your opponent's kill/elimination op (when it's incapacitated, and when determining your starting number of operatives).\nIt's also ignored for victory conditions that require operatives to 'escape', 'survive' or be incapacitated (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-CAT-A-MAC",
+          "nameEn": "Machine",
+          "textEn": "\n- This operative cannot be activated or perform actions if it's within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER SURVEYOR operative has been incapacitated. The turning point can end even if this operative is still ready.\n- This operative cannot perform any actions other than Charge, Dash, Fall Back, Reposition and Spot.\n- It cannot retaliate, assist in a fight, climb or jump.\n- Whenever determining control of a marker, treat this operative's APL stat as 1 lower. Note this isn't a change to its APL stat, so any changes are cumulative with this.\n- Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Vantage terrain).\n- Whenever determining what's visible to this operative, draw the line from any part of the miniature.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-CAT-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-CAT-SPT",
+          "nameEn": "Spot",
+          "textEn": "Select one enemy operative visible to this operative. Until the end of the turning point, until that enemy operative is no longer visible to this operative or until this operative performs this action again (whichever comes first),\nwhenever a friendly IMPERIAL NAVY BREACHER operative is shooting that enemy operative, you can use this effect.\nIf you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-END",
+      "nameEn": "Navis Endurant",
+      "moveIn": 4,
+      "apl": 2,
+      "save": 2,
+      "wounds": 10,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "ENDURANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-END-NHS-0",
+          "weaponId": "IMP-INQ-INQ-INB24-END-NHS",
+          "nameEn": "Navis Heavy Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-RELENTLESS"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-END-NHS-1",
+          "weaponId": "IMP-INQ-INQ-INB24-END-NHS",
+          "nameEn": "Navis Heavy Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RELENTLESS"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-END-SB-0",
+          "weaponId": "IMP-INQ-INQ-INB24-END-SB",
+          "nameEn": "Shield Bash",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-SHARED-SHIELD"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-END-A-BW",
+          "nameEn": "Breachwall",
+          "textEn": "Whenever your opponent is selecting a valid target, they cannot select another friendly IMPERIAL NAVY BREACHER operative whose base is touching this operative's if this operative has an Engage order and is intervening.\nThis rule has no effect if more than one other friendly operative's base is touching this operative's.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-END-A-DIS",
+          "nameEn": "Disengage",
+          "textEn": "This operative can perform the Fall Back action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-END-A-SH",
+          "nameEn": "*Shield",
+          "textEn": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-END-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-GS",
+      "nameEn": "Navis Gheistskull",
+      "moveIn": 8,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "FLY",
+        "NAVIS",
+        "GHEISTSKULL"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-GS-A-EXP",
+          "nameEn": "Expendable",
+          "textEn": "This operative is ignored for your opponent's kill/elimination op (when it's incapacitated, and when determining your starting number of operatives).\nIt's also ignored for victory conditions that require operatives to 'escape', 'survive' or be incapacitated (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GS-A-MAC",
+          "nameEn": "Machine",
+          "textEn": "\n- This operative cannot perform any actions other than Boost, Charge, Dash, Fall Back and Reposition.\n- It cannot retaliate or assist in a fight.\n- Whenever determining control of a marker, treat this operative's APL stat as 1 lower. Note this isn't a change to its APL stat, so any changes are cumulative with this.\n- Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Vantage terrain).\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GS-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GS-BST",
+          "nameEn": "Boost",
+          "textEn": "Until the end of the activation, add 6\" to this operative's Move stat.\nThis operative can only perform this action once per battle, and cannot perform it during the first turning point.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-GRN",
+      "nameEn": "Navis Grenadier",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "GRENADIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-DC-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GRN-DC",
+          "nameEn": "Demolition Charge",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-NS-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GRN-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-NS-1",
+          "weaponId": "IMP-INQ-INQ-INB24-GRN-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-NH-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GRN-NH",
+          "nameEn": "Navis Hatchet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-FG-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GRN-FG",
+          "nameEn": "Frag Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-KG-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GRN-KG",
+          "nameEn": "Krak Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-A-GRN",
+          "nameEn": "Grenadier",
+          "textEn": "This operative can use frag, krak and stun grenades (see universal equipment). Doing so doesn't count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives).\nWhenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GRN-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-GNR",
+      "nameEn": "Navis Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-MG-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-NLV-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GNR-NLV",
+          "nameEn": "Navis Las-Volley",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-NLV-1",
+          "weaponId": "IMP-INQ-INQ-INB24-GNR-NLV",
+          "nameEn": "Navis Las-Volley",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-PG-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-PG-1",
+          "weaponId": "IMP-INQ-INQ-INB24-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-GB-0",
+          "weaponId": "IMP-INQ-INQ-INB24-GNR-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-GNR-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-HC",
+      "nameEn": "Navis Hatchcutter",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "HATCHCUTTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-HC-AP-0",
+          "weaponId": "IMP-INQ-INQ-INB24-HC-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-HC-CF-0",
+          "weaponId": "IMP-INQ-INQ-INB24-HC-CF",
+          "nameEn": "Chainfist",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-HC-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-HC-BP",
+          "nameEn": "Breach Point",
+          "textEn": "Place one of your Breach markers within this operative's control range as close as possible to a terrain feature within control range of it.\nWhenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain.\nThis operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn't within its control range.",
+          "apCost": 1
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-HC-WS",
+          "nameEn": "Weld Shut",
+          "textEn": "Select a closed hatchway (e.g. Killzone: Gallowdark) within this operative's control range. 1 additional AP must be spent for other operatives to perform the Operate Hatch action to open that hatchway.\nThis effect ends when that hatchway is opened. Note this operative isn't affected by this effect.\nThis operative cannot perform this action while within control range of an enemy operative, or if it isn't within 1\" of a closed hatchway.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-SRV",
+      "nameEn": "Navis Surveyor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "SURVEYOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-SRV-NS-0",
+          "weaponId": "IMP-INQ-INQ-INB24-SRV-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-SRV-NS-1",
+          "weaponId": "IMP-INQ-INQ-INB24-SRV-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-SRV-NH-0",
+          "weaponId": "IMP-INQ-INQ-INB24-SRV-NH",
+          "nameEn": "Navis Hatchet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-SRV-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-SRV-RC",
+          "nameEn": "Remote Control",
+          "textEn": "Select one friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative. That operative can immediately perform one free action, but it cannot move more than 3\" during that action.\nThis operative cannot perform this action while within control range of an enemy operative, or if a friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative isn't in the killzone.",
+          "apCost": 1
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-SRV-WF",
+          "nameEn": "Wayfind",
+          "textEn": "**SUPPORT**\nSelect one other friendly IMPERIAL NAVY BREACHER operative (excluding C.A.T. UNIT or GHEISTSKULL) visible to and within 6\" of this operative, or visible to and within 6\" of a friendly IMPERIAL NAVY BREACHER C.A.T. UNIT operative.\nUntil the end of that operative's next activation, add 1 to its APL stat. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-INB24-VJ",
+      "nameEn": "Navis Void-Jammer",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "IMPERIAL NAVY BREACHER",
+        "IMPERIUM",
+        "NAVIS",
+        "VOID-JAMMER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-GD-0",
+          "weaponId": "IMP-INQ-INQ-INB24-VJ-GD",
+          "nameEn": "Gheistskull Detonator",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            },
+            {
+              "id": "WR-IMP-INQ-INB24-DETONATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-NS-0",
+          "weaponId": "IMP-INQ-INQ-INB24-VJ-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-NS-1",
+          "weaponId": "IMP-INQ-INQ-INB24-VJ-NS",
+          "nameEn": "Navis Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-NH-0",
+          "weaponId": "IMP-INQ-INQ-INB24-VJ-NH",
+          "nameEn": "Navis Hatchet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-A-DET",
+          "nameEn": "*Detonate",
+          "textEn": "Don't select a valid target. Instead, a friendly IMPERIAL NAVY BREACHER GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn't in the killzone, you cannot select this weapon.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-A-VA",
+          "nameEn": "Void Armour",
+          "textEn": "Whenever an operative is shooting a friendly IMPERIAL NAVY BREACHER operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile),\nyou can re-roll one of your defence dice, or up to two of your defence dice if that friendly operative is a GRENADIER.  \n\nFriendly IMPERIAL NAVY BREACHER operatives aren't affected by the x\" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target during that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-INB24-VJ-IP",
+          "nameEn": "Interference Pulse",
+          "textEn": "Select one enemy operative visible to and within 8\" of a friendly GHEISTSKULL operative. Roll one D6, adding 1 to the result if that enemy operative is a valid target for that friendly GHEISTSKULL operative:\non a 3+, subtract 1 from that enemy operative's APL stat until the end of its next activation.\nThis operative cannot perform this action while within control range of an enemy operative, or if a friendly GHEISTSKULL operative isn't in the killzone.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-MDC",
+      "nameEn": "Kasrkin Combat Medic",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "MEDIC",
+        "COMBAT MEDIC"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-MDC-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-MDC-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-MDC-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-MDC-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-MDC-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly KASRKIN operative would be removed from the killzone as incapacitated while visible to and within 3\" of this operative,\nyou can use this rule, providing neither this nor that operative is within control range of an enemy operative.\nIf you do, that friendly operative isn't incapacitated and has 1 wound remaining. That friendly operative can then immediately perform a free Dash action, but must end that move within this operative's control range.\nSubtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends.  \n\nYou cannot use this rule if this operative is incapacitated.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-MDC-MDK",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly KASRKIN operative within this operative's control range to regain up to 2D3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-DT",
+      "nameEn": "Kasrkin Demo Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "DEMO-TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-DT-HSLP-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-DT-HSLP",
+          "nameEn": "Hot-Shot Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-DT-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-DT-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-DT-A-MM",
+          "nameEn": "Melta Mine",
+          "textEn": "This operative is carrying your Melta Mine marker.\nIt can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action.\nThat marker cannot be placed within an enemy operative's control range (if this operative is incapacitated while carrying that marker and that marker cannot be placed, it's removed with this operative).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-DT-A-PM",
+          "nameEn": "Proximity Mine",
+          "textEn": "The first time your Melta Mine marker is within another operative's control range, remove that marker and inflict 2D6+3 damage on that operative;\nif it is not incapacitated, end its action (if any), even if that action's effects are not fulfilled.\nIf it cannot be placed, move it the minimum amount to do so.\nNote that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-GNR",
+      "nameEn": "Kasrkin Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-FL-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-GL-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-GL-1",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-HSVG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-HSVG",
+          "nameEn": "Hot-Shot Volley Gun",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-HSVG-1",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-HSVG",
+          "nameEn": "Hot-Shot Volley Gun",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-MG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-PG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-PG-1",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-GNR-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-GNR-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-RT",
+      "nameEn": "Kasrkin Recon-Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "RECON-TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-RT-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-RT-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-RT-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-RT-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-RT-AUS",
+          "nameEn": "Auspex Scan",
+          "textEn": "Until the start of this operative's next activation or until it is incapacitated (whichever comes first),\nwhenever a friendly KASRKIN operative is shooting an enemy operative within 8\" of this operative, that enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-SS",
+      "nameEn": "Kasrkin Sharpshooter",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SHARPSHOOTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-SS-HSMR-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-SS-HSMR",
+          "nameEn": "Hot-Shot Marksman Rifle",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-SS-HSMR-1",
+          "weaponId": "IMP-INQ-INQ-KAS24-SS-HSMR",
+          "nameEn": "Hot-Shot Marksman Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-SS-HSMR-2",
+          "weaponId": "IMP-INQ-INQ-KAS24-SS-HSMR",
+          "nameEn": "Hot-Shot Marksman Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-SS-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-SS-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-SS-A-CAM",
+          "nameEn": "Camo Cloak",
+          "textEn": "Whenever an operative is shooting this operative:\n\n- Ignore the Saturate weapon rule.\n- If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead.]\nThis is not cumulative with improved cover saves from Vantage terrain.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-TRP",
+      "nameEn": "Kasrkin Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-TRP-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-TRP-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-TRP-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-TRP-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-TRP-A-AE",
+          "nameEn": "Adaptive Equipment",
+          "textEn": "You can do each of the following once per turning point:\n\n- One friendly KASRKIN TROOPER operative can perform the Smoke Grenade action.\n- One friendly KASRKIN TROOPER operative can perform the Stun Grenade action.\n\nThe rules for these actions are found in universal equipment. Performing these actions using this rule does not count towards their action limits (i.e. if you also select those grenades from equipment).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-INQ-KAS24-VOX",
+      "nameEn": "Kasrkin Vox-Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "INQUISITORIAL AGENT",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-VOX-HSLG-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-VOX-HSLG",
+          "nameEn": "Hot-Shot Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-INQ-INQ-KAS24-VOX-GB-0",
+          "weaponId": "IMP-INQ-INQ-KAS24-VOX-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-INQ-INQ-KAS24-VOX-BC",
+          "nameEn": "Battle Comms",
+          "textEn": "Select one other friendly KASRKIN operative. Until the end of that operative's next activation, add 1 to its APL stat (to a maximum of 3 after all APL stat changes have been totalled).\nThis operative can perform this action twice during its activation, but cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-INQ-S-DEN",
+      "type": "strategy",
+      "nameEn": "Denounce",
+      "textEn": "Select one enemy operative and roll one D3. In the Firefight phase of this turning point, that enemy operative cannot be activated or perform actions until it is the last enemy operative to be activated,\nor your opponent has activated a number of enemy operatives equal to the result of the D3 (whichever comes first).\nThis ploy costs you 1 additional CP for each previous time you've used it during the battle (e.g. 1CP the first time you would use it, 2CP the second time, etc.).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-S-IJ",
+      "type": "strategy",
+      "nameEn": "Irrefutable Jurisdiction",
+      "textEn": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative that's within 3\" of an objective marker, you can re-roll one of your defence dice.\nIf that friendly operative contests that marker, you can re-roll any of your defence dice results of one result instead (e.g. results of 2).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-S-IS",
+      "type": "strategy",
+      "nameEn": "Intense Scrutiny",
+      "textEn": "Whenever you're selecting a valid target for a friendly INQUISITORIAL AGENT operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\").\nWhile this can allow such operatives to be targeted (assuming they're visible), it doesn't remove their cover save (if any), unless the friendly INQUISITORIAL AGENT operative is within 2\" as normal.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-S-QUA",
+      "type": "strategy",
+      "nameEn": "Quarry",
+      "textEn": "Select one enemy operative to be your quarry for the turning point. Whenever a friendly INQUISITORIAL AGENT operative is shooting against, fighting against or retaliating against your quarry,\nthat friendly operative's weapons have the Ceaseless weapon rule. Whenever your quarry is incapacitated, you can select a new enemy operative to be your quarry (and can continue to do so during this turning point).  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-T-AA",
+      "type": "firefight",
+      "nameEn": "Absolute Authority",
+      "textEn": "Use this firefight ploy during the battle, when an opponent uses a strategy or firefight ploy (excluding Command Re-roll or one that costs 0CP).\nTheir ploy isn't used, the CP spent on it is refunded and they cannot use that ploy again during this turning point. This ploy cannot be used to stop the same ploy more than once per battle. This ploy costs 1 additional CP to use if the opponent's ploy is a strategy ploy.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-T-IP",
+      "type": "firefight",
+      "nameEn": "Intimidating Presence",
+      "textEn": "Use this firefight ploy when an enemy operative visible to and within 3\" of a friendly INQUISITORIAL AGENT operative, or visible to and within 6\" of a friendly MYSTIC operative, performs the Pick Up Marker or a mission action (excluding Operate Hatch).\nYour opponent must spend 1 additional AP for that enemy operative to perform that action (if they cannot or choose not to, the AP spent on it is refunded).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-T-RPI",
+      "type": "firefight",
+      "nameEn": "Relentless In Pursuit",
+      "textEn": "Use this firefight ploy when an enemy operative within 2\" of a ready friendly INQUISITORIAL AGENT operative performs an action in which it moves.\nAfter it moves, that friendly INQUISITORIAL AGENT operative can either perform a free Reposition action, but must end that move within 2\" of that enemy operative, or a free Charge action, but must end that move within control range of that enemy operative.\nIf neither is possible, that friendly operative cannot perform those actions, this ploy isn't used and the CP spent on it is refunded.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-INQ-T-TEW",
+      "type": "firefight",
+      "nameEn": "The Emperor's Will",
+      "textEn": "Use this firefight ploy when a friendly INQUISITORIAL AGENT operative is activated. Until the end of that operative's activation, you can ignore any changes to its stats (including its weapons' stats).",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-INQ-IR",
+      "nameEn": "Inquisitorial Rosette",
+      "textEn": "Once per battle, when a friendly INQUISITORIAL AGENT operative is activated, if you've used the Quarry strategy ploy during this turning point, you can use this rule.\nIf you do, you can select a new enemy operative to be your quarry until the end of the turning point."
+    },
+    {
+      "id": "IMP-INQ-AB",
+      "nameEn": "Armoured Bodysuits",
+      "textEn": "Whenever an operative is shooting a friendly INQUISITORIAL AGENT operative (excluding TOME-SKULL) that has a 5+ Save stat, you can retain one of your defence dice results of 4 as a normal success."
+    },
+    {
+      "id": "IMP-INQ-CD",
+      "nameEn": "Combat Daggers",
+      "textEn": "Friendly INQUISITORIAL AGENT operatives have the following melee weapon. Whenever a friendly SISTER OF SILENCE operative is using it, add 1 to its Atk stat."
+    },
+    {
+      "id": "IMP-INQ-SS",
+      "nameEn": "Servo-Skull",
+      "textEn": "Once per battle, one friendly INQUISITORIAL AGENT operative can perform a mission action for 1 less AP."
+    }
+  ],
+  "teamAbilities": [],
+  "weaponRules": [
+    {
+      "id": "WR-IMP-INQ-AES24-REPRESS",
+      "nameEn": "Repress",
+      "textEn": "Whenever this operative is using this weapon:\n\n- Each of your blocks can be allocated to block two unresolved successes (instead of one).\n- If this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker).\n",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "4c58907f2fb8c9a071bf1b2f43fb71ecb4f1cf2a3315ffb67972718d22989227"
+    },
+    {
+      "id": "WR-IMP-INQ-DKK24-DETONATE",
+      "nameEn": "Detonate",
+      "textEn": "Do not select a valid target. Instead, shoot against each operative within 2\" of your Mine marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Mine marker isn't in the killzone. At the end of the action, remove your Mine marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "2e754c9960f86d5ce5d86324502173475933d3c3d8b7679468dca9532c20702d"
+    },
+    {
+      "id": "WR-IMP-INQ-INB24-DETONATE",
+      "nameEn": "Detonate",
+      "textEn": "Do not select a valid target. Instead, a friendly INQUISITORIAL AGENT GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn't in the killzone, you cannot select this weapon.",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "286a67b63ee718793d0f05f14dcec684511cfc833a1c281f95bb6a72bdadc82c"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [
+    {
+      "sourceId": "composition",
+      "sourcePath": "compositionEn",
+      "reason": "Inquisitorial Agents Requisitioned Ancillary Support rules reside in compositionEn and official Chinese rules pp.1-12"
+    }
+  ],
+  "sourceFingerprints": {
+    "rawFileSha256": "777aa8b1581242106b79f484e735e5f3b18ee4d9f0f74dab17538da794e68f70",
+    "version": "November '26",
+    "compositionHash": "d0ea831be7294daee6cfd2a0e581fbc1efc4d5b4977ce53ee220413caf4422b8"
+  }
+}

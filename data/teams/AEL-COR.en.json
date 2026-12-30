@@ -1,0 +1,1320 @@
+{
+  "killteamId": "AEL-COR",
+  "factionId": "AEL",
+  "nameEn": "Corsair Voidscarred",
+  "version": "January '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Recon"
+  ],
+  "compositionEn": "A CORSAIR VOIDSCARRED kill team is composed of:\n- 1 CORSAIR VOIDSCARRED Felarch operative with one of the following options:\n  - Shuriken rifle, shuriken pistol, power weapon\n  - Neuro Disruptor, Power weapon\n- 8 CORSAIR VOIDSCARRED operatives selected from the following list:\n  - Fate Dealer\n  - Gunner with one of the following options:\n  - Blaster (X), Shuriken pistol, fists\n    - Shredder, Shuriken pistol, fists\n  - Heavy Gunner with one of the following options:\n    - Shuriken Cannon, Shuriken pistol, fists\n    - Wraithcannon (X), Shuriken pistol, fists  \n  - Kurnathi\n  - Kurnite Hunter\n  - Shade Runner\n  - Soul Weaver\n  - Starstorm Duelist\n  - Warrior with one of the following options:\n    - Shuriken pistol, power weapon\n  - Shuriken rifle, fists  \n  - Way Seeker\n\nOther than Warrior operatives your kill team can only include each operative on this lists once.  \n\n(X) Your kill team cannot include both a blaster and a wraithcannon.",
+  "operatives": [
+    {
+      "id": "AEL-COR-FEL",
+      "nameEn": "Voidscarred Felarch",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 9,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "FELARCH",
+        "LEADER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 57.7,
+        "silhouetteWidthMm": 30.8,
+        "headHeightMm": 49.05,
+        "torsoRadiusMm": 11.09,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-FEL-ND-0",
+          "weaponId": "AEL-COR-FEL-ND",
+          "nameEn": "Neuro Disruptor",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-FEL-SP-0",
+          "weaponId": "AEL-COR-FEL-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-FEL-SR-0",
+          "weaponId": "AEL-COR-FEL-SR",
+          "nameEn": "Shuriken Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-FEL-PW-0",
+          "weaponId": "AEL-COR-FEL-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-FEL-A-OSA",
+          "nameEn": "One Step Ahead",
+          "textEn": "Once per battle, after an enemy operative performs an action during its activation, if this operative is ready, you can use this rule.\nIf you do so, roll 1D6, if the result is higher than that enemy operative's APL stat, you can interrupt that activation and immediately perform either a free Shoot or a free Fight action with this operative,\nbut other enemy operatives cannot be selected as a valid target or to fight against during that action (Note that secondary targets from the blast weapon rule can still be targeted).\nAfter you perform that action, subtract 1 from this operative's APL stat until the end of its next activation.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-FEL-A-RFL",
+          "nameEn": "Rifles",
+          "textEn": "Whenever a friendly CORSAIR VOIDSCARRED operative is shooting with a shuriken rifle or ranger long rifle during an activation in which it has not performed the Charge, Fall Back or Reposition action,\nthat operative has the Accurate 1 weapon rule. Note that operative is not restricted from performing those actions after shooting.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-FEL-A-VET",
+          "nameEn": "Veteran Raider",
+          "textEn": "This operative can perform a 1AP action for free during their activation as a result of the Aeldari Raiders rule (instead of the Dash action).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-GNR",
+      "nameEn": "Voidscarred Gunner",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.6,
+        "silhouetteWidthMm": 35.2,
+        "headHeightMm": 36.21,
+        "torsoRadiusMm": 12.67,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-GNR-BL-0",
+          "weaponId": "AEL-COR-GNR-BL",
+          "nameEn": "Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-GNR-SH-0",
+          "weaponId": "AEL-COR-GNR-SH",
+          "nameEn": "Shredder",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-GNR-SP-0",
+          "weaponId": "AEL-COR-GNR-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-GNR-F-0",
+          "weaponId": "AEL-COR-GNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-HGNR",
+      "nameEn": "Voidscarred Heavy Gunner",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "HEAVY GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 41.4,
+        "silhouetteWidthMm": 51.9,
+        "headHeightMm": 35.19,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-HGNR-SCP-0",
+          "weaponId": "AEL-COR-HGNR-SCP",
+          "nameEn": "Shuriken Cannon",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-HGNR-SCP-1",
+          "weaponId": "AEL-COR-HGNR-SCP",
+          "nameEn": "Shuriken Cannon",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-HGNR-WC-0",
+          "weaponId": "AEL-COR-HGNR-WC",
+          "nameEn": "Wraithcannon",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-HGNR-SP-0",
+          "weaponId": "AEL-COR-HGNR-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-HGNR-F-0",
+          "weaponId": "AEL-COR-HGNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-FD",
+      "nameEn": "Voidscarred Fate Dealer",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "FATE DEALER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.2,
+        "silhouetteWidthMm": 45.0,
+        "headHeightMm": 30.77,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-FD-RLR-0",
+          "weaponId": "AEL-COR-FD-RLR",
+          "nameEn": "Ranger Long Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "AEL-COR-FD-RLR-1",
+          "weaponId": "AEL-COR-FD-RLR",
+          "nameEn": "Ranger Long Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-FD-SP-0",
+          "weaponId": "AEL-COR-FD-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-FD-F-0",
+          "weaponId": "AEL-COR-FD-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-FD-A-CAM",
+          "nameEn": "Camo Cloak",
+          "textEn": "Whenever an operative is shooting this operative:\n\n- Ignore the Saturate weapon rule.\n- If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead.\n\nThis is not cumulative with improved cover saves from vantage terrain.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-FD-A-RFL",
+          "nameEn": "Rifles",
+          "textEn": "Whenever a friendly CORSAIR VOIDSCARRED operative is shooting with a shuriken rifle or ranger long rifle during an activation in which it has not performed the Charge, Fall Back or Reposition action,\nthat operative has the Accurate 1 weapon rule. Note that operative is not restricted from performing those actions after shooting.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-KUR",
+      "nameEn": "Voidscarred Kurnathi",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "KURNATHI"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.0,
+        "silhouetteWidthMm": 55.3,
+        "headHeightMm": 30.6,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-KUR-SP-0",
+          "weaponId": "AEL-COR-KUR-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-KUR-DPW-0",
+          "weaponId": "AEL-COR-KUR-DPW",
+          "nameEn": "Dual Power Weapons",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-KUR-A-BM",
+          "nameEn": "Blademaster",
+          "textEn": "This operative can perform the Dash action during an activation in which it has performed the Charge action, but can only use any remaining move distance it had from that Charge action (to a maximum of 3\").",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-KUR-A-BS",
+          "nameEn": "Bladed Stance",
+          "textEn": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-HNT",
+      "nameEn": "Voidscarred Kurnite Hunter",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "KURNITE HUNTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.2,
+        "silhouetteWidthMm": 56.9,
+        "headHeightMm": 45.22,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-HNT-FAO-0",
+          "weaponId": "AEL-COR-HNT-FAO",
+          "nameEn": "Faolchu",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SEEK",
+              "param": "Light"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-HNT-SP-0",
+          "weaponId": "AEL-COR-HNT-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-HNT-PW-0",
+          "weaponId": "AEL-COR-HNT-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-HNT-A-EH",
+          "nameEn": "Erudite Hunter",
+          "textEn": "**STRATEGIC GAMBIT**  \r \r Select one enemy operative within 9\" of this operative. Once during this turning point, during that enemy operative's activation, after it performs an action in which it moves,\r you can interrupt that activation and perform either a free Reposition action with this operative (it cannot end that move further from that enemy operative) or a free Charge action with this operative\r (you can change its order to do so, and it must end that move within control range of that enemy operative).",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-HNT-A-FB",
+          "nameEn": "Faolchu's Bond",
+          "textEn": "The first time during each turning point that this operative is retaliating, if it is ready,\r in the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e, defender instead of attacker).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-SW",
+      "nameEn": "Voidscarred Soul Weaver",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "SOUL WEAVER",
+        "PSYKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.0,
+        "silhouetteWidthMm": 34.8,
+        "headHeightMm": 37.4,
+        "torsoRadiusMm": 12.53,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-SW-SP-0",
+          "weaponId": "AEL-COR-SW-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-SW-PW-0",
+          "weaponId": "AEL-COR-SW-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-SW-SC",
+          "nameEn": "Soul Channel",
+          "textEn": "*PSYCHIC*\nSelect one other friendly CORSAIR VOIDSCARRED operative visible to and within 6\" of this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "AEL-COR-SW-SH",
+          "nameEn": "Soul Heal",
+          "textEn": "*PSYCHIC*\nSelect one friendly CORSAIR VOIDSCARRED operative visible to and within 6\" of this operative. That operative regains 2D3 lost wounds.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-SR",
+      "nameEn": "Voidscarred Shade Runner",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "SHADE RUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.6,
+        "silhouetteWidthMm": 28.8,
+        "headHeightMm": 31.11,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-SR-SP-0",
+          "weaponId": "AEL-COR-SR-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-SR-TB-0",
+          "weaponId": "AEL-COR-SR-TB",
+          "nameEn": "Throwing Blades",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-SR-HB-0",
+          "weaponId": "AEL-COR-SR-HB",
+          "nameEn": "Hekatarii Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-SR-A-BP",
+          "nameEn": "Blink Pack",
+          "textEn": "Whenever this operative performs the Charge, Fall Back or Reposition action, it can Warp Jump.\r If it does, do not move it, instead remove it from the Killzone and set it back up wholly within 7\" of its original location, measuring the Horizontal distance only\r (in Killzone Gallowdark, this distance can be measured through walls).\r It must be set up in a location it can be placed, and unless it is the Charge action, it cannot be set up within control range of an enemy operative.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-SR-A-SA",
+          "nameEn": "Slicing Attack",
+          "textEn": "Whenever this operative performs the Reposition action with a Warp Jump (See Blink Pack), you can use this rule.\r If you do, after it moves, draw an imaginary line 1mm in diameter and up to 7\" long between it and its previous location.\r Note this does not have to be a straight line. Inflict 1D3+2 damage on one enemy operative that line crosses. You cannot inflict damage on an enemy operative that was not visible to this operative at the start of that action. A 28mm round marker can be temporarily placed underneath this operative before it moves to help determine this.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-SD",
+      "nameEn": "Voidscarred Starstorm Duellist",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "STARSTORM DUELLIST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 43.0,
+        "silhouetteWidthMm": 39.0,
+        "headHeightMm": 36.55,
+        "torsoRadiusMm": 14.04,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-SD-FP-0",
+          "weaponId": "AEL-COR-SD-FP",
+          "nameEn": "Fusion Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-SD-SP-0",
+          "weaponId": "AEL-COR-SD-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-SD-F-0",
+          "weaponId": "AEL-COR-SD-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-SD-A-QOTD",
+          "nameEn": "Quick On The Trigger",
+          "textEn": "This operative can perform the Shoot action while within control range of an enemy operative.\nIf it does, when selecting a valid target, you can only select an enemy operative within this operative's control range, and can do so even if other friendly operatives are within that enemy operative's control range.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-SD-PB",
+          "nameEn": "Pistol Barrage",
+          "textEn": "Perform 2 free shoot actions with this operative (this takes precedence over action restrictions). You must select its fusion pistol for one action and its shuriken pistol for the other (in any order).\nThis operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-WS",
+      "nameEn": "Voidscarred Way Seeker",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "PSYKER",
+        "WAY SEEKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 54.6,
+        "silhouetteWidthMm": 35.5,
+        "headHeightMm": 46.41,
+        "torsoRadiusMm": 12.78,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-WS-FG-0",
+          "weaponId": "AEL-COR-WS-FG",
+          "nameEn": "Freezing Grasp",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-WS-LS-0",
+          "weaponId": "AEL-COR-WS-LS",
+          "nameEn": "Lightning Strike",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-WS-SP-0",
+          "weaponId": "AEL-COR-WS-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-WS-WS-0",
+          "weaponId": "AEL-COR-WS-WS",
+          "nameEn": "Witch Staff",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-WS-WF",
+          "nameEn": "Warp Fold",
+          "textEn": "*PSYCHIC*\nSelect 2 Friendly CORSAIR VOIDSCARRED operatives visible to and within 5\" of this operative. Remove them both from the killzone and set them back up in each other's locations (in other words, swap their positions). If one of them performed a Charge, Fall Back, or Reposition option during this turning point and the other is ready, the other cannot perform any of those actions in its activation during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "AEL-COR-WS-WS",
+          "nameEn": "Warding Shield",
+          "textEn": "*PSYCHIC*\nSelect one Friendly CORSAIR VOIDSCARRED operative visible to and within 6\" of this operative.\r  Until the start of this operative's next activation, until it is incapacitated, or until it performs this action again (Whichever comes first), the first time an attack dice inflicts normal damage on that friendly operative, ignore that inflicted damage.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-COR-WAR",
+      "nameEn": "Voidscarred Warrior",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "CORSAIR VOIDSCARRED",
+        "AELDARI",
+        "ANHRATHE",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.2,
+        "silhouetteWidthMm": 48.6,
+        "headHeightMm": 38.42,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-COR-WAR-SP-0",
+          "weaponId": "AEL-COR-WAR-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-WAR-SR-0",
+          "weaponId": "AEL-COR-WAR-SR",
+          "nameEn": "Shuriken Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-WAR-PW-0",
+          "weaponId": "AEL-COR-WAR-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-COR-WAR-F-0",
+          "weaponId": "AEL-COR-WAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-COR-WAR-A-PR",
+          "nameEn": "Prowling Raiders",
+          "textEn": "You can use the Capricious Flight and Light Fingers firefight ploys for 0cp each if a friendly WARRIOR is the specified CORSAIR VOIDSCARRED operative.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-COR-WAR-A-RFL",
+          "nameEn": "Rifles",
+          "textEn": "Whenever a friendly CORSAIR VOIDSCARRED operative is shooting with a shuriken rifle or ranger long rifle during an activation in which it has not performed the Charge, Fall Back or Reposition action,\nthat operative has the Accurate 1 weapon rule. Note that operative is not restricted from performing those actions after shooting.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "AEL-COR-S-ME",
+      "type": "strategy",
+      "nameEn": "Mobile Engagement",
+      "textEn": "Whenever an operative is shooting a friendly CORSAIR VOIDSCARRED operative that performed an action in which it moved during this turning point, you can re-roll one of your dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-S-OC",
+      "type": "strategy",
+      "nameEn": "Outcasts",
+      "textEn": "Whenever a friendly CORSAIR VOIDSCARRED operative is more than 5\" from other friendly operative, its weapons have the Punishing weapon rule.  \n**Punishing:** If you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-S-PL",
+      "type": "strategy",
+      "nameEn": "Plunderers",
+      "textEn": "Up to 1D3 friendly CORSAIR VOIDSCARRED operatives can immediately perform a free Dash action in an order of your choice.\nThis turning point, each that does so cannot perform the Dash action during their activation. You cannot use this ploy during the first Turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-S-PP",
+      "type": "strategy",
+      "nameEn": "Piratical Profiteers",
+      "textEn": "Whenever a friendly CORSAIR VOIDSCARRED operative is shooting, fighting or retaliating, if it or the enemy operative in that sequence contests an objective marker or one of your mission markers, that operative's weapons have the Balanced special rule.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-T-CA",
+      "type": "firefight",
+      "nameEn": "Contemptuous Adventurer",
+      "textEn": "Use this firefight ploy when you activate your first friendly CORSAIR VOIDSCARRED operative during the turning point, if it is more than 5\" from other friendly operatives.\nThe first time that operative performs either the Shoot or Fight action during that activation, its weapons have the relentless rule.\nNote this ploy cannot come into effect more than once per activation (You cannot use it during both the Shoot and Fight action in the same activation).  \n**Relentless:** Can re-roll any or all Attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-T-CF",
+      "type": "firefight",
+      "nameEn": "Capricious Flight",
+      "textEn": "Use this firefight ploy during a friendly CORSAIR VOIDSCARRED operative's activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-T-LF",
+      "type": "firefight",
+      "nameEn": "Light Fingers",
+      "textEn": "Use this firefight ploy during a friendly CORSAIR VOIDSCARRED operative's activation.\nUntil the end of that activation, having an enemy operative within its control range does not prevent that friendly operative from performing the Pick Up marker or mission actions.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-COR-T-OF",
+      "type": "firefight",
+      "nameEn": "Opportunistic Fighters",
+      "textEn": "Use this Firefight ploy when an enemy operative performs the Fall Back action. Before it moves, inflict 2D3 damage on that operative for each friendly CORSAIR VOIDSCARRED operative within its control range.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "AEL-COR-DM",
+      "nameEn": "Diuturnal Mantles",
+      "textEn": "Whenever an operative is shooting a friendly CORSAIR VOIDSCARRED operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rule, you can re-roll one of your defence dice.\nIn addition, friendly CORSAIR VOIDSCARRED operatives are not affected by the X\" Devastating X weapon rule (i.e, Devastating with a distance) unless they are the target during that sequence."
+    },
+    {
+      "id": "AEL-COR-MF",
+      "nameEn": "Mistfield",
+      "textEn": "Once per Turning point, when an operative is shooting a friendly CORSAIR VOIDSCARRED operative more than 3\" from it, at the start of the Roll Defence Dice step, you can use this rule.\nIf you do, worsen the X of the piercing weapon rule by 1 (If any) until the end of that sequence. Note that Piercing 1 would therefore be ignored."
+    },
+    {
+      "id": "AEL-COR-ROG",
+      "nameEn": "Runes Of Guidance",
+      "textEn": "Once per turning point, whenever a friendly CORSAIR VOIDSCARRED WAY SEEKER or CORSAIR VOIDSCARRED SOUL WEAVER operative is performing a PSYCHIC unique action (excluding Warp Fold),\nyou can use this rule. If you do, until the end of that action, add 3\" to its distance requirement. Note this has no effect on PSYCHIC weapons (e.g, the Devastating distance requirement of Lightning Strike)."
+    },
+    {
+      "id": "AEL-COR-SC",
+      "nameEn": "Star Charts",
+      "textEn": "**STRATEGIC GAMBIT**  \n\nRoll 1D3, if the result is higher than the number of current turning point, you gain 1CP and cannot use this STRATEGIC GAMBIT for the rest of the battle."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "AEL-COR-TA-AERA",
+      "nameEn": "Aeldari Raiders",
+      "textEn": "Each friendly CORSAIR VOIDSCARRED operative can perform a free Dash action during their activation."
+    }
+  ],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "98c5c00e0967bde2c339a49f8c1a49f9c326ae55439f4e02d23281c04ca0020b",
+    "version": "January '26",
+    "compositionHash": "07a29c9fd6416870689c3b0f9ad3ddd378b5e104f1309ea630ad11a400d5e4bf"
+  }
+}

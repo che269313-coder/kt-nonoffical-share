@@ -1,0 +1,1289 @@
+{
+  "killteamId": "CHAOS-WC",
+  "factionId": "CHAOS",
+  "nameEn": "Warpcoven",
+  "version": "November '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Security"
+  ],
+  "compositionEn": "A WARP COVEN kill team is composed of 5 WARPCOVEN operatives selected from the following list:\n\n- SORCERER OF DESTIN *(1)*\n- SORCERER OF TEMPYRION *(1)*\n- SORCERER OF WARPFIRE *(1)*\n- RUBRIC MARINE GUNNER with one of the following options:\n  - Warpflamer; fists\n  - Soulreaper cannon *(2)*; fists\n- RUBRIC MARINE ICON BEARER\n- RUBRIC MARINE WARRIOR\n- TZAANGOR CHAMPION *(3)* with one of the following options:\n  - Greataxe\n  - Greatblade\n- TZAANGOR HORN BEARER *(3)*\n- TZAANGOR ICON BEARER *(3)*\n- TZAANGOR WARRIOR *(3)* with one of the following options:\n- Tzaangor blades\n  - Tzaangor blade & shield\n  - Autopistol; chainsword\n\n**(1):** With force stave, PSYCHIC weapons on their datacard and one of the following options:\n- Inferno bolt pistol\n- Prosperine khopesh\n- Warpflame pistol\n\n**(2):** Your kill team can only include up to one warpflame pistol and up to one soulreaper cannon.  \n\n**(3):** These operatives count as half a selection each.  \n\nYou must select at least one friendly SORCERER operative.\n\nOther than WARRIOR and GUNNER operatives, your kill team can only include each operative on this list once.",
+  "operatives": [
+    {
+      "id": "CHAOS-WC-SOD",
+      "nameEn": "Sorcerer Of Destiny",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "SORCERER",
+        "DESTINY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 71.5,
+        "silhouetteWidthMm": 50.9,
+        "headHeightMm": 60.77,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-SOD-IBP-0",
+          "weaponId": "CHAOS-WC-SOD-IBP",
+          "nameEn": "Inferno Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOD-WFP-0",
+          "weaponId": "CHAOS-WC-SOD-WFP",
+          "nameEn": "Warpflame Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOD-DB-0",
+          "weaponId": "CHAOS-WC-SOD-DB",
+          "nameEn": "Doombolt",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOD-FS-0",
+          "weaponId": "CHAOS-WC-SOD-FS",
+          "nameEn": "Force Stave",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOD-PK-0",
+          "weaponId": "CHAOS-WC-SOD-PK",
+          "nameEn": "Prosperine Khopesh",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-SOD-A-AS",
+          "nameEn": "Astartes",
+          "textEn": "During each friendly WARPCOVEN HERETIC ASTARTES operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it's two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action.\nYou cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-SOD-A-BOT",
+          "nameEn": "Boons Of Tzeentch",
+          "textEn": "Whenever you select a SORCERER operative for the battle, you must select a BOON OF TZEENTCH (below) for it to have for the battle. You cannot select each BOON OF TZEENTCH more than once per battle.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-SOD-PBF",
+          "nameEn": "Protected By Fate",
+          "textEn": "**PSYCHIC** Select one friendly WARPCOVEN operative visible to this operative. Until the start of this operative's next activation,\nuntil it is incapacitated or until this action is performed again by a friendly operative (whichever comes first),\nwhenever an operative is shooting that selected operative, you can re-roll any of your defence dice.\nThis operative cannot perform this action while within control range of an\nenemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "CHAOS-WC-SOD-RD",
+          "nameEn": "Ravage Destiny",
+          "textEn": "**PSYCHIC** Select one enemy operative visible to and within 9\" of this operative.\nUntil the start of this operative's next activation, until it is incapacitated or until this action is performed again by a friendly operative (whichever comes first),\nwhenever that enemy operative is shooting, fighting or retaliating, your opponent must re-roll their attack dice results of 6, and whenever determining control of a marker,\ntreat that enemy operative's APL stat as 1 lower. Note this is not a change to its APL stat, so\nany changes are cumulative with this.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-SOT",
+      "nameEn": "Sorcerer Of Tempyrion",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "SORCERER",
+        "TEMPYRION"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.0,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 39.95,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-SOT-IBP-0",
+          "weaponId": "CHAOS-WC-SOT-IBP",
+          "nameEn": "Inferno Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOT-WFP-0",
+          "weaponId": "CHAOS-WC-SOT-WFP",
+          "nameEn": "Warpflame Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOT-FB-0",
+          "weaponId": "CHAOS-WC-SOT-FB",
+          "nameEn": "Fluxblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOT-FS-0",
+          "weaponId": "CHAOS-WC-SOT-FS",
+          "nameEn": "Force Stave",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOT-PK-0",
+          "weaponId": "CHAOS-WC-SOT-PK",
+          "nameEn": "Prosperine Khopesh",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-SOT-A-AS",
+          "nameEn": "Astartes",
+          "textEn": "During each friendly WARPCOVEN HERETIC ASTARTES operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it's two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action.\nYou cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-SOT-A-BOT",
+          "nameEn": "Boons Of Tzeentch",
+          "textEn": "Whenever you select a SORCERER operative for the battle, you must select a BOON OF TZEENTCH (below) for it to have for the battle. You cannot select each BOON OF TZEENTCH more than once per battle.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-SOT-RR",
+          "nameEn": "Reconstitution Ritual",
+          "textEn": "**PSYCHIC** Select one friendly WARPCOVEN operative visible to and within 6\" of this operative. That operative regains up to 2D3 lost wounds.\nThis operative cannot perform this action while within control range of an enemy operative, or if a friendly operative has already performed this action during this turning point.",
+          "apCost": 1
+        },
+        {
+          "id": "CHAOS-WC-SOT-TF",
+          "nameEn": "Temporal Flux",
+          "textEn": "**PSYCHIC** Select one friendly WARPCOVEN operative visible to and within 6\" of this operative and place your Temporal Flux marker within that operative's control range.\nAt the end of that operative's next activation, if it hasn't been incapacitated and is still wholly within 6\" of your Temporal Flux marker, remove that operative from the killzone and set it back up in a\nlocation it can be placed;\nwhen it is set back up, it must have your Temporal Flux marker within its control range (or as close as possible).\nThen remove your Temporal Flux marker from the killzone. If that operative is not wholly within 6\" of your Temporal Flux marker (including if it's incapacitated), remove that marker from the killzone.\nThis operative cannot perform this action while within control range of an enemy operative, or if your\nTemporal Flux marker is currently in the killzone.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-SOW",
+      "nameEn": "Sorcerer Of Warpfire",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "PSYKER",
+        "SORCERER",
+        "WARPFIRE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.0,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 39.95,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-SOW-IBP-0",
+          "weaponId": "CHAOS-WC-SOW-IBP",
+          "nameEn": "Inferno Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOW-WFP-0",
+          "weaponId": "CHAOS-WC-SOW-WFP",
+          "nameEn": "Warpflame Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOW-FSTRM-0",
+          "weaponId": "CHAOS-WC-SOW-FSTRM",
+          "nameEn": "Firestorm",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SEEK",
+              "param": "Light"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOW-MB-0",
+          "weaponId": "CHAOS-WC-SOW-MB",
+          "nameEn": "Mindburn",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 1,
+          "critDmg": 1,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SEEK",
+              "param": "Light"
+            },
+            {
+              "id": "WR-CHAOS-WC-MINDBURN"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOW-FS-0",
+          "weaponId": "CHAOS-WC-SOW-FS",
+          "nameEn": "Force Stave",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-SOW-PK-0",
+          "weaponId": "CHAOS-WC-SOW-PK",
+          "nameEn": "Prosperine Khopesh",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-SOW-A-AS",
+          "nameEn": "Astartes",
+          "textEn": "During each friendly WARPCOVEN HERETIC ASTARTES operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it's two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action.\nYou cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-SOW-A-BOT",
+          "nameEn": "Boons Of Tzeentch",
+          "textEn": "Whenever you select a SORCERER operative for the battle, you must select a BOON OF TZEENTCH (below) for it to have for the battle. You cannot select each BOON OF TZEENTCH more than once per battle.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-SOW-AL",
+          "nameEn": "Alight",
+          "textEn": "**PSYCHIC** Select one enemy operative visible to this operative.\r Until the start of this operative's next activation, until it is incapacitated or until this action is performed again by a friendly operative (whichever comes first),\r that enemy operative gains one of your Alight tokens (if it doesn't already have one).\r Whenever a friendly WARPCOVEN operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Alight tokens, that friendly operative's weapons have the Ceaseless weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-GNR",
+      "nameEn": "Rubric Marine Gunner",
+      "moveIn": 5,
+      "apl": 3,
+      "save": 2,
+      "wounds": 15,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RUBRIC MARINE",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.6,
+        "silhouetteWidthMm": 37.7,
+        "headHeightMm": 43.01,
+        "torsoRadiusMm": 13.57,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-GNR-SRC-0",
+          "weaponId": "CHAOS-WC-GNR-SRC",
+          "nameEn": "Soulreaper Cannon",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-GNR-SRC-1",
+          "weaponId": "CHAOS-WC-GNR-SRC",
+          "nameEn": "Soulreaper Cannon",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-GNR-WFL-0",
+          "weaponId": "CHAOS-WC-GNR-WFL",
+          "nameEn": "Warpflamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-GNR-F-0",
+          "weaponId": "CHAOS-WC-GNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-GNR-A-AS",
+          "nameEn": "Astartes",
+          "textEn": "During each friendly WARPCOVEN HERETIC ASTARTES operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it's two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action.\nYou cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-GNR-A-SA",
+          "nameEn": "Sorcerous Automata",
+          "textEn": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-IB",
+      "nameEn": "Rubric Marine Icon Bearer",
+      "moveIn": 5,
+      "apl": 3,
+      "save": 2,
+      "wounds": 14,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RUBRIC MARINE",
+        "ICON BEARER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 67.4,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 57.29,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-IB-IBG-0",
+          "weaponId": "CHAOS-WC-IB-IBG",
+          "nameEn": "Inferno Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-IB-F-0",
+          "weaponId": "CHAOS-WC-IB-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-IB-A-AS",
+          "nameEn": "Astartes",
+          "textEn": "During each friendly WARPCOVEN HERETIC ASTARTES operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it's two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action.\nYou cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-IB-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this isn't a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-IB-A-SA",
+          "nameEn": "Sorcerous Automata",
+          "textEn": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-WAR",
+      "nameEn": "Rubric Marine Warrior",
+      "moveIn": 5,
+      "apl": 3,
+      "save": 2,
+      "wounds": 14,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "RUBRIC MARINE",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.2,
+        "silhouetteWidthMm": 32.1,
+        "headHeightMm": 43.52,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-WAR-IBG-0",
+          "weaponId": "CHAOS-WC-WAR-IBG",
+          "nameEn": "Inferno Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-WAR-F-0",
+          "weaponId": "CHAOS-WC-WAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-WAR-A-AS",
+          "nameEn": "Astartes",
+          "textEn": "During each friendly WARPCOVEN HERETIC ASTARTES operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it's two Shoot actions and a soulreaper cannon or a warpflamer is selected for both, 1 additional AP must be spent for the second action.\nYou cannot select the same PSYCHIC ranged weapon more than once per activation.\nEach friendly WARPCOVEN HERETIC ASTARTES operative can counteract regardless of its order. Whenever a friendly WARPCOVEN SORCERER does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-WAR-A-SA",
+          "nameEn": "Sorcerous Automata",
+          "textEn": "Whenever this operative is activated, subtract 1 from its APL stat until the end of that activation, unless a friendly WARPCOVEN SORCERER operative is within 9\" of it.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-WAR-A-SAP",
+          "nameEn": "Slow And Purposeful",
+          "textEn": "Whenever this operative is shooting, if it hasn't performed the Charge or Reposition action during the activation, or if it is a counteraction, its ranged weapons have the Ceaseless weapon rule.\nNote this operative isn't restricted from performing these actions after shooting.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-TZC",
+      "nameEn": "Tzaangor Champion",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "CHAMPION"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 71.8,
+        "silhouetteWidthMm": 37.5,
+        "headHeightMm": 61.03,
+        "torsoRadiusMm": 13.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-TZC-GA-0",
+          "weaponId": "CHAOS-WC-TZC-GA",
+          "nameEn": "Greataxe",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-TZC-GB-0",
+          "weaponId": "CHAOS-WC-TZC-GB",
+          "nameEn": "Greatblade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-TZHB",
+      "nameEn": "Tzaangor Horn Bearer",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "HORN BEARER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.7,
+        "silhouetteWidthMm": 40.6,
+        "headHeightMm": 47.34,
+        "torsoRadiusMm": 14.62,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-TZHB-D-0",
+          "weaponId": "CHAOS-WC-TZHB-D",
+          "nameEn": "Dagger",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-TZHB-BH",
+          "nameEn": "Brayhorn",
+          "textEn": "Until the Ready step of the next Strategy phase, add 1\" to the Move stat of friendly WARPCOVEN TZAANGOR operatives.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-TZIB",
+      "nameEn": "Tzaangor Icon Bearer",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "ICON BEARER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 71.6,
+        "silhouetteWidthMm": 54.3,
+        "headHeightMm": 60.86,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-TZIB-D-0",
+          "weaponId": "CHAOS-WC-TZIB-D",
+          "nameEn": "Dagger",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-TZIB-A-HB",
+          "nameEn": "Herd Banner",
+          "textEn": "Whenever an attack dice inflicts Normal damage of 3 or more on a friendly WARPCOVEN TZAANGOR operative that's visible to and within 3\" of this operative, subtract 1 from that inflicted damage.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-TZIB-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this is not a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-WC-TZWAR",
+      "nameEn": "Tzaangor Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "WARPCOVEN",
+        "CHAOS",
+        "TZAANGOR",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 56.9,
+        "silhouetteWidthMm": 41.0,
+        "headHeightMm": 48.36,
+        "torsoRadiusMm": 14.76,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-WC-TZWAR-AP-0",
+          "weaponId": "CHAOS-WC-TZWAR-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-TZWAR-CS-0",
+          "weaponId": "CHAOS-WC-TZWAR-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-WC-TZWAR-TBS-0",
+          "weaponId": "CHAOS-WC-TZWAR-TBS",
+          "nameEn": "Tzaangor Blade & Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-CHAOS-WC-SHIELD"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-WC-TZWAR-TB-0",
+          "weaponId": "CHAOS-WC-TZWAR-TB",
+          "nameEn": "Tzaangor Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BALANCED"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-WC-TZWAR-A-RH",
+          "nameEn": "Relic Hunters",
+          "textEn": "Once per battle, one friendly WARPCOVEN TZAANGOR WARRIOR can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP if that friendly operative is within your opponent's territory.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-WC-TZWAR-A-SH",
+          "nameEn": "*Shield",
+          "textEn": "This operative has a 4+ Save stat, and whenever it's fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-WC-S-AW",
+      "type": "strategy",
+      "nameEn": "Aetherial Warding",
+      "textEn": "Whenever an operative is shooting a friendly WARPCOVEN operative, weapons with the Piercing 1 weapon rule have the Piercing Crits 1 weapon rule instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-S-BOS",
+      "type": "strategy",
+      "nameEn": "Brotherhood Of Sorcerers",
+      "textEn": "Friendly WARPCOVEN SORCERER operatives' PSYCHIC weapons have the Balanced weapon rule, or Ceaseless instead if another friendly WARPCOVEN SORCERER operative is within 9\" of that operative.  \r **Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)  \r **Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-S-FIIMW",
+      "type": "strategy",
+      "nameEn": "Fate Itself Is My Weapon",
+      "textEn": "Roll 2D6 and reserve them (put them to one side).\r In the following Firefight phase, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls,\r you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's);\r that replacement die cannot be changed or re-rolled or retained as a success or critical success if it is not, and is discarded at the end of that sequence.\r Then, if the combined result of both reserved dice was less than 9, discard the other die.\r You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-S-SH",
+      "type": "strategy",
+      "nameEn": "Savage Herd",
+      "textEn": "Friendly WARPCOVEN TZAANGOR operatives' melee weapons have the Accurate 1 weapon rule.\nWhenever a friendly WARPCOVEN TZAANGOR operative is assisted by a friendly WARPCOVEN operative, or is fighting while visible to and within 6\" of a friendly WARPCOVEN SORCERER operative,\nthat friendly WARPCOVEN TZAANGOR operative's melee weapons also have the Severe weapon rule.  \n**Severe:** If you do not retain any critical successes, you can change one of your normal successes to a critical success. Any rules that take effect as a result of retaining a critical success (e.g. Devastating, Piercing Crits, etc.) still do.  \n**Accurate 1:** You can retain 1 Attack Die as a normal success without rolling it.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-T-AID",
+      "type": "firefight",
+      "nameEn": "All Is Dust",
+      "textEn": "Use this firefight ploy when an attack die inflicts Normal Dmg on a friendly WARPCOVEN RUBRIC MARINE operative. That attack die inflicts 1 damage instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-T-CP",
+      "type": "firefight",
+      "nameEn": "Capricious Plan",
+      "textEn": "Use this firefight ploy at the end of a friendly WARPCOVEN SORCERER operative's activation.\r That friendly operative can immediately perform a free Dash action (even if it's performed an action that prevents it from performing the Dash action), and/or you can change its order instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-T-MH",
+      "type": "firefight",
+      "nameEn": "Mutant Herd",
+      "textEn": "Use this firefight ploy when a friendly WARPCOVEN TZAANGOR operative is activated. Select one other ready friendly WARPCOVEN TZAANGOR operative visible to and within 2\" of it to activate at the same time.\nComplete their activations action by action in any order.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-WC-T-PB",
+      "type": "firefight",
+      "nameEn": "Psychic Cabal",
+      "textEn": "Use this firefight ploy when a friendly WARPCOVEN SORCERER operative is activated.\r Select one other friendly WARPCOVEN SORCERER operative visible to and within 9\" of that operative,\r then select one of that other friendly operative's PSYCHIC unique actions or PSYCHIC ranged weapons for that first friendly operative to have until the end of its activation.  \nYou cannot select a PSYCHIC ranged weapon that has been used by that other friendly operative during this turning point, and that other friendly operative cannot use the selected weapon during this turning point.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-WC-ER",
+      "nameEn": "Ensorcelled Rounds",
+      "textEn": "Friendly WARPCOVEN operatives' inferno boltguns, inferno bolt pistols and autopistols have the Devastating 1 weapon rule."
+    },
+    {
+      "id": "CHAOS-WC-DMW",
+      "nameEn": "Daemonmaw Weapons",
+      "textEn": "Add 1 to the Atk stat of friendly WARPCOVEN RUBRIC MARINE operatives' melee weapons. Whenever a friendly WARPCOVEN RUBRIC MARINE operative is retaliating, its melee weapons have the Accurate 1 weapon rule."
+    },
+    {
+      "id": "CHAOS-WC-SS",
+      "nameEn": "Sorcerous Scrolls",
+      "textEn": "Once per battle, when a friendly WARPCOVEN SORCERER operative is activated or counteracts, you can select a different BOON OF TZEENTCH for it to have until the end of the battle (it loses any it previously had). It cannot be the same BOON OF TZEENTCH any other friendly operative has."
+    },
+    {
+      "id": "CHAOS-WC-AR",
+      "nameEn": "Arcane Robes",
+      "textEn": "Whenever an attack dice would inflict Critical Dmg on a friendly WARPCOVEN SORCERER operative, you can choose for that attack dice to inflict Normal Dmg instead.\nYou cannot use this rule for each friendly WARPCOVEN SORCERER operative more than once per turning point."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-WC-TA-LEDE",
+      "nameEn": "Leader - Destiny",
+      "textEn": "You must select at least one friendly SORCERER operative, and one of your selected SORCERER operatives must have the LEADER keyword for the battle.\nAdd 1 to that LEADER operative's Wounds stat for the battle."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOINSI",
+      "nameEn": "[BOT] Incorporeal Sight",
+      "textEn": "This operative's ranged weapons have\nthe Saturate weapon rule. Whenever\nthis operative is shooting, enemy\noperatives cannot be obscured."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOTIWA",
+      "nameEn": "[BOT] Time-Walk",
+      "textEn": "Add 1\" to this operative's Move stat."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOECFRTHWA",
+      "nameEn": "[BOT] Echoes From The Warp",
+      "textEn": "Whenever you counteract with this operative, you can change its order first, and it can perform an additional 1AP action for free during that counteraction, but both actions must be different."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOWASW",
+      "nameEn": "[BOT] Warp Swell",
+      "textEn": "Add 1 to the Normal Dmg stat of this operative's melee weapons."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOIMFL",
+      "nameEn": "[BOT] Immaterial Flight",
+      "textEn": "Once per turning point, when this operative is performing the Charge or Reposition action during its activation, it can FLY.\nIf it does, don't move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat of its original location, measuring the horizontal distance only.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Gallowdark), this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point\n(in other words, it cannot FLY through an open hatchway).  \n\nNote that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it's the Charge action, it cannot be set up within control range of an enemy operative."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOTWOFFA",
+      "nameEn": "[BOT] Twist Of Fate",
+      "textEn": "This operative's PSYCHIC ranged weapons have the Piercing Crits 1 weapon rule."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOMUAP",
+      "nameEn": "[BOT] Mutant Appendage",
+      "textEn": "Having an enemy operative within this operative's control range does not prevent it from performing the Pick Up Marker or mission actions.  \n\nOnce per activation, this operative can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOASBO",
+      "nameEn": "[BOT] Astral Bombardment",
+      "textEn": "Select one of this operative's PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2.  \nIf you select Firestorm or Mindburn (SORCERER OF WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both)."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOASBODO",
+      "nameEn": "[BOT] Astral Bombardment (Doombolt)",
+      "textEn": "Select one of this operative's PSYCHIC ranged weapons. That weapon has the Devastating 1 weapon rule. If you select a doombolt, it has the 2\" Devastating 2 weapon rule instead of Devastating 2.  \nIf you select Firestorm or Mindburn (SORCERER OF WARPFIRE), whenever that operative performs the Shoot action, select the Seek Light or Devastating 1 weapon rule for that weapon to have until the end of the action (it cannot have both)."
+    },
+    {
+      "id": "CHAOS-WC-TA-BOMAOFTHIM",
+      "nameEn": "[BOT] Master Of The Immaterium",
+      "textEn": "Add 3\" to the distance requirements of this operative's PSYCHIC actions that have a distance requirement.   \nNote that for the SORCERER OF TEMPYRION's Temporal Flux action, this boon only affects the distance in the first effect of that rule."
+    },
+    {
+      "id": "CHAOS-WC-TA-LETE",
+      "nameEn": "Leader - Tempyrion",
+      "textEn": "You must select at least one friendly SORCERER operative, and one of your selected SORCERER operatives must have the LEADER keyword for the battle.\nAdd 1 to that LEADER operative's Wounds stat for the battle."
+    },
+    {
+      "id": "CHAOS-WC-TA-LEWA",
+      "nameEn": "Leader - Warpfire",
+      "textEn": "You must select at least one friendly SORCERER operative, and one of your selected SORCERER operatives must have the LEADER keyword for the battle.\nAdd 1 to that LEADER operative's Wounds stat for the battle."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-CHAOS-WC-MINDBURN",
+      "nameEn": "Mindburn",
+      "textEn": " In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Mindburn tokens (if it does not already have one)\nuntil the end of its next activation, until it's incapacitated or until a friendly operative uses this weapon again (whichever comes first).\nWhenever an operative has one of your Mindburn tokens, worsen the Hit stat of its weapons by 1 (this is not cumulative with being injured).",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "a4017c871ec944795c69c5d07a5278159de3bccae3063bb9a47b722bc8077158"
+    },
+    {
+      "id": "WR-CHAOS-WC-SHIELD",
+      "nameEn": "Shield",
+      "textEn": "This operative has a 4+ Save stat, and whenever it's fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "61cecc53f9eecbcd1ba0af4173db440283e9014828faa1f25533a43e0846d49c"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "49fa9bbe2ba058896289f7ac644d51eae6fd3fff48a00c1b6cafab782a32c3a0",
+    "version": "November '26",
+    "compositionHash": "416b71c63228be13dd765b7ccedc38ed7a840756ed8241cfd086149565f47362"
+  }
+}

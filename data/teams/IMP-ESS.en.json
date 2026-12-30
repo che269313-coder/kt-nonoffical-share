@@ -1,0 +1,809 @@
+{
+  "killteamId": "IMP-ESS",
+  "factionId": "IMP",
+  "nameEn": "Elucidian Starstriders",
+  "version": "November '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Security"
+  ],
+  "compositionEn": "Note that you do not select your operatives from a list.\nThis kill team's operatives are specified.\n\nAn ELUCIDIAN STARSTRIDERS kill team is composed of every ELUCIDIAN STARSTRIDER operative in the following list:\n\n- 1 ELUCIA VHANE\n- 1 CANID\n- 1 DEATH CULT EXECUTIONER\n- 1 LECTRO-MAESTER\n- 1 REJUVENAT ADEPT\n- 1 VOIDMASTER\n- 3 VOIDSMAN with lasgun and gun butt\n- 1 VOIDSMAN with rotor cannon and gun butt\n",
+  "operatives": [
+    {
+      "id": "IMP-ESS-EV",
+      "nameEn": "Elucia Vhane",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "LEADER",
+        "ELUCIA VHANE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 49.7,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 42.25,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-EV-HRP-0",
+          "weaponId": "IMP-ESS-EV-HRP",
+          "nameEn": "Heirloom Relic Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-SEEK",
+              "param": "Light"
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-EV-MMCR-0",
+          "weaponId": "IMP-ESS-EV-MMCR",
+          "nameEn": "Monomolecular Cane-Rapier",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-EV-A-DF",
+          "nameEn": "Disruption Field",
+          "textEn": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-EV-A-DL",
+          "nameEn": "Digital Lasers",
+          "textEn": "Whenever this operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-EV-A-ML",
+          "nameEn": "Merciless",
+          "textEn": "Whenever this operative is shooting against, fighting against or retaliating against an enemy operative that was already wounded when the action started, this operative's weapons have the Balanced weapon rule;\r if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-EV-A-PSA",
+          "nameEn": "Privateer Support Assets",
+          "textEn": "Once per firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.  \n \nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target's cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\n\n|**Name**|**ATK**|**HIT**|**DMG**|\n|---|:---:|:---:|:---:|\n|Archeotech Beam|4|3+|6/7|\n|Heavy (Repos), Piercing 2, Silent||||\n|Plasma Battery|5|4+|5/6|\n|Heavy (Repos), Lethal 5+, Piercing 1, Silent||||\n|Macrocannon|5|4|4/5|\n|Heavy (Repos), Piercing Crit 1, Saturate, Silent, Torrent 2\"||||\n|Guided Shell|5|4+|3/4|\n|Heavy (Repos), Blast 2\", Silent||||\n|Cluster Bomb|5|4+|2/3|\n|Heavy (Repos), Blast 3\", Silent||||",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-EV-A-RTM",
+          "nameEn": "Reputation To Maintain",
+          "textEn": "The first time this operative incapacitates an enemy operative during the battle, you can either gain 1 additional CP or use an additional WARRANT OF TRADE rule\n(up to five uses per battle, instead of four). Note that you still cannot use the same WARRANT OF TRADE rule more than once per battle.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-EV-A-WOT",
+          "nameEn": "Warrant Of  Trade",
+          "textEn": "Up to four times per battle, you can use a WARRANT OF TRADE rule (below). Each one specifies when it can be used, and you cannot use the same WARRANT OF TRADE rule more than once per battle.  \n  \n\n**Consideration**\n- When: In the Select Operatives step, after revealing your equipment options.\n- Effect: Select one additional equipment option. It cannot be an option you have previously selected.\n  \n\n**Coordinate**  \n\n- When: At the end of the Select Operatives step.\nEffect: You gain 1 additional CP.\n  \n\n**Coerce**\n- When: At the start of the Set Up Operatives step.\n- Effect: Your opponent must set up all of their operatives before you set up any. Additionally, select one of the following options:\n\n- Your opponent must set up all of their equipment before you set up any.\n- You can set up all of your equipment before your opponent sets up any.\n\n  \n\n\n**Explore**  \n\n- When: STRATEGIC GAMBIT in the first turning point.\n- Effect: Perform a free Reposition action with D3 friendly ELUCIDIAN STARSTRIDER operatives that are wholly within your drop zone. Each that does so must end that move wholly within 4\" of your drop zone.\n  \n\n\n**Bribe**  \n\n- When: It's your turn to activate an operative.\n- Effect: You can skip that activation.\n  \n\n\n**Seize**  \n\n- When: In the Strategy phase, after rolling off to decide initiative.\n- Effect: You can re-roll your dice.\n  \n\n\n**Adaptable Terms (Approved Ops only)**  \n\n- When: At the end of the second turning point.\n- Effect: Select a new tac op or a new primary op. If you select a new tac op, any points scored from the previous tac op are discarded.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-ESS-CAN",
+      "nameEn": "Canid",
+      "moveIn": 8,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "CANID"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 27.6,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 23.46,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-CAN-VB-0",
+          "weaponId": "IMP-ESS-CAN-VB",
+          "nameEn": "Vicious Bite",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-CAN-A-BST",
+          "nameEn": "Beast",
+          "textEn": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Gather, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren't on its datacard.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-CAN-A-LC",
+          "nameEn": "Loyal Companion",
+          "textEn": "Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force them to select this operative to fight against instead.\nWhenever an enemy operative ends the Charge action within control range of another friendly ELUCIDIAN STARSTRIDER operative within 3\" of this operative, if this operative isn't within control range of enemy operatives,\nthis operative can immediately perform a free Charge action (you can change its order to Engage to do so, but must end that move within control range of that enemy operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-CAN-A-PSA",
+          "nameEn": "Privateer Support Assets",
+          "textEn": "Once per firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.  \n \nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target's cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\n\n|**Name**|**ATK**|**HIT**|**DMG**|\n|---|:---:|:---:|:---:|\n|Archeotech Beam|4|3+|6/7|\n|Heavy (Repos), Piercing 2, Silent||||\n|Plasma Battery|5|4+|5/6|\n|Heavy (Repos), Lethal 5+, Piercing 1, Silent||||\n|Macrocannon|5|4|4/5|\n|Heavy (Repos), Piercing Crit 1, Saturate, Silent, Torrent 2\"||||\n|Guided Shell|5|4+|3/4|\n|Heavy (Repos), Blast 2\", Silent||||\n|Cluster Bomb|5|4+|2/3|\n|Heavy (Repos), Blast 3\", Silent||||",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-CAN-GAT",
+          "nameEn": "Gather",
+          "textEn": "Perform a free Dash or Reposition action with this operative. During that move, you can perform a free Pick Up Marker or Place Marker action with this operative\n(you can determine control during that action to do so), and any remaining move distance it had from the Dash or Reposition action can be used after it does so.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-ESS-DCE",
+      "nameEn": "Death Cult Executioner",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "DEATH CULT EXECUTIONER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 43.9,
+        "silhouetteWidthMm": 25.1,
+        "headHeightMm": 37.31,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-DCE-DM-0",
+          "weaponId": "IMP-ESS-DCE-DM",
+          "nameEn": "Dartmask",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 1,
+          "critDmg": 1,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-DCE-PW-0",
+          "weaponId": "IMP-ESS-DCE-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-DCE-A-BS",
+          "nameEn": "Bladed Stance",
+          "textEn": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-DCE-A-RR",
+          "nameEn": "Rapid Reflexes",
+          "textEn": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-DCE-A-ZL",
+          "nameEn": "Zealot",
+          "textEn": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-DCE-TA",
+          "nameEn": "Trained Assassin",
+          "textEn": "Change this operative's order.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-ESS-LM",
+      "nameEn": "Lectro-Maester",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "LECTRO-MAESTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.5,
+        "silhouetteWidthMm": 25.9,
+        "headHeightMm": 43.77,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-LM-VP-0",
+          "weaponId": "IMP-ESS-LM-VP",
+          "nameEn": "Voltaic Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-LM-GB-0",
+          "weaponId": "IMP-ESS-LM-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-LM-A-MOTMC",
+          "nameEn": "Missionary Of The Martian Creed",
+          "textEn": "Once during each of this operative's activations, it can perform the Pick Up Marker, Place Marker or a mission action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-LM-A-VGA",
+          "nameEn": "Voltagheist Array",
+          "textEn": "Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative that's within 4\" of this operative, you can re-roll one of your defence dice.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-LM-CVG",
+          "nameEn": "Calibrate Voltagheist",
+          "textEn": "Select one of the following effects to last until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first):\n- Charge: This operative's voltaic pistol has the Lethal 4+ weapon rule.\n- Field: Whenever an enemy operative ends the Charge, Dash, Fall Back or Reposition action visible to and within 4\" of this operative, inflict D6 damage on that enemy operative.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-ESS-REJAD",
+      "nameEn": "Rejuvenat Adept",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "MEDIC",
+        "REJUVENAT ADEPT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 41.1,
+        "silhouetteWidthMm": 29.1,
+        "headHeightMm": 34.94,
+        "torsoRadiusMm": 10.48,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-REJAD-LP-0",
+          "weaponId": "IMP-ESS-REJAD-LP",
+          "nameEn": "Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-REJAD-SC-0",
+          "weaponId": "IMP-ESS-REJAD-SC",
+          "nameEn": "Scalpel Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-REJAD-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly ELUCIDIAN STARSTRIDER operative would be incapacitated while visible to and within 3\" of this operative,\r you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn't incapacitated, has 3 wounds remaining, and cannot be incapacitated for the remainder of that action.\r After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's control range.\r If this rule was used during that friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it is a Shoot action and this operative would be a primary or secondary target.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-REJAD-A-NH",
+          "nameEn": "Normaliser Helm",
+          "textEn": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is within 6\" of this operative, you can ignore any changes to that operative's stats from being injured (including its weapons' stats).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-REJAD-HS",
+          "nameEn": "Healing Serum",
+          "textEn": "Select one friendly ELUCIDIAN STARSTRIDER operative within this operative's control range to regain up to D3+3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-ESS-VMST",
+      "nameEn": "Voidmaster",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "NAVIS",
+        "VOIDMASTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.7,
+        "silhouetteWidthMm": 34.4,
+        "headHeightMm": 38.0,
+        "torsoRadiusMm": 12.38,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-VMST-ASG-0",
+          "weaponId": "IMP-ESS-VMST-ASG",
+          "nameEn": "Artificer Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-VMST-ASG-1",
+          "weaponId": "IMP-ESS-VMST-ASG",
+          "nameEn": "Artificer Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-ESS-VMST-RLP-0",
+          "weaponId": "IMP-ESS-VMST-RLP",
+          "nameEn": "Relic Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-VMST-GB-0",
+          "weaponId": "IMP-ESS-VMST-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-VMST-A-DISC",
+          "nameEn": "Disciplinarian",
+          "textEn": "**SUPPORT** Whenever another friendly NAVIS operative is within 3\" of this operative, that friendly operative's ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule;\r if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-VMST-A-HRD",
+          "nameEn": "Hardy",
+          "textEn": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-VMST-A-PSA",
+          "nameEn": "Privateer Support Assets",
+          "textEn": "Once per firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.  \n \nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target's cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\n\n|**Name**|**ATK**|**HIT**|**DMG**|\n|---|:---:|:---:|:---:|\n|Archeotech Beam|4|3+|6/7|\n|Heavy (Repos), Piercing 2, Silent||||\n|Plasma Battery|5|4+|5/6|\n|Heavy (Repos), Lethal 5+, Piercing 1, Silent||||\n|Macrocannon|5|4|4/5|\n|Heavy (Repos), Piercing Crit 1, Saturate, Silent, Torrent 2\"||||\n|Guided Shell|5|4+|3/4|\n|Heavy (Repos), Blast 2\", Silent||||\n|Cluster Bomb|5|4+|2/3|\n|Heavy (Repos), Blast 3\", Silent||||",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-VMST-UCF",
+          "nameEn": "Uncompromising Fire",
+          "textEn": "Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select its relic laspistol for one action and its artificer shotgun (close range) for the other (in any order).\nThis operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative or during an activation in which it performed the Shoot action (or vice versa).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-ESS-VM",
+      "nameEn": "Voidsman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "ELUCIDIAN STARSTRIDER",
+        "IMPERIUM",
+        "NAVIS",
+        "VOIDSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.5,
+        "silhouetteWidthMm": 31.4,
+        "headHeightMm": 33.57,
+        "torsoRadiusMm": 11.3,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-ESS-VM-LG-0",
+          "weaponId": "IMP-ESS-VM-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-ESS-VM-RC-0",
+          "weaponId": "IMP-ESS-VM-RC",
+          "nameEn": "Rotor Cannon",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-VM-RC-1",
+          "weaponId": "IMP-ESS-VM-RC",
+          "nameEn": "Rotor Cannon",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-ESS-VM-GB-0",
+          "weaponId": "IMP-ESS-VM-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-ESS-VM-A-CM",
+          "nameEn": "Crewmen",
+          "textEn": "Once per turning point, if you have not used a PRIVATEER SUPPORT ASSET during this turning point, you can counteract with one friendly VOIDSMAN operative that has a Conceal order,\nbut you cannot perform any actions other than Shoot, and you must use a PRIVATEER SUPPORT ASSET to do so.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-ESS-VM-A-PSA",
+          "nameEn": "Privateer Support Assets",
+          "textEn": "Once per firefight phase, when a friendly ELUCIDIAN STARSTRIDER NAVIS or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs the Shoot action, you can select one of the following PRIVATEER SUPPORT ASSET ranged weapons for it to use. You cannot use each PRIVATEER SUPPORT ASSET more than once per battle.  \n \nWhenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that while this can affect the target's cover save, you must still select a valid target as normal. In other words, the shot is guided by an operative in the killzone, but it comes from above.\n\n|**Name**|**ATK**|**HIT**|**DMG**|\n|---|:---:|:---:|:---:|\n|Archeotech Beam|4|3+|6/7|\n|Heavy (Repos), Piercing 2, Silent||||\n|Plasma Battery|5|4+|5/6|\n|Heavy (Repos), Lethal 5+, Piercing 1, Silent||||\n|Macrocannon|5|4|4/5|\n|Heavy (Repos), Piercing Crit 1, Saturate, Silent, Torrent 2\"||||\n|Guided Shell|5|4+|3/4|\n|Heavy (Repos), Blast 2\", Silent||||\n|Cluster Bomb|5|4+|2/3|\n|Heavy (Repos), Blast 3\", Silent||||",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-ESS-S-LP",
+      "type": "strategy",
+      "nameEn": "Lethal Proximity",
+      "textEn": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is shooting an operative within 6\" of it, that friendly operative's ranged weapons (excluding PRIVATEER SUPPORT ASSET weapons) have the Balanced weapon rule.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-S-QM",
+      "type": "strategy",
+      "nameEn": "Quick March",
+      "textEn": "Whenever a friendly ELUCIDIAN STARSTRIDER operative performs the Reposition action during its activation, you can use this rule. If you do, add 1\" to its Move stat until the end of that activation, but it must end that move closer to your opponent's drop zone and cannot use a PRIVATEER SUPPORT ASSET during that activation.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-S-SC",
+      "type": "strategy",
+      "nameEn": "Stake Claim",
+      "textEn": "Place your Claim marker in the killzone. Whenever a friendly ELUCIDIAN STARSTRIDER operative is shooting against (excluding with PRIVATEER SUPPORT ASSET weapons), fighting against or retaliating against an enemy operative that's within 3\" of that marker, in the Roll Attack Dice step, you can retain one of your fails as a normal success instead of discarding it, or retain one of your normal successes as a critical success instead. At the end of the turning point, remove your Claim marker from the killzone.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-S-UX",
+      "type": "strategy",
+      "nameEn": "Undaunted Explorers",
+      "textEn": "The first time an attack dice inflicts damage on each friendly ELUCIDIAN STARSTRIDER operative during the turning point in the Resolve Attack Dice step, you can halve that inflicted damage (rounding up, to a minimum of 2).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-T-CA",
+      "type": "firefight",
+      "nameEn": "Combined Arms",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly ELUCIDIAN STARSTRIDER operative, if it's shooting an enemy operative that's been shot by another friendly ELUCIDIAN STARSTRIDER operative during this turning point. You can re-roll any of your attack dice. You cannot use this ploy while shooting with a PRIVATEER SUPPORT ASSET.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-T-GE",
+      "type": "firefight",
+      "nameEn": "Great Endurance",
+      "textEn": "Use this firefight ploy during a friendly ELUCIDIAN STARSTRIDER NAVIS operative's activation. Until the end of the activation, add 1 to its APL stat.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-T-SURV",
+      "type": "firefight",
+      "nameEn": "Survivalist",
+      "textEn": "Use this firefight ploy when a friendly ELUCIDIAN STARSTRIDER operative is activated. That friendly operative regains up to D3+2 lost wounds and during that activation you can ignore any changes to its APL stat.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-ESS-T-WD",
+      "type": "firefight",
+      "nameEn": "Well-Drilled",
+      "textEn": "Use this firefight ploy when a friendly ELUCIDIAN STARSTRIDER NAVIS operative is activated. Select one other ready friendly ELUCIDIAN STARSTRIDER NAVIS operative visible to and within 3\" of that operative.\nWhen that first friendly operative is expended, you can activate that other friendly operative before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-ESS-AUS",
+      "nameEn": "Armoured Undersuit",
+      "textEn": "Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative that has a 5+ Save stat (excluding CANID), you can retain one of your defence dice results of 4 as a normal success."
+    },
+    {
+      "id": "IMP-ESS-HSCP",
+      "nameEn": "Hot Shot Capacitor Pack",
+      "textEn": "Up to twice per turning point, whenever a friendly ELUCIDIAN STARSTRIDER operative is performing the Shoot action and you select a laspistol, lasgun or relic laspistol, you can use this rule.\nIf you do, until the end of the turning point, add 1 to both Dmg stats of that weapon and it has the Hot and Piercing Crits 1 weapon rules."
+    },
+    {
+      "id": "IMP-ESS-ICUL",
+      "nameEn": "Improved Coordinates Uplink",
+      "textEn": "Whenever a friendly ELUCIDIAN STARSTRIDER operative is using a PRIVATEER SUPPORT ASSET, if the target is within 6\" of a friendly ELUCIDIAN STARSTRIDER NAVIS operative, the target cannot be obscured and that weapon has the Saturate weapon rule."
+    },
+    {
+      "id": "IMP-ESS-RG",
+      "nameEn": "Rapid Gunnery",
+      "textEn": "Once per battle, when selecting a PRIVATEER SUPPORT ASSET, you can select one that has already been used during the battle. This takes precedence over the normal PRIVATEER SUPPORT ASSET rules."
+    }
+  ],
+  "teamAbilities": [],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [
+    {
+      "sourceId": "IMP-ESS-EV-A-WOT",
+      "sourcePath": "operatives[0].abilities",
+      "reason": "Warrant Of Trade faction ability resides on Elucia Vhane datacard"
+    },
+    {
+      "sourceId": "IMP-ESS-EV-A-PSA",
+      "sourcePath": "operatives[*].abilities",
+      "reason": "Privateer Support Assets shared across operative datacards (EV/CAN/VMST/VM)"
+    }
+  ],
+  "sourceFingerprints": {
+    "rawFileSha256": "d80c6bd99941f351fc7dfca5058847cee3ddefb677a8f148cac493ea2ccdca66",
+    "version": "November '26",
+    "compositionHash": "68c260f78008d09a009f455db098e19b2578c1be16b38e36900674041bf9abeb"
+  }
+}

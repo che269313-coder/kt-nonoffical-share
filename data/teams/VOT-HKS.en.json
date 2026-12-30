@@ -1,0 +1,1388 @@
+{
+  "killteamId": "VOT-HKS",
+  "factionId": "VOT",
+  "nameEn": "Hearthkyn Salvagers",
+  "version": "April '26",
+  "season": "Gallowdark",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Security"
+  ],
+  "compositionEn": "A HEARTHKYN SALVAGERS kill team is composed of:\n\n- 1 HEARTHKYN SALVAGER THEYN operative with one option from each of the following:\n  - Autoch-pattern bolt pistol, Autoch-pattern bolter, bolt revolver, EtaCarn plasma pistol, ion blaster or ion pistol\n  - Concussion gauntlet or plasma weapon\n- 9 HEARTHKYN SALVAGER operatives selected from the following list:\n  - DOZR\n  - FIELD MEDIC\n  - GRENADIER\n  - JUMP PACK WARRIOR\n  - KINLYNK*\n  - KOGNITAAR*\n  - LOKATR*\n  - LUGGER*\n  - WARRIOR*\n  - GUNNER with one of the following options:\n    - EtaCarn plasma beamer; fists\n    - HYLas auto rifle; fists\n    - HYLas rotary cannon; fists\n    - L7 missile launcher; fists\n    - Magna rail rifle; fists\n\nOther than GUNNER and WARRIOR operatives, your kill team can only include each operative on this list once.  \n\nYour kill team can only include up to three GUNNER operatives (each must have a different option).\n\n*With one of the following options:\n\n- Autoch-pattern bolter; fists\n- Ion blaster; fists\n",
+  "operatives": [
+    {
+      "id": "VOT-HKS-TH",
+      "nameEn": "Hearthkyn Theyn",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "LEADER",
+        "THEYN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.6,
+        "silhouetteWidthMm": 29.1,
+        "headHeightMm": 34.51,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-TH-APBP-0",
+          "weaponId": "VOT-HKS-TH-APBP",
+          "nameEn": "Autoch-Pattern Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-APB-0",
+          "weaponId": "VOT-HKS-TH-APB",
+          "nameEn": "Autoch-Pattern Bolter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-BR-0",
+          "weaponId": "VOT-HKS-TH-BR",
+          "nameEn": "Bolt Revolver",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-ECPP-0",
+          "weaponId": "VOT-HKS-TH-ECPP",
+          "nameEn": "EtaCarn Plasma Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-IB-0",
+          "weaponId": "VOT-HKS-TH-IB",
+          "nameEn": "Ion Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-IP-0",
+          "weaponId": "VOT-HKS-TH-IP",
+          "nameEn": "Ion Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-CG-0",
+          "weaponId": "VOT-HKS-TH-CG",
+          "nameEn": "Concussion Gauntlet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-TH-PW-0",
+          "weaponId": "VOT-HKS-TH-PW",
+          "nameEn": "Plasma Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-TH-A-EOTA",
+          "nameEn": "Eye Of The Ancestors",
+          "textEn": "**STRATEGIC GAMBIT** Select one enemy operative, or up to two enemy operatives if three or more friendly HEARTHKYN SALVAGER operatives are incapacitated.\nEach of those enemy operatives gains one of your Grudge tokens.",
+          "apCost": null
+        },
+        {
+          "id": "VOT-HKS-TH-A-WC",
+          "nameEn": "Weavefield Crest",
+          "textEn": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-th.webp?v=12a75769",
+      "miniUrl": "/art/miniatures/vot-hks-th.webp?v=8e647b6c"
+    },
+    {
+      "id": "VOT-HKS-DO",
+      "nameEn": "Hearthkyn Dozr",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "DOZR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 34.4,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 29.24,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-DO-APBP-0",
+          "weaponId": "VOT-HKS-DO-APBP",
+          "nameEn": "Autoch-Pattern Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-DO-CK-0",
+          "weaponId": "VOT-HKS-DO-CK",
+          "nameEn": "Concussion Knux",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-DO-A-BR",
+          "nameEn": "Brawler",
+          "textEn": "Whenever this operative is fighting or retaliating:\n\n- Enemy operatives cannot assist.\n- If it is incapacitated, you can strike the enemy operative in that sequence with one of your unresolved successes before it's removed from the killzone.\n- Normal Dmg of 4 or more inflicts 1 less damage on it.",
+          "apCost": null
+        },
+        {
+          "id": "VOT-HKS-DO-KS",
+          "nameEn": "Knux Smash",
+          "textEn": "Select one enemy operative within this operative's control range.\nYou can move that enemy operative up to 3\" to a location it can be placed.\nThen inflict D3+1 damage on it (even if you don't move it); if the D3 result is a 3, also subtract 1 from that enemy operative's APL stat until the end of its next activation.\nThis operative can then immediately perform a free Charge action (even if it's already performed the Charge action during that activation), but cannot move more than 3\" during that action.\nThis operative cannot perform this action unless an enemy operative is within its control range.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-do.webp?v=8571a6de",
+      "miniUrl": "/art/miniatures/vot-hks-do.webp?v=08cf0f28"
+    },
+    {
+      "id": "VOT-HKS-MDC",
+      "nameEn": "Hearthkyn Field Medic",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "MEDIC",
+        "FIELD MEDIC"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-MDC-BR-0",
+          "weaponId": "VOT-HKS-MDC-BR",
+          "nameEn": "Bolt Revolver",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-MDC-PK-0",
+          "weaponId": "VOT-HKS-MDC-PK",
+          "nameEn": "Plasma Knife",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-MDC-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly HEARTHKYN SALVAGER operative would be removed from the killzone as incapacitated while visible to and within 3\" of this operative,\nyou can use this rule, providing neither this nor that operative is within control range of an enemy operative.\nIf you do, that friendly operative is not incapacitated and has 1 wound remaining.\nThat friendly operative can then immediately perform a free Dash action, but must end that move within this operative's control range.\nSubtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends.\nYou cannot use this rule if this operative is incapacitated.",
+          "apCost": null
+        },
+        {
+          "id": "VOT-HKS-MDC-MDK",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly HEARTHKYN SALVAGER operative within this operative's control range to regain up to 2D3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-mdc.webp?v=ebe86f99",
+      "miniUrl": "/art/miniatures/vot-hks-mdc.webp?v=6f7cdc69"
+    },
+    {
+      "id": "VOT-HKS-GRN",
+      "nameEn": "Hearthkyn Grenadier",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "GRENADIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.4,
+        "silhouetteWidthMm": 37.2,
+        "headHeightMm": 30.09,
+        "torsoRadiusMm": 13.39,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-GRN-APBP-0",
+          "weaponId": "VOT-HKS-GRN-APBP",
+          "nameEn": "Autoch-Pattern Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GRN-C8HX-0",
+          "weaponId": "VOT-HKS-GRN-C8HX",
+          "nameEn": "C8 HX Charge",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GRN-F-0",
+          "weaponId": "VOT-HKS-GRN-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "VOT-HKS-GRN-FRAG-0",
+          "weaponId": "VOT-HKS-GRN-FRAG",
+          "nameEn": "Frag Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GRN-KRAK-0",
+          "weaponId": "VOT-HKS-GRN-KRAK",
+          "nameEn": "Krak Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-GRN-A-GRN",
+          "nameEn": "Grenadier",
+          "textEn": "This operative can use frag, krak, smoke and stun grenades (see universal equipment).\nDoing so doesn't count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives).\nWhenever this operative is using a frag or krak grenade, improve the Hit stat of that weapon by 1.",
+          "apCost": null
+        },
+        {
+          "id": "VOT-HKS-GRN-SMK",
+          "nameEn": "Smoke Grenade",
+          "textEn": "Place one of your Smoke Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that is visible to this operative. The marker creates an area of smoke 1\" horizontally and unlimited height vertically from (but not below) it.\nWhile an operative is wholly within an area of smoke, it is obscured to operatives more than 2\" from it, and vice versa.\nIn addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they\u2019re within 2\" of each other.\nIn the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).\nAn operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.",
+          "apCost": 1
+        },
+        {
+          "id": "VOT-HKS-GRN-V3UG",
+          "nameEn": "Bayr-3 Utility Grenade",
+          "textEn": "Place one of your Utility Grenade markers within 6\" of this operative.\nIt must be visible to this operative, or on Vantage terrain of a terrain feature that's visible to this operative.\nWhenever an operative is within 3\" of that Utility Grenade marker, its controlling player must spend 1 additional AP for that operative to perform the Pick Up Marker and mission actions.\nIn the Ready step of the next Strategy phase, roll one D3. Remove that Utility Grenade marker after a number of activations equal to the result have been completed, or at the end of the turning point (whichever comes first).\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-grn.webp?v=a86a09f6",
+      "miniUrl": "/art/miniatures/vot-hks-grn.webp?v=69d57e08"
+    },
+    {
+      "id": "VOT-HKS-GNR",
+      "nameEn": "Hearthkyn Gunner",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.2,
+        "silhouetteWidthMm": 31.5,
+        "headHeightMm": 29.92,
+        "torsoRadiusMm": 11.34,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-GNR-ECPB-0",
+          "weaponId": "VOT-HKS-GNR-ECPB",
+          "nameEn": "EtaCarn Plasma Beamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-VOT-HKS-BEAM"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-HLAR-0",
+          "weaponId": "VOT-HKS-GNR-HLAR",
+          "nameEn": "HYLas Auto Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-HLRC-0",
+          "weaponId": "VOT-HKS-GNR-HLRC",
+          "nameEn": "HYLas Rotary Cannon",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-HLRC-1",
+          "weaponId": "VOT-HKS-GNR-HLRC",
+          "nameEn": "HYLas Rotary Cannon",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-L7ML-0",
+          "weaponId": "VOT-HKS-GNR-L7ML",
+          "nameEn": "L7 Missile Launcher",
+          "profileNameEn": "Blast",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-L7ML-1",
+          "weaponId": "VOT-HKS-GNR-L7ML",
+          "nameEn": "L7 Missile Launcher",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-MRR-0",
+          "weaponId": "VOT-HKS-GNR-MRR",
+          "nameEn": "Magna Rail Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-GNR-F-0",
+          "weaponId": "VOT-HKS-GNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": "/art/portraits/vot-hks-gnr.webp?v=92c209cf",
+      "miniUrl": "/art/miniatures/vot-hks-gnr.webp?v=281ad1f6"
+    },
+    {
+      "id": "VOT-HKS-JMP",
+      "nameEn": "Hearthkyn Jump Pack Warrior",
+      "moveIn": 8,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "FLY",
+        "JUMP PACK WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.7,
+        "silhouetteWidthMm": 43.6,
+        "headHeightMm": 40.55,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-JMP-APBP-0",
+          "weaponId": "VOT-HKS-JMP-APBP",
+          "nameEn": "Autoch-Pattern Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-JMP-PW-0",
+          "weaponId": "VOT-HKS-JMP-PW",
+          "nameEn": "Plasma Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-VOT-HKS-FORCE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-JMP-A-JP",
+          "nameEn": "Jump Pack",
+          "textEn": "Whenever this operative performs an action in which it moves, it can FLY. If it does, don't move it.\nInstead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) of its original location,\nmeasuring the horizontal distance only (in a killzone that uses the close quarters rules, e.g. Killzone: Gallowdark, this distance cannot be measured over or through Wall terrain,\nand that operative cannot be set up on the other side of an access point - in other words it cannot FLY through an open hatchway).\nNote that it gains no additional distance when performing the Charge action.\nIt must be set up in a location it can be placed, and unless it's the Charge action, it cannot be set up within control range of an enemy operative.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-jmp.webp?v=13a9c89c",
+      "miniUrl": "/art/miniatures/vot-hks-jmp.webp?v=6983fb0a"
+    },
+    {
+      "id": "VOT-HKS-KL",
+      "nameEn": "Hearthkyn Kinlynk",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "KINLYNK"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.2,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 40.12,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-KL-APB-0",
+          "weaponId": "VOT-HKS-KL-APB",
+          "nameEn": "Autoch-Pattern Bolter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-KL-IB-0",
+          "weaponId": "VOT-HKS-KL-IB",
+          "nameEn": "Ion Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-KL-F-0",
+          "weaponId": "VOT-HKS-KL-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-KL-JAM",
+          "nameEn": "System Jam",
+          "textEn": "Select one enemy operative that's a valid target for this operative and that doesn't have one of your System Jam tokens; it gains one.\nUntil the end of the battle, whenever an enemy operative has one of your System Jam tokens, it cannot be activated until each enemy operative without one is expended.\nWhen an enemy operative that has one of your System Jam tokens is activated, remove that token.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "VOT-HKS-KL-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT**\nSelect one other friendly HEARTHKYN SALVAGER operative in the killzone. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-kl.webp?v=4696f620",
+      "miniUrl": "/art/miniatures/vot-hks-kl.webp?v=5f5efb43"
+    },
+    {
+      "id": "VOT-HKS-KOG",
+      "nameEn": "Hearthkyn Kognitaar",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "KOGNITAAR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.2,
+        "silhouetteWidthMm": 33.7,
+        "headHeightMm": 29.92,
+        "torsoRadiusMm": 12.13,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-KOG-APB-0",
+          "weaponId": "VOT-HKS-KOG-APB",
+          "nameEn": "Autoch-Pattern Bolter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-KOG-IB-0",
+          "weaponId": "VOT-HKS-KOG-IB",
+          "nameEn": "Ion Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-KOG-F-0",
+          "weaponId": "VOT-HKS-KOG-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-KOG-A-TAC",
+          "nameEn": "Tactician",
+          "textEn": "**STRATEGIC GAMBIT**\nPlace either your Attack or Defence marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative\nthat is within 3\" of your Attack marker, that friendly operative's weapons have the Balanced weapon rule.\nWhenever an enemy operative is shooting a friendly HEARTHKYN SALVAGER operative that is within 3\" of your Defence marker, you can re-roll one of your defence dice.\nIn the Ready step of the next Strategy phase, remove that marker.",
+          "apCost": null
+        },
+        {
+          "id": "VOT-HKS-KOG-AA",
+          "nameEn": "Accelerated Appraisal",
+          "textEn": "If your Attack or Defence marker is in the killzone, remove it.\nPlace your Attack or Defence marker in the killzone.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-kog.webp?v=d6e01d03",
+      "miniUrl": "/art/miniatures/vot-hks-kog.webp?v=127cd404"
+    },
+    {
+      "id": "VOT-HKS-LOK",
+      "nameEn": "Hearthkyn Lokatr",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "LOKATR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-LOK-APB-0",
+          "weaponId": "VOT-HKS-LOK-APB",
+          "nameEn": "Autoch-Pattern Bolter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-LOK-IB-0",
+          "weaponId": "VOT-HKS-LOK-IB",
+          "nameEn": "Ion Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-LOK-F-0",
+          "weaponId": "VOT-HKS-LOK-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-LOK-PSS",
+          "nameEn": "Pan Spectral Scan",
+          "textEn": "Place your Pan Spectral Scan marker in the killzone.\nWhenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative that's within 3\" of that marker, that friendly operative's ranged weapons have the Accurate 1 and Saturate weapon rules.\nWhen this operative is next activated, is incapacitated or performs this action again (whichever comes first), remove that marker.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "VOT-HKS-LOK-SPT",
+          "nameEn": "Spot",
+          "textEn": "**SUPPORT**\nSelect one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HEARTHKYN SALVAGER operative within 3\" of this operative is shooting that enemy operative you can use this effect.\nIf you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-lok.webp?v=d206e697",
+      "miniUrl": "/art/miniatures/vot-hks-lok.webp?v=6e954bdc"
+    },
+    {
+      "id": "VOT-HKS-LUG",
+      "nameEn": "Hearthkyn Lugger",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "LUGGER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.7,
+        "silhouetteWidthMm": 29.6,
+        "headHeightMm": 34.59,
+        "torsoRadiusMm": 10.66,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-LUG-APB-0",
+          "weaponId": "VOT-HKS-LUG-APB",
+          "nameEn": "Autoch-Pattern Bolter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-LUG-IB-0",
+          "weaponId": "VOT-HKS-LUG-IB",
+          "nameEn": "Ion Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-LUG-F-0",
+          "weaponId": "VOT-HKS-LUG-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-LUG-A-IGI",
+          "nameEn": "I've Got It",
+          "textEn": "Once during each of this operative's activations, it can perform a mission action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "VOT-HKS-LUG-A-WS",
+          "nameEn": "Well Supplied",
+          "textEn": "You can select one additional equipment option, and in the Ready step of the first Strategy phase, you gain 1 additional CP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-lug.webp?v=83168f98",
+      "miniUrl": "/art/miniatures/vot-hks-lug.webp?v=71ada2f3"
+    },
+    {
+      "id": "VOT-HKS-WAR",
+      "nameEn": "Hearthkyn Warrior",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "HEARTHKYN SALVAGER",
+        "VOTANN",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.6,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 30.26,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "VOT-HKS-WAR-APBP-0",
+          "weaponId": "VOT-HKS-WAR-APBP",
+          "nameEn": "Autoch-Pattern Bolter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-WAR-IB-0",
+          "weaponId": "VOT-HKS-WAR-IB",
+          "nameEn": "Ion Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "VOT-HKS-WAR-F-0",
+          "weaponId": "VOT-HKS-WAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "VOT-HKS-WAR-A-SS",
+          "nameEn": "Secure Salvage",
+          "textEn": "Whenever an enemy operative is shooting against, fighting against or retaliating against this operative, if this operative contests an objective marker or one of your mission markers, in the Resolve Attack Dice\nstep, you can subtract 1 from the damage inflicted on it from one success.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/vot-hks-war.webp?v=b510643e",
+      "miniUrl": "/art/miniatures/vot-hks-war.webp?v=e1048c75"
+    }
+  ],
+  "ploys": [
+    {
+      "id": "VOT-HKS-S-NK",
+      "type": "strategy",
+      "nameEn": "Need Keeps",
+      "textEn": "Select one objective marker or one of your mission markers.\n\n- Whenever determining control of that marker, treat the total APL stat of friendly HEARTHKYN SALVAGER operatives that contest it as 1 higher if at least one friendly HEARTHKYN SALVAGER operative contests that marker.\nNote this isn't a change to the APL stat, so any changes are cumulative with this.\n- Whenever a friendly HEARTHKYN SALVAGER operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4); if the weapon already has an Atk stat of 4, it has the Balanced weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-S-PFP",
+      "type": "strategy",
+      "nameEn": "Proximate Firepower",
+      "textEn": "Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative within 6\" of it, improve the Hit stat of that friendly operative's ranged weapons by 1 (to a maximum of 3+).",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-S-TE",
+      "type": "strategy",
+      "nameEn": "Toil Earns",
+      "textEn": "Select one objective marker or one of your mission markers.\nWhenever an enemy operative is within 3\" of that marker, treat it as having one additional Grudge token.",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-S-WD",
+      "type": "strategy",
+      "nameEn": "Wrought Defence",
+      "textEn": "Whenever an operative is shooting a friendly HEARTHKYN SALVAGER operative, if you rolled one or less successes (including any re-rolls), you can retain one of your fails as a normal success instead of discarding it.",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-T-TAAW",
+      "type": "firefight",
+      "nameEn": "The Ancestors Are Watching",
+      "textEn": "Use this firefight ploy during a friendly HEARTHKYN SALVAGER operative's activation. Until the end of that activation, that operative can perform either a free Shoot or a free Fight action and you can ignore any changes to that operative's weapon stats from being injured.",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-T-ST",
+      "type": "firefight",
+      "nameEn": "Sturdy",
+      "textEn": "Use this firefight ploy when an operative is shooting a friendly HEARTHKYN SALVAGER operative, when you collect your defence dice. Change the attacker's retained critical successes to normal successes\n(any weapon rules they've already resolved aren't affected, e.g. Piercing Crits).",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-T-ETA",
+      "type": "firefight",
+      "nameEn": "Engage To Acquire",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly HEARTHKYN SALVAGER operative, if it's shooting against or fighting against an enemy operative that controls\nan objective marker or one of your mission markers. You can re-roll any of your attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "VOT-HKS-T-WI",
+      "type": "firefight",
+      "nameEn": "Worth It",
+      "textEn": "Use this firefight ploy when a friendly HEARTHKYN SALVAGER operative is incapacitated. It can perform a free mission action before it's removed from the killzone.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "VOT-HKS-PK",
+      "nameEn": "Plasma Knives",
+      "textEn": "Friendly HEARTHKYN SALVAGER operatives have the following melee weapon. Note that the FIELD MEDIC operative already has this weapon but with better stats; in that instance, use the better version."
+    },
+    {
+      "id": "VOT-HKS-CR",
+      "nameEn": "Climbing Rigs",
+      "textEn": "During each friendly HEARTHKYN SALVAGER operative's activation, you can do one of the following:\n\u2022 When that operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).\n\u2022 When that operative is dropping, ignore the vertical distance."
+    },
+    {
+      "id": "VOT-HKS-ET",
+      "nameEn": "Excavation Tools",
+      "textEn": "Friendly HEARTHKYN SALVAGER operatives can perform the Pick Up Marker action for 1 less AP, and don't have to control the marker to do so (taking precedence over that action's conditions - they only need to contest the marker)."
+    },
+    {
+      "id": "VOT-HKS-WOC",
+      "nameEn": "Writ Of Claim",
+      "textEn": "Once per battle, if friendly HEARTHKYN SALVAGER operatives contest two or more objective markers, after rolling off to decide initiative, you can re-roll your dice."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "VOT-HKS-TA-GR",
+      "nameEn": "Grudge",
+      "textEn": "Whenever an enemy operative incapacitates a friendly HEARTHKYN SALVAGER operative, that enemy operative gains one of your Grudge tokens for the battle.\nWhenever a friendly HEARTHKYN SALVAGER operative is shooting against, fighting against or retaliating against an enemy operative,\nfor each of your Grudge tokens that enemy operative has, you can retain one of your normal successes as a critical success instead (including any normal successes already retained as a result of the Accurate weapon rule).  \n\nNote that Grudge tokens are not removed when you do this."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-VOT-HKS-BEAM",
+      "nameEn": "Beam",
+      "textEn": "Whenever this operative is shooting with this weapon, each retained critical success immediately inflicts D3 damage on each other operative along one (and only one) beam line (roll separately for each operative),\nbut the target isn't affected. An operative is along a beam line if a targeting line can be drawn from this operative to its base, and that line crosses the base of the original target but doesn't cross Heavy terrain.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "cc5abab3a4f7f37b36932a814ec6f1d0d978945d609f769b38a3a4a2dbb61486"
+    },
+    {
+      "id": "WR-VOT-HKS-FORCE",
+      "nameEn": "Force Impact",
+      "textEn": "Whenever this operative is fighting with this weapon, if it has performed the Charge action during the activation, this weapon has the Brutal weapon rule.",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "ce126a1fa073dd4a85781a3c8b992c1944a8b0de86bdfe64e160744b1d1c817b"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "194c5a2bb5a0a47343ae9f9b91693737495a2d0300f3d5fa178ceb960ad5bc13",
+    "version": "April '26",
+    "compositionHash": "b43f8a1508ed49e29f613c561d95afe2dbfe36f2ed80572b66ec99eb0ad0b0ad"
+  }
+}

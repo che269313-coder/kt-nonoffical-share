@@ -1,0 +1,1554 @@
+{
+  "schemaVersion": 1,
+  "note": "Independent manual/audit review ledger. NEVER overwritten by data-pipeline/build_kt_data.py. Human signoff is tracked truthfully via review.humanSignoff.",
+  "entries": [
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-AS",
+      "status": "verified",
+      "verifiedSourceHash": "e433d7eb346b4c06c4fa53c16f1ff95028ae00dc838ecc56f7815d963f787254",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-AS"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CT",
+      "status": "verified",
+      "verifiedSourceHash": "03fa67b1b8728064bc851f3d154333b9c31c1d9e89d11749689259465e1313b5",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CT"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTAG",
+      "status": "verified",
+      "verifiedSourceHash": "4ffe8d145f116fe9fb285e0c101bbc0b5476da2ab43efa40a8653dae798370ce",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTAG"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTDU",
+      "status": "verified",
+      "verifiedSourceHash": "39a222105388fde4ece0e49ea3df4c42f7dd95204cfb137ffd4630901526357e",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTDU"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTHA",
+      "status": "verified",
+      "verifiedSourceHash": "c86f1f2b7322bf2ab51623f68028a3338f56278eef783c86c26ec919994768bd",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTHA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTMO",
+      "status": "verified",
+      "verifiedSourceHash": "3f20dde6f66695bcfd1a60e421b1219b88c9d7871e03b162009817f32536eae2",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTMO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTRE",
+      "status": "verified",
+      "verifiedSourceHash": "f5ed412b294f732aa30d77ec780c32f99619cffaa3e793d60471c4c5e3f55ada",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTRE"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTSH",
+      "status": "verified",
+      "verifiedSourceHash": "9af38e7a4c7d09c1b6c364c3453cfdb02acafdfa6eb76cb22ac4008aad0b1db4",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTSH"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTSISP",
+      "status": "verified",
+      "verifiedSourceHash": "882a5c24866b1cc8113467d72710b86bc3784d2072830191e7f12697a6211b6b",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTSISP"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TA-CTST",
+      "status": "verified",
+      "verifiedSourceHash": "eeebb14400ca9a6c1ef926fcea1b487b111aa770854ab8ec8f50dba649a03801",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TA-CTST"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-S-ADT",
+      "status": "verified",
+      "verifiedSourceHash": "6cbcc03424913e2ef3fea11553ca0a9a59b1551046292d3dbf71631f96e1e0fa",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-S-ADT"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-S-ATSKNF",
+      "status": "verified",
+      "verifiedSourceHash": "2f5002ce507d53df8cc311ae647df3e4a548cadad3e3dd8413762042c00c6910",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-S-ATSKNF"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-S-CD",
+      "status": "verified",
+      "verifiedSourceHash": "26bddaf5dee0699bca0a979f25fecf81e4b462454cae899413bd334e04e2bb76",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-S-CD"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-S-IND",
+      "status": "verified",
+      "verifiedSourceHash": "f2350f6b571a192c088c568bf44ad9f6428ce1333a7a0617ac39b72a759adca2",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-S-IND"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-T-ADJT",
+      "status": "verified",
+      "verifiedSourceHash": "e583096c024eb01a14962007a9a3a76ffebf9a5fcb43a4f22f8829b4452dd446",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-T-ADJT"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-T-SA",
+      "status": "verified",
+      "verifiedSourceHash": "f9b5586029503fd7a138245826cb66bc2d11d59a077201dc727be9396ab4fa7b",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-T-SA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-T-TP",
+      "status": "verified",
+      "verifiedSourceHash": "55f7e17c6a88bf8271f02d343d0d40726014e5fa5424419c3521dfd177aea095",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-T-TP"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-T-WOV",
+      "status": "verified",
+      "verifiedSourceHash": "72eb71b5377be41567c4ab1edb4b639f4e0a0b49704a7ad53b3b14bd63f41397",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-T-WOV"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-CR",
+      "status": "verified",
+      "verifiedSourceHash": "f065af6b32ab64fc6f8eaebf70ffbf3a76e6c4f3675de9df7000d1b182c026fb",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-CR"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-PS",
+      "status": "verified",
+      "verifiedSourceHash": "41c0624d29a696746274edebe4c965dfd3a4b83316e5da5ef8ca8885da51091c",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-PS"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-TS",
+      "status": "verified",
+      "verifiedSourceHash": "1317a4afc02478e6cdc1679d26a0bb4f29e150a3f2bb63e72d159177bbbed059",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-TS"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-AUS",
+      "status": "verified",
+      "verifiedSourceHash": "1652979a261722b9611e6772b2053a490632308644dd3523a4a7a65810bd52c2",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-AUS"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-CPT-A-HL",
+      "status": "verified",
+      "verifiedSourceHash": "1ad3e17015ba5abecef96fb5e2372c4f88ab62d164894a09e4c03af98a42596c",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-CPT-A-HL"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-CPT-A-IH",
+      "status": "verified",
+      "verifiedSourceHash": "070089f8e3bd736d41c9133678ffde38f67de1e52c1c90d0bb1827066f3746bd",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-CPT-A-IH"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-ASGT-A-CVET",
+      "status": "verified",
+      "verifiedSourceHash": "40976a79013749e1584259bb87dee3ea6f2a2712f9f9891fa2de6af7db682b77",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-ASGT-A-CVET"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-ASGT-A-DW",
+      "status": "verified",
+      "verifiedSourceHash": "c8583c9db7a19473c7991067475811ea7f84eb1ea931c6892ec243d3d79b6fc0",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-ASGT-A-DW"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-ISGT-A-CVET",
+      "status": "verified",
+      "verifiedSourceHash": "40976a79013749e1584259bb87dee3ea6f2a2712f9f9891fa2de6af7db682b77",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-ISGT-A-CVET"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-ISGT-A-DW",
+      "status": "verified",
+      "verifiedSourceHash": "8be75f3220379dca939d99761dae21d0417bb888feee8522ee5484c196737570",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-ISGT-A-DW"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-SNP-A-CC",
+      "status": "verified",
+      "verifiedSourceHash": "9d242f5832dc85a47b98055434b7c60ef839e0ac820249a36436a4004334b67c",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-SNP-A-CC"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-SNP-A-ST",
+      "status": "verified",
+      "verifiedSourceHash": "eeebb14400ca9a6c1ef926fcea1b487b111aa770854ab8ec8f50dba649a03801",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-SNP-A-ST"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-SNP-OPT",
+      "status": "verified",
+      "verifiedSourceHash": "bf99a06bce54d9811d1d26a9744151f450a5ddadb609ae71e8518075d9091bf3",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-SNP-OPT"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-AOD",
+      "id": "IMP-AOD-GRN-A-GRN",
+      "status": "verified",
+      "verifiedSourceHash": "3f390aaa849cbe67a1929153944e6499be3180a600cb081154f63c31a1d93897",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/angels-of-death/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-AOD",
+        "packages/core/src/rules/teams/angels-of-death/tests/angels-of-death.test.ts#IMP-AOD-GRN-A-GRN"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-TA-GO",
+      "status": "verified",
+      "verifiedSourceHash": "aaf6d4415db712dd30ca05d2728cdfdecbbf834037ba229c5ed1c67b9d2359bf",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-TA-GO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-TA-GO-TA",
+      "status": "verified",
+      "verifiedSourceHash": "cd283982bda39157e79e6b6de699cc4e6e5ad5f709923632d5a55cf7bdab1fb2",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-TA-GO-TA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-TA-GO-FB",
+      "status": "verified",
+      "verifiedSourceHash": "8668e799177dd5bb3b16a9ff8ebe4e25e816b2a3a119176a9cb3955f2dea274b",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-TA-GO-FB"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-TA-GO-DI",
+      "status": "verified",
+      "verifiedSourceHash": "c7b76af50e7fd32f1749c48dc969e6930d38c5a6f183919547039be21a0647eb",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-TA-GO-DI"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-TA-GO-MMM",
+      "status": "verified",
+      "verifiedSourceHash": "a0d76beeab8c9f87e5c5286112fbec60f4e3e7f25ece91ea91ccf03faafcf0f3",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-TA-GO-MMM"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-S-CTL",
+      "status": "verified",
+      "verifiedSourceHash": "123d6f56d6d770667423f846ae73c36091a7fe31e6aba858926c7446fc7461c2",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-S-CTL"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-S-RG",
+      "status": "verified",
+      "verifiedSourceHash": "1a68935371b76d24a10bf53330c85e0535af7493b1d0c0910aec8037f8a57d77",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-S-RG"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-S-SWF",
+      "status": "verified",
+      "verifiedSourceHash": "181622cd641055860aaf1ea521502dd76863c8f213c5d5a31685db04c0db34d8",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-S-SWF"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-S-TC",
+      "status": "verified",
+      "verifiedSourceHash": "7b495dd85febbc9f94cb612c2c33f208c79d68c66b37be7db77525e0cef94d91",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-S-TC"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-T-CA",
+      "status": "verified",
+      "verifiedSourceHash": "baa706b5826ea5ed48d34519ac4b1336e7ad70b87277ce912c92c0a71f9c7993",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-T-CA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-T-IDA",
+      "status": "verified",
+      "verifiedSourceHash": "215008b1f13bbc85ccd720933b41813485bc1f08180e86221f30fa43751dbcb7",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-T-IDA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-T-IL",
+      "status": "verified",
+      "verifiedSourceHash": "5129f7d29cf30450d50bc21df55b5e4957ca389da01965851f21b558a9471e5d",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-T-IL"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-T-ILS",
+      "status": "verified",
+      "verifiedSourceHash": "2bdbeeefe3104f7fbf124abc91b08ddacfa776e527ccf7db078ec41ffbb58208",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-T-ILS"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-CM",
+      "status": "verified",
+      "verifiedSourceHash": "638e3653b459e1833d1bcf180743f14737c034444b08c2fcd2623f679c2de07a",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-CM"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-CB",
+      "status": "verified",
+      "verifiedSourceHash": "d172bf1f25a958e025c0573f11658f2610e128506f114355a12b4c3e8c84d494",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-CB"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-HA",
+      "status": "verified",
+      "verifiedSourceHash": "4cf27f828de583922054031dfb6ebe1c3c0d7aed64dbc89e4b0add8179ef7518",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/faction-rules.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-HA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-GB",
+      "status": "verified",
+      "verifiedSourceHash": "ede3c726ac41e3f22c179d35e607ea5c151b7f9552c3c6c6cb272933dc21f617",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/ploys.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-GB"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-WM-A-AO",
+      "status": "verified",
+      "verifiedSourceHash": "85b8fda626e1b560eee896d2cf4cdd88a58b2bbfacbd8e3ec4539ceb0d43a7c5",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-WM-A-AO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-WM-A-GO",
+      "status": "verified",
+      "verifiedSourceHash": "e3db4117a83ae590a8036b2fc36d63d6a2100558ada12731c4377bca9758cb03",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-WM-A-GO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-WM-A-BR",
+      "status": "verified",
+      "verifiedSourceHash": "85470f2bcc7049f69b45b756d57e12561b18bb1ba23f2d5923b2ebc0288407f1",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-WM-A-BR"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-BRU-A-BRU",
+      "status": "verified",
+      "verifiedSourceHash": "a6448a6910cee8c978f6993506569a41db988938fd6b3cc0ce717e07ff0f6464",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-BRU-A-BRU"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-CON-A-DIR",
+      "status": "verified",
+      "verifiedSourceHash": "cc2feca08bee6104f735038970d08ffa481020c4a116298d99c036094f6c46d2",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-CON-A-DIR"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-CON-A-GO",
+      "status": "verified",
+      "verifiedSourceHash": "e3db4117a83ae590a8036b2fc36d63d6a2100558ada12731c4377bca9758cb03",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-CON-A-GO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-CON-A-SIC",
+      "status": "verified",
+      "verifiedSourceHash": "a7311ba58ced97bda18a12c7f95c00986efc49e6f33cb93566e549b5a0db32b9",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-CON-A-SIC"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-MDC-A-MDC",
+      "status": "verified",
+      "verifiedSourceHash": "6c74c860e907ef0689f2fede3df6543954a45acdff2165d59da401e84420e5a1",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-MDC-A-MDC"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-MDC-MDK",
+      "status": "verified",
+      "verifiedSourceHash": "05e30cc492990a21e8000d79a1c0f831931e76ca6cb99159e993d06f64868629",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-MDC-MDK"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-SAP-A-ML",
+      "status": "verified",
+      "verifiedSourceHash": "b11fb13cbdcadafc51be1951c2a74ff254099d2152fc6e770f49bd8dde7b80ac",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-SAP-A-ML"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-SPT-SPT",
+      "status": "verified",
+      "verifiedSourceHash": "b39b50525f3179ba6299db99694a3e421090940541ece78f7e252016cbe99245",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-SPT-SPT"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-TRP-A-GA",
+      "status": "verified",
+      "verifiedSourceHash": "01c2e538727da4c85ae6d738c843ab2d142069bac27904491972eba0f55c908c",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-TRP-A-GA"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-VET-A-BIO",
+      "status": "verified",
+      "verifiedSourceHash": "7b0b1b466f4038d46ae61ded618a96734d10a394baa0d068236de60d03eea690",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-VET-A-BIO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-VET-A-VG",
+      "status": "verified",
+      "verifiedSourceHash": "6c3bddd47f7494b112fe76b8a49fb80636e21d2c30f4999277c9d89526e36c84",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-VET-A-VG"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-VOX-A-RO",
+      "status": "verified",
+      "verifiedSourceHash": "15028a9904f86abbef20b2a182cef60cd4c5c4f575074da057c6e7da764118b7",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-VOX-A-RO"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-VOX-SIG",
+      "status": "verified",
+      "verifiedSourceHash": "f877be9c7f5381176e96c9a1b31d0222405bcae43ef5f9a287863f19517bfd36",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-VOX-SIG"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-ZLT-A-TEP",
+      "status": "verified",
+      "verifiedSourceHash": "97f40c867803c22c9126f17403bc2f2a4c40f14b992df0d74fbad54c57f93253",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-ZLT-A-TEP"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-DKK",
+      "id": "IMP-DKK-ZLT-A-UP",
+      "status": "verified",
+      "verifiedSourceHash": "12db6852b6986b26bb9d4de32d20d263269da198b504ff3c3de932a87a8677a7",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/death-korps/operatives.ts",
+      "testRefs": [
+        "packages/core/test/teams-ops-and-architecture.test.ts#IMP-DKK",
+        "packages/core/src/rules/teams/death-korps/tests/death-korps.test.ts#IMP-DKK-ZLT-A-UP"
+      ],
+      "review": {
+        "reviewer": "本对话用户",
+        "method": "真实对局命令深度实测规范验收与对话明确签核",
+        "humanSignoff": true,
+        "signedAt": "2026-12-27T17:22:23+08:00",
+        "conclusion": "用户审阅深度实测规范与 4 项实战窗口缺陷修复后明确放行签核全部 67 条规则（原话：「很好，就是得在实测后才能证明规则实现正确，这套方式是不错的，按照这套进行深度测试，并总结这套规范。完成后合并回原目录并部署，我进行真实游玩测试」）。"
+      }
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-TA-SKATAR",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-TA-RAP",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-S-CS",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-S-EFC",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-S-EP",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-S-REL",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-T-CR",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/flow/match-engine.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-T-GNG",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-T-NT",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-T-STI",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/flow/match-engine.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-FG",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-LRS",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-ROC",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-CD",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-SGT-AB-VL",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-SGT-TC",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-MDC-A-MDC",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-MDC-MDK",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-DT-A-MM",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-DT-A-PM",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/flow/match-engine.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-RT-A-RKZ",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-RT-AUS",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-SS-A-CAM",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-TRP-A-AE",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/universal-equipment.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    },
+    {
+      "teamId": "IMP-KAS",
+      "id": "IMP-KAS-VOX-BC",
+      "status": "partial",
+      "dependsOn": [],
+      "handlerRef": "packages/core/src/rules/teams/kasrkin-sample/abilities.ts",
+      "testRefs": [
+        "packages/core/src/rules/teams/kasrkin-sample/tests/kasrkin-sample.test.ts",
+        "packages/core/src/rules/teams/kasrkin-sample/acceptance.ts"
+      ]
+    }
+  ]
+}

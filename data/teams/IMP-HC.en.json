@@ -1,0 +1,1697 @@
+{
+  "killteamId": "IMP-HC",
+  "factionId": "IMP",
+  "nameEn": "Hunter Clade",
+  "version": "January '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A HUNTER CLADE kill team is composed of:\r \r - 1 HUNTER CLADE operative selected from the following list:\r   - SICARIAN INFILTRATOR PRINCEPS with one option from each of the following:\r     - Flechette blaster or stubcarbine\r     - Power weapon or taser goad\r   - SICARIAN RUSTSTALKER PRINCEPS\r   - SKITARII RANGER ALPHA with one of the following options:\r     - Galvanic rifle; gun butt\r       - Master-crafted radium pistol; power weapon  \r     Or one option from each of the following:\r     - Arc pistol or phosphor blast pistol\r     - Arc maul or taser goad\r   - SKITARII VANGUARD ALPHA with one of the following options:\r     - Radium carbine; gun butt\r     - Master-crafted radium pistol; power weapon  \r     Or one option from each of the following:\r     - Arc pistol or phosphor blast pistol\r     - Arc maul or taser goad\r - 9 HUNTER CLADE operatives selected from the following list:\r   - SICARIAN INFILTRATOR WARRIOR* with one option from each of the following:\r     - Flechette blaster or stubcarbine\r     - Power weapon or taser goad\r   - SICARIAN RUSTSTALKER WARRIOR* with one of the following options:\r     - Chordclaw & transonic razor\r     - Transonic blades\r   - SKITARII RANGER DIKTAT\r   - SKITARII RANGER GUNNER* with gun butt and one of the following options:\r     - Arc rifle, plasma caliver or transuranic arquebus\r   - SKITARII RANGER SURVEYOR\r   - SKITARII RANGER WARRIOR\r   - SKITARII VANGUARD DIKTAT\r   - SKITARII VANGUARD GUNNER* with gun butt and one of the following options:\r     - Arc rifle, plasma caliver or transuranic arquebus    \r   - SKITARII VANGUARD SURVEYOR\r   - SKITARII VANGUARD WARRIOR\r \r \r *You cannot select more than 7 of these operatives combined.  \r \r Other than GUNNER and WARRIOR operatives, your kill team can only include each operative on this list once.\r Your kill team can only include up to one DIKTAT operative, up to one SURVEYOR operative and up to five SICARIAN operatives.  \r \r Your kill team can only include up to one arc rifle, up to one plasma caliver and up to one transuranic arquebus.",
+  "operatives": [
+    {
+      "id": "IMP-HC-SRSP",
+      "nameEn": "Sicarian Ruststalker Princeps",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 11,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SICARIAN",
+        "RUSTSTALKER",
+        "PRINCEPS"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 58.2,
+        "silhouetteWidthMm": 40.0,
+        "headHeightMm": 49.47,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRSP-CCATB-0",
+          "weaponId": "IMP-HC-SRSP-CCATB",
+          "nameEn": "Chordclaw & Transonic Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BALANCED"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRSP-A-COD",
+          "nameEn": "Canticle Of Destruction",
+          "textEn": "Whenever a friendly HUNTER CLADE RUSTSTALKER operative within 3\" of this operative is fighting, the first time you strike with a critical success during that sequence, inflict 1 additional damage.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SRSP-A-CP",
+          "nameEn": "Control Protocol",
+          "textEn": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SRSP-A-WS",
+          "nameEn": "Wasteland Stalker",
+          "textEn": "Whenever an operative is shooting this operative, if you\ncan retain any cover saves, you can retain one additional cover save, or you\ncan retain one cover save as a critical success instead. This isn't cumulative\nwith improved cover saves from Vantage terrain.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SIP",
+      "nameEn": "Sicarian Infiltrator Princeps",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 11,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SICARIAN",
+        "INFILTRATOR",
+        "PRINCEPS"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.5,
+        "silhouetteWidthMm": 40.1,
+        "headHeightMm": 47.17,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SIP-FB-0",
+          "weaponId": "IMP-HC-SIP-FB",
+          "nameEn": "Flechette Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SIP-SC-0",
+          "weaponId": "IMP-HC-SIP-SC",
+          "nameEn": "Stubcarbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SIP-PW-0",
+          "weaponId": "IMP-HC-SIP-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SIP-TG-0",
+          "weaponId": "IMP-HC-SIP-TG",
+          "nameEn": "Taser Goad",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SIP-A-COS",
+          "nameEn": "Canticle Of Shroudpsalm",
+          "textEn": "Whenever a friendly HUNTER CLADE INFILTRATOR operative is within 3\" of this operative, has a Conceal order and is in cover, that friendly operative cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SIP-A-CP",
+          "nameEn": "Control Protocol",
+          "textEn": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SRGA",
+      "nameEn": "Skitarii Ranger Alpha",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SKITARII",
+        "RANGER",
+        "ALPHA"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.4,
+        "silhouetteWidthMm": 38.9,
+        "headHeightMm": 39.44,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRGA-AP-0",
+          "weaponId": "IMP-HC-SRGA-AP",
+          "nameEn": "Arc Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGA-GR-0",
+          "weaponId": "IMP-HC-SRGA-GR",
+          "nameEn": "Galvanic Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGA-MCRP-0",
+          "weaponId": "IMP-HC-SRGA-MCRP",
+          "nameEn": "Master-Crafted Radium Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BALANCED"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGA-PBP-0",
+          "weaponId": "IMP-HC-SRGA-PBP",
+          "nameEn": "Phosphor Blast Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGA-AM-0",
+          "weaponId": "IMP-HC-SRGA-AM",
+          "nameEn": "Arc Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGA-GB-0",
+          "weaponId": "IMP-HC-SRGA-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-HC-SRGA-PW-0",
+          "weaponId": "IMP-HC-SRGA-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGA-TG-0",
+          "weaponId": "IMP-HC-SRGA-TG",
+          "nameEn": "Taser Goad",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRGA-A-COE",
+          "nameEn": "Canticle Of Elimination",
+          "textEn": "Whenever a friendly HUNTER CLADE RANGER operative is within 3\" of this operative, that friendly operative's ranged weapons have the Punishing weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SRGA-A-CP",
+          "nameEn": "Control Protocol",
+          "textEn": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SRGA-A-TP",
+          "nameEn": "Targeting Protocol",
+          "textEn": "Whenever this operative is shooting, if it hasn't moved during the activation, or if it's a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn't restricted from moving after shooting.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SVA",
+      "nameEn": "Skitarii Vanguard Alpha",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "LEADER",
+        "SKITARII",
+        "VANGUARD",
+        "ALPHA"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.6,
+        "silhouetteWidthMm": 41.0,
+        "headHeightMm": 38.76,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SVA-AP-0",
+          "weaponId": "IMP-HC-SVA-AP",
+          "nameEn": "Arc Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVA-MCRP-0",
+          "weaponId": "IMP-HC-SVA-MCRP",
+          "nameEn": "Master-Crafted Radium Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BALANCED"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVA-PBP-0",
+          "weaponId": "IMP-HC-SVA-PBP",
+          "nameEn": "Phosphor Blast Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVA-RC-0",
+          "weaponId": "IMP-HC-SVA-RC",
+          "nameEn": "Radium Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVA-AM-0",
+          "weaponId": "IMP-HC-SVA-AM",
+          "nameEn": "Arc Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVA-GB-0",
+          "weaponId": "IMP-HC-SVA-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-HC-SVA-PW-0",
+          "weaponId": "IMP-HC-SVA-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVA-TG-0",
+          "weaponId": "IMP-HC-SVA-TG",
+          "nameEn": "Taser Goad",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SVA-A-COG",
+          "nameEn": "Canticle Of The Glow",
+          "textEn": "Whenever an enemy operative is within 3\" of this operative, if it is under the effects of the Rad-Saturation rule, also subtract 1 from the Atk stat of that enemy operative's weapons.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SVA-A-CP",
+          "nameEn": "Control Protocol",
+          "textEn": "You can use the Command Override firefight ploy for 0CP if the specified friendly HUNTER CLADE operative is visible to this operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SVA-A-RS",
+          "nameEn": "Rad-Saturation",
+          "textEn": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative's weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SIW",
+      "nameEn": "Sicarian Infiltrator Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 10,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SICARIAN",
+        "INFILTRATOR",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 49.1,
+        "silhouetteWidthMm": 45.1,
+        "headHeightMm": 41.73,
+        "torsoRadiusMm": 16.24,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SIW-FB-0",
+          "weaponId": "IMP-HC-SIW-FB",
+          "nameEn": "Flechette Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SIW-SC-0",
+          "weaponId": "IMP-HC-SIW-SC",
+          "nameEn": "Stubcarbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SIW-PW-0",
+          "weaponId": "IMP-HC-SIW-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SIW-TG-0",
+          "weaponId": "IMP-HC-SIW-TG",
+          "nameEn": "Taser Goad",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SRSW",
+      "nameEn": "Sicarian Ruststalker Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 10,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SICARIAN",
+        "RUSTSTALKER",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 40.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRSW-CCATB-0",
+          "weaponId": "IMP-HC-SRSW-CCATB",
+          "nameEn": "Chordclaw & Transonic Razor",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BALANCED"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRSW-TB-0",
+          "weaponId": "IMP-HC-SRSW-TB",
+          "nameEn": "Transonic Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRSW-A-WS",
+          "nameEn": "Wasteland Stalker",
+          "textEn": "Whenever an operative is shooting this operative, if you\ncan retain any cover saves, you can retain one additional cover save, or you\ncan retain one cover save as a critical success instead. This isn't cumulative\nwith improved cover saves from Vantage terrain.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SRGD",
+      "nameEn": "Skitarii Ranger Diktat",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "DIKTAT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.7,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 45.65,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRGD-GR-0",
+          "weaponId": "IMP-HC-SRGD-GR",
+          "nameEn": "Galvanic Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGD-GB-0",
+          "weaponId": "IMP-HC-SRGD-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRGD-A-TP",
+          "nameEn": "Targeting Protocol",
+          "textEn": "Whenever this operative is shooting, if it hasn't moved during the activation, or if it's a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn't restricted from moving after shooting.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SRGD-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT** Select one other friendly HUNTER CLADE operative visible to and within 6\" of this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SRGG",
+      "nameEn": "Skitarii Ranger Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.1,
+        "silhouetteWidthMm": 26.6,
+        "headHeightMm": 34.09,
+        "torsoRadiusMm": 9.58,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRGG-AR-0",
+          "weaponId": "IMP-HC-SRGG-AR",
+          "nameEn": "Arc Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGG-PC-0",
+          "weaponId": "IMP-HC-SRGG-PC",
+          "nameEn": "Plasma Caliver",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGG-PC-1",
+          "weaponId": "IMP-HC-SRGG-PC",
+          "nameEn": "Plasma Caliver",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGG-TA-0",
+          "weaponId": "IMP-HC-SRGG-TA",
+          "nameEn": "Transuranic Arquebus",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGG-TA-1",
+          "weaponId": "IMP-HC-SRGG-TA",
+          "nameEn": "Transuranic Arquebus",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGG-GB-0",
+          "weaponId": "IMP-HC-SRGG-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRGG-A-TP",
+          "nameEn": "Targeting Protocol",
+          "textEn": "Whenever this operative is shooting, if it hasn't moved during the activation, or if it's a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn't restricted from moving after shooting.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SRGS",
+      "nameEn": "Skitarii Ranger Surveyor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "SURVEYOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.6,
+        "silhouetteWidthMm": 29.0,
+        "headHeightMm": 44.71,
+        "torsoRadiusMm": 10.44,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRGS-GR-0",
+          "weaponId": "IMP-HC-SRGS-GR",
+          "nameEn": "Galvanic Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGS-GB-0",
+          "weaponId": "IMP-HC-SRGS-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRGS-A-TP",
+          "nameEn": "Targeting Protocol",
+          "textEn": "Whenever this operative is shooting, if it hasn't moved during the activation, or if it's a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn't restricted from moving after shooting.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SRGS-SPT",
+          "nameEn": "Spot",
+          "textEn": "**SUPPORT**\nSelect one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SRGW",
+      "nameEn": "Skitarii Ranger Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "RANGER",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.1,
+        "silhouetteWidthMm": 31.6,
+        "headHeightMm": 34.09,
+        "torsoRadiusMm": 11.38,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SRGW-GR-0",
+          "weaponId": "IMP-HC-SRGW-GR",
+          "nameEn": "Galvanic Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SRGW-GB-0",
+          "weaponId": "IMP-HC-SRGW-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SRGW-A-TP",
+          "nameEn": "Targeting Protocol",
+          "textEn": "Whenever this operative is shooting, if it hasn't moved during the activation, or if it's a counteraction, ranged weapons on its datacard have the Lethal 5+ weapon rule. Note this operative isn't restricted from moving after shooting.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SVD",
+      "nameEn": "Skitarii Vanguard Diktat",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "DIKTAT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SVD-RC-0",
+          "weaponId": "IMP-HC-SVD-RC",
+          "nameEn": "Radium Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVD-GB-0",
+          "weaponId": "IMP-HC-SVD-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SVD-A-RS",
+          "nameEn": "Rad-Saturation",
+          "textEn": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative's weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SVD-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT**\nSelect one other friendly HUNTER CLADE operative visible to and within 6\" of this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SVG",
+      "nameEn": "Skitarii Vanguard Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SVG-AR-0",
+          "weaponId": "IMP-HC-SVG-AR",
+          "nameEn": "Arc Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVG-PC-0",
+          "weaponId": "IMP-HC-SVG-PC",
+          "nameEn": "Plasma Caliver",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVG-PC-1",
+          "weaponId": "IMP-HC-SVG-PC",
+          "nameEn": "Plasma Caliver",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVG-TA-0",
+          "weaponId": "IMP-HC-SVG-TA",
+          "nameEn": "Transuranic Arquebus",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVG-TA-1",
+          "weaponId": "IMP-HC-SVG-TA",
+          "nameEn": "Transuranic Arquebus",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVG-GB-0",
+          "weaponId": "IMP-HC-SVG-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SVG-A-RS",
+          "nameEn": "Rad-Saturation",
+          "textEn": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative's weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SVS",
+      "nameEn": "Skitarii Vanguard Surveyor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "SURVEYOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 57.4,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 48.79,
+        "torsoRadiusMm": 10.08,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SVS-RC-0",
+          "weaponId": "IMP-HC-SVS-RC",
+          "nameEn": "Radium Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVS-GB-0",
+          "weaponId": "IMP-HC-SVS-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SVS-A-RS",
+          "nameEn": "Rad-Saturation",
+          "textEn": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative's weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-HC-SVS-SPT",
+          "nameEn": "Spot",
+          "textEn": "**SUPPORT**\nSelect one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HUNTER CLADE operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-HC-SVW",
+      "nameEn": "Skitarii Vanguard Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "HUNTER CLADE",
+        "ADEPTUS MECHANICUS",
+        "SKITARII",
+        "VANGUARD",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.1,
+        "silhouetteWidthMm": 33.0,
+        "headHeightMm": 35.79,
+        "torsoRadiusMm": 11.88,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-HC-SVW-RC-0",
+          "weaponId": "IMP-HC-SVW-RC",
+          "nameEn": "Radium Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-HC-SVW-GB-0",
+          "weaponId": "IMP-HC-SVW-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-HC-SVW-A-RS",
+          "nameEn": "Rad-Saturation",
+          "textEn": "Whenever an enemy operative is within 2\" of friendly HUNTER CLADE VANGUARD operatives, worsen the Hit stat of that enemy operative's weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-HC-S-AA",
+      "type": "strategy",
+      "nameEn": "Accelerant Agents",
+      "textEn": "During each friendly HUNTER CLADE RUSTSTALKER operative's activation, it can perform two Fight actions, and one of them can be free.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-S-DI",
+      "type": "strategy",
+      "nameEn": "Debilitating Irradiation",
+      "textEn": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly HUNTER CLADE VANGUARD operative, if that enemy operative is under the effects of the Rad-Saturation rule\n(see VANGUARD operatives), subtract 1 from the Normal Dmg stat of its weapons (to a minimum of 3).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-S-NSI",
+      "type": "strategy",
+      "nameEn": "Neurostatic Interference",
+      "textEn": "Whenever an enemy operative within 6\" of a friendly HUNTER CLADE INFILTRATOR operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-S-SP",
+      "type": "strategy",
+      "nameEn": "Scouting Protocol",
+      "textEn": "Each friendly HUNTER CLADE RANGER operative that has a Conceal order and is more than 6\" from enemy operatives can immediately perform a free Dash action in an order of your choice. You cannot use this ploy during the first turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-T-CE",
+      "type": "firefight",
+      "nameEn": "Control Edict",
+      "textEn": "Use this firefight ploy when it's your turn to activate a friendly operative. Select one friendly HUNTER CLADE LEADER operative and one other ready friendly HUNTER CLADE operative visible to and within 3\" of that LEADER operative;\nactivate one of them as normal. When that first friendly operative you activate is expended, you can activate the other friendly operative before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal. Whenever you use this ploy, you cannot select more than one HUNTER CLADE SICARIAN operative.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-T-COR",
+      "type": "firefight",
+      "nameEn": "Command Override",
+      "textEn": "Use this firefight ploy when you activate a friendly HUNTER CLADE operative. Select a DOCTRINA IMPERATIVE for that operative to have instead of its current one (if any) until the Ready step of the next Strategy phase.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-T-OI",
+      "type": "firefight",
+      "nameEn": "Omnissiah's Imperative",
+      "textEn": "Use this firefight ploy during a friendly HUNTER CLADE operative's activation. Alternatively, use it when an enemy operative is shooting a friendly HUNTER CLADE operative, at the end of the Roll Attack Dice step. Until the Ready step of the next Strategy phase, that friendly operative has an additional rule determined by its current DOCTRINA IMPERATIVE as follows:\n- **Protector:** This operative's ranged weapons have the Severe weapon rule.\n- **Conqueror:** Whenever this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent).\n- **Bulwark:** Improve this operative's Save stat by 1. In addition, whenever an operative is shooting this operative, you can collect and roll one additional defence dice. If you use this ploy during a Shoot action, this operative's Save stat is changed immediately (this takes precedence over the core rules).\n- **Aggressor:** You can ignore the first vertical distance of 2\" this operative moves during one climb up.\n- **Neutral:** None.\n\nNote that you can use this ploy after rolling attack or defence dice for this operative, or before or after retaining or re-rolling those dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-HC-T-SCO",
+      "type": "firefight",
+      "nameEn": "Scrap Code Overload",
+      "textEn": "Use this firefight ploy when a friendly HUNTER CLADE INFILTRATOR operative is activated. Alternatively, use this firefight ploy when a friendly HUNTER CLADE INFILTRATOR operative, or an enemy operative within 3\" of that friendly\noperative, would perform the Pick Up Marker or a mission action (excluding Operate Hatch). Until the start of that friendly operative's next activation, whenever determining control of a marker, treat the total APL stat of enemy\noperatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of that friendly operative. Note this isn't a change to the APL stat, so any changes are cumulative with this, and this can change control of a marker before performing the action.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-HC-RB",
+      "nameEn": "Rad Bombardment",
+      "textEn": "Once per battle STRATEGIC GAMBIT in any turning point after the first. Select one objective marker or your opponent's drop zone.\nRoll one D6 separately for each enemy operative within control range of that selected objective marker or within that drop zone, and subtract 1 if any part of that enemy operative's base is underneath Vantage terrain:  \n\non a 4+, subtract 1 from that operative's APL stat until the end of its next activation;  \n\non a 6, also inflict D3 damage on it (roll separately for each)."
+    },
+    {
+      "id": "IMP-HC-RS",
+      "nameEn": "Redundancy Systems",
+      "textEn": "Once per turning point, when a friendly HUNTER CLADE operative is activated, if it's not within control range of enemy operatives, you can use this rule.\nIf you do, that friendly operative regains up to D3+2 lost wounds."
+    },
+    {
+      "id": "IMP-HC-RF",
+      "nameEn": "Refractor Field",
+      "textEn": "Once per turning point, when an operative is shooting a friendly HUNTER CLADE operative, at the start of the Roll Defence Dice step, you can use this rule.\nIf you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored."
+    },
+    {
+      "id": "IMP-HC-EML",
+      "nameEn": "Extremis Mind-Link",
+      "textEn": "Once per battle, you can use the Control Edict firefight ploy for 0CP, but instead of activating the selected friendly operatives in succession, activate them at the same time.\nComplete their activations action by action in any order."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-HC-TA-DOIM",
+      "nameEn": "Doctrina Imperatives",
+      "textEn": "*At the end of the Select Operatives step, select one DOCTRINA IMPERATIVE to be a Primary Mode for your kill team until the end of the battle (note that selecting a Primary Mode doesn't automatically give you the effects of that DOCTRINA IMPERATIVE for the battle; you must still select it as a STRATEGIC GAMBIT, as below).*  \n**STRATEGIC GAMBIT**  \n\nSelect a DOCTRINA IMPERATIVE for friendly HUNTER CLADE operatives to have until the Ready step of the next Strategy phase.\nEach DOCTRINA IMPERATIVE has both an Optimisation and a Deprecation rule. Both are in effect while your kill team has that DOCTRINA IMPERATIVE.  \n  \n\n**Protector Imperative**\n- Optimisation: Friendly HUNTER CLADE operatives' ranged weapons have the Ceaseless weapon rule.\n- Deprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives' melee weapons by 1. This isn't cumulative with being injured.\n\n**Conqueror Imperative**\n- Optimisation: Friendly HUNTER CLADE operatives' melee weapons have the Ceaseless weapon rule.\n- Deprecation: Worsen the Hit stat of friendly HUNTER CLADE operatives' ranged weapons by 1. This isn't cumulative with being injured.\n\n**Bulwark Imperative**\n- Optimisation: Normal Dmg of 3 or more inflicts 1 less damage on HUNTER CLADE friendly operatives.\n- Deprecation: Subtract 1\" from the Move stat of friendly HUNTER CLADE operatives.\n\n**Aggressor Imperative**\n- Optimisation: Add 1\" to the Move stat of friendly HUNTER CLADE operatives.\n- Deprecation: Worsen the Save stat of friendly HUNTER CLADE operatives by 1.\n\n**Neutral Imperative**\n- Optimisation: None.\n- Deprecation: None.\n"
+    }
+  ],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "85b2b3882dd6849475041c52a1a36b6adb238dd7a8fb8715240b95c341a65735",
+    "version": "January '26",
+    "compositionHash": "488005e8f2d2175fe89e53789ce85f04cd755107a2493584f9342e25c19c8d15"
+  }
+}

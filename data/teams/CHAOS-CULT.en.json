@@ -1,0 +1,700 @@
+{
+  "killteamId": "CHAOS-CULT",
+  "factionId": "CHAOS",
+  "nameEn": "Chaos Cult",
+  "version": "November '26",
+  "season": "BHETA-DECIMA",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A CHAOS CULT kill team is composed of:\n \n- 1 CULT DEMAGOGUE operative\n- 2 BLESSED BLADE operatives\n- 9 CHAOS DEVOTEE operatives\n- 1 ICONARCH operative\n- 1 MINDWITCH operative\n",
+  "operatives": [
+    {
+      "id": "CHAOS-CULT-DEMA",
+      "nameEn": "Cult Demagogue",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "LEADER",
+        "DARK COMMUNE",
+        "CULT DEMAGOGUE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 63.5,
+        "silhouetteWidthMm": 40.1,
+        "headHeightMm": 53.98,
+        "torsoRadiusMm": 14.44,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-DEMA-P-0",
+          "weaponId": "CHAOS-CULT-DEMA-P",
+          "nameEn": "Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-CULT-DEMA-DSR-0",
+          "weaponId": "CHAOS-CULT-DEMA-DSR",
+          "nameEn": "Diabolical Stave",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-CULT-DEMA-DSM-0",
+          "weaponId": "CHAOS-CULT-DEMA-DSM",
+          "nameEn": "Diabolical Stave",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-DEMA-IS",
+          "nameEn": "Incite Slaughter",
+          "textEn": "**SUPPORT** One other friendly CHAOS CULT operative visible to and within 9\" of this operative can immediately perform a free Fight action.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "CHAOS-CULT-DEMA-IU",
+          "nameEn": "Incite Urgency",
+          "textEn": "**SUPPORT** One other friendly CHAOS CULT operative visible to and within 9\" of this operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\").\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-CULT-BLBL",
+      "nameEn": "Blessed Blade",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "DARK COMMUNE",
+        "BLESSED BLADE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-BLBL-CB-0",
+          "weaponId": "CHAOS-CULT-BLBL-CB",
+          "nameEn": "Commune Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-BLBL-A-AIP",
+          "nameEn": "Attuned In Purpose",
+          "textEn": "Whenever this operative is activated, you can activate another ready friendly BLESSED BLADE operative within 6\" of it at the same time. Complete their activations action by action in any order.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-CULT-BLBL-A-CTD",
+          "nameEn": "Cut Them Down",
+          "textEn": "Whenever an enemy operative performs the Fall Back action while within control range of this operative, you can use this rule.\nIf you do, inflict D3+1 damage on that enemy operative before it moves. If that enemy operative is within control range of two of these operatives, inflict 2D3+2 damage instead.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-CULT-ICON",
+      "nameEn": "Iconarch",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "DARK COMMUNE",
+        "ICONARCH"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 89.3,
+        "silhouetteWidthMm": 44.2,
+        "headHeightMm": 75.91,
+        "torsoRadiusMm": 15.91,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-ICON-BS-0",
+          "weaponId": "CHAOS-CULT-ICON-BS",
+          "nameEn": "Burning Censer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-CULT-ICON-P-0",
+          "weaponId": "CHAOS-CULT-ICON-P",
+          "nameEn": "Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-CULT-ICON-CMW-0",
+          "weaponId": "CHAOS-CULT-ICON-CMW",
+          "nameEn": "Crude Melee Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-ICON-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this isn't a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-CULT-ICON-RI",
+          "nameEn": "Ruinous Icon",
+          "textEn": "**PSYCHIC**\nSelect one of the following effects to last until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first):\n- **Invigoration:** Whenever a friendly CHAOS CULT operative is within 4\" of this operative, Normal and Critical Dmg of 4 or more inflicts 1 less damage on that operative.\n- **Deterioration:** Whenever an enemy operative is within 4\" of this operative, Normal and Critical Dmg inflicts 1 more damage on that operative.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-CULT-MW",
+      "nameEn": "Mindwitch",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "DARK COMMUNE",
+        "PSYKER",
+        "MINDWITCH"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.3,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 40.2,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-MW-IG-0",
+          "weaponId": "CHAOS-CULT-MW-IG",
+          "nameEn": "Infernal Gaze",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 0,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-PSYCHIC"
+            },
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-CULT-MW-F-0",
+          "weaponId": "CHAOS-CULT-MW-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-MW-HD",
+          "nameEn": "Heinous Deluge",
+          "textEn": "**PSYCHIC**\nSelect one enemy operative that is a valid target for this operative. Until the end of that operative's next activation, subtract 1 from its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "CHAOS-CULT-MW-MV",
+          "nameEn": "Malefic Vortex",
+          "textEn": "**PSYCHIC**\nRemove your Malefic Vortex marker from the killzone (if any). Then place your Malefic Vortex marker visible to this operative, or on Vantage terrain of a terrain feature that's visible to this operative.\nInflict 1 damage on each enemy operative with that marker within its control range. In addition, in the Ready step of each Strategy phase, inflict 1 damage on each enemy operative with that marker within its control range.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-CULT-DEV",
+      "nameEn": "Chaos Devotee",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "DEVOTEE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.7,
+        "silhouetteWidthMm": 28.9,
+        "headHeightMm": 34.59,
+        "torsoRadiusMm": 10.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-DEV-P-0",
+          "weaponId": "CHAOS-CULT-DEV-P",
+          "nameEn": "Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-CULT-DEV-CMW-0",
+          "weaponId": "CHAOS-CULT-DEV-CMW",
+          "nameEn": "Crude Melee Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-DEV-A-GA",
+          "nameEn": "Group Activation",
+          "textEn": "Whenever this operative is expended, you must then activate one other ready friendly CHAOS CULT DEVOTEE operative (if able) before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-CULT-MUT",
+      "nameEn": "Chaos Mutant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "MUTANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-MUT-BA-0",
+          "weaponId": "CHAOS-CULT-MUT-BA",
+          "nameEn": "Blasphemous Appendages",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-MUT-A-AM",
+          "nameEn": "Accursed Mutant",
+          "textEn": "This operative cannot perform unique actions. You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Operate Hatch).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-CULT-MUT-A-UR",
+          "nameEn": "Unnatural Regeneration",
+          "textEn": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-CULT-TOR",
+      "nameEn": "Chaos Torment",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 13,
+      "keywords": [
+        "CHAOS CULT",
+        "CHAOS",
+        "TORMENT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.0,
+        "silhouetteWidthMm": 42.0,
+        "headHeightMm": 46.75,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-CULT-TOR-HM-0",
+          "weaponId": "CHAOS-CULT-TOR-HM",
+          "nameEn": "Hideous Mutations",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-CULT-TOR-A-AT",
+          "nameEn": "Accursed Torment",
+          "textEn": "This operative cannot use any weapons that are not on its datacard, or perform the Pick Up Marker, unique or mission actions (excluding Operate Hatch).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-CULT-TOR-A-BRU",
+          "nameEn": "Brute",
+          "textEn": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover.\nWhile this can allow this operative to be targeted (assuming it's visible), it doesn't remove its cover save (if any).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-CULT-TOR-A-UR",
+          "nameEn": "Unnatural Regeneration",
+          "textEn": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-CULT-S-CONM",
+      "type": "strategy",
+      "nameEn": "Creatures of Nightmare",
+      "textEn": "Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 2\" of friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operatives.  \n\nNote this isn't a change to the APL stat, so any changes are cumulative with this.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-S-EIP",
+      "type": "strategy",
+      "nameEn": "Exaltation In Pain",
+      "textEn": "You can ignore any changes to the Hit stat of friendly CHAOS CULT operatives' weapons from being injured. Whenever an operative is shooting a friendly CHAOS CULT operative that's wounded, you can re-roll one of your defence dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-S-FOS",
+      "type": "strategy",
+      "nameEn": "Fervent Onslaught",
+      "textEn": "Friendly CHAOS CULT operatives' melee weapons have the Accurate 1 weapon rule, or the Accurate 2 weapon rule if that friendly operative is a MUTANT or TORMENT operative.  \n**Accurate 1:** You can retain 1 Attack Die as a normal success without rolling it.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-S-SA",
+      "type": "strategy",
+      "nameEn": "Sickening Aura",
+      "textEn": "Whenever an enemy operative is within control range of friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operatives, worsen the Hit stat of that enemy operative's weapons by 1. This isn't cumulative with being injured.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-T-AM",
+      "type": "firefight",
+      "nameEn": "Abhorrent Mutation",
+      "textEn": "Use this firefight ploy when a friendly CHAOS CULT operative (excluding DARK COMMUNE) is activated.\nSelect an ACCURSED GIFT for that operative to gain. This is in addition to any ACCURSED GIFTS it already has.\nEach friendly operative cannot be selected for this ploy more than once per battle, and if that operative turns into a different one (see Mutation faction rule), it still has that ACCURSED GIFT.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-T-FD",
+      "type": "firefight",
+      "nameEn": "Frenzied Demise",
+      "textEn": "Use this firefight ploy when a friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operative is incapacitated, before it is removed from the killzone. Inflict D3 damage (or D6 damage instead if that friendly operative is a TORMENT) on one enemy operative visible to and within 2\" of that friendly operative.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-T-FF",
+      "type": "firefight",
+      "nameEn": "Faithful Follower",
+      "textEn": "Use this firefight ploy when a friendly CHAOS CULT DARK COMMUNE operative is selected as the valid target of a Shoot action or to fight against during the Fight action.\r Select one other friendly CHAOS CULT operative (excluding DARK COMMUNE) visible to and within 3\" of that DARK COMMUNE operative to become the valid target or to be fought against (as appropriate) instead\r (even if it wouldn't normally be valid for this).\r If it's the Fight action, treat that other operative as being within the fighting operative's control range for the duration of that action. If it is the Shoot action, that other operative is only in cover or obscured if the original target was.  \n\r This ploy has no effect if it's the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-CULT-T-UTD",
+      "type": "firefight",
+      "nameEn": "Unleash The Daemon",
+      "textEn": "Use this firefight ploy during a friendly CHAOS CULT MUTANT or CHAOS CULT TORMENT operative's activation. During that activation, that operative can perform two Fight actions, and one of them can be free.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-CULT-BS",
+      "nameEn": "Baleful Script",
+      "textEn": "Once per battle STRATEGIC GAMBIT. Change one of your ACCURSED GIFTS. Note that if it is an ACCURSED GIFT an operative has from the Abhorrent Mutation firefight ploy, only that operative benefits from this."
+    },
+    {
+      "id": "CHAOS-CULT-CG",
+      "nameEn": "Covert Guises",
+      "textEn": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly CHAOS CULT DEVOTEE operatives equal to the result that are wholly within your drop zone can immediately perform\na free Reposition action, but must end that move wholly within 3\" of your drop zone."
+    },
+    {
+      "id": "CHAOS-CULT-UT",
+      "nameEn": "Unholy Talisman",
+      "textEn": "Once per turning point, when an operative is shooting a friendly CHAOS CULT operative, in the Roll Defence Dice step, you can retain one of your normal successes as a critical success instead."
+    },
+    {
+      "id": "CHAOS-CULT-VB",
+      "nameEn": "Vile Blessing",
+      "textEn": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly CHAOS CULT operative (excluding DEVOTEE), you can ignore that inflicted damage.\nIf that friendly operative is a MUTANT or TORMENT operative, you cannot roll for the Unnatural Regeneration rule for that attack dice then decide to use this rule on the same dice - you must use one or the other."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-CULT-TA-MUT",
+      "nameEn": "Mutation",
+      "textEn": "During the battle, friendly CHAOS CULT operatives can MUTATE as follows:\n\n- As a STRATEGIC GAMBIT, you can MUTATE a number of friendly CHAOS CULT operatives based on the turning point as follows: TP1 = 2, TP2 = 2, TP3 = 3, TP4+ = 4.\n- Whenever a friendly DEVOTEE operative incapacitates an enemy operative within its control range, it can MUTATE.\n- ach operative cannot MUTATE more than once per turning point.\n\n\nWhenever a friendly operative MUTATES, select one of the following:\n\n- If it's a DEVOTEE operative, turn it into a MUTANT operative.\n- If it's a MUTANT operative, turn it into a TORMENT operative (max twice per turning point).\n- It can regain up to D3+1 lost wounds.\n\n\nYou cannot have more than five MUTANT operatives and three TORMENT operatives at once. Whenever a friendly operative turns into a new operative:\n\n- Swap the miniatures, ensuring the centre of the new miniature's base is as close as possible to where the centre of the old miniature's base was. This can put it within control range of enemy operatives, and if the old miniature was, the new miniature must be if possible.\n- The new operative type loses a number of wounds equal to the lost wounds of its preceding operative type.\n- It's still the same operative for any rules it's already been selected for. The operative is simply a new operative type and will use that new type's miniature and datacard rules."
+    },
+    {
+      "id": "CHAOS-CULT-TA-ACGI",
+      "nameEn": "Accursed Gifts",
+      "textEn": "ACCURSED GIFTS are rules that friendly CHAOS CULT operatives gain when they turn into another operative type (see Mutation faction rule).\nThe first time a friendly DEVOTEE operative turns into a MUTANT operative during the battle, select your primary ACCURSED GIFT.\nThe first time a friendly MUTANT operative turns into a TORMENT operative during the battle, select your secondary ACCURSED GIFT.  \n\nAll friendly MUTANT operatives have your primary ACCURSED GIFT, and all friendly TORMENT operatives have your primary and secondary ACCURSED GIFTS. You cannot select the same ACCURSED GIFT more than once per battle."
+    },
+    {
+      "id": "CHAOS-CULT-TA-DEWI",
+      "nameEn": "Deformed Wings",
+      "textEn": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance."
+    },
+    {
+      "id": "CHAOS-CULT-TA-FL",
+      "nameEn": "Fleet",
+      "textEn": "Add 1\" to this operative's Move stat."
+    },
+    {
+      "id": "CHAOS-CULT-TA-CH",
+      "nameEn": "Chitinous",
+      "textEn": "Improve this operative's Save stat by 1."
+    },
+    {
+      "id": "CHAOS-CULT-TA-HO",
+      "nameEn": "Horned",
+      "textEn": "Whenever this operative ends its move during the Charge action, you can inflict 1 damage on one enemy operative within its control range, or D3 damage instead if this operative is a TORMENT."
+    },
+    {
+      "id": "CHAOS-CULT-TA-SI",
+      "nameEn": "Sinewed",
+      "textEn": "You can ignore any changes to the Hit stat of this operative's melee weapons from being injured. This operative's melee weapons have the Brutal weapon rule."
+    },
+    {
+      "id": "CHAOS-CULT-TA-BA",
+      "nameEn": "Barbed",
+      "textEn": "Whenever this operative is fighting or retaliating:\n- Enemy operatives cannot assist.\n- The first time you strike during that sequence, also inflict 1 damage on each other enemy operative within this operative's control range, or D3 damage instead if this operative is a TORMENT (roll separately for each)."
+    }
+  ],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "3957de83d4a6540459e8ee381d507c51af631b563a481498b6492662cf3cd494",
+    "version": "November '26",
+    "compositionHash": "082168689e3670c4e98cc4d8acfff29b1cdf4c72acef4cd82ee9c0b337ada2e7"
+  }
+}

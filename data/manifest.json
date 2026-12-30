@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 2,
+  "edition": "kt3-2026",
+  "rulesetId": "c844813e97d45d3182fed5bf18245e43e9f5858f22996f21d26d679c51ca25c4",
+  "teamCount": 50,
+  "playableTeams": [
+    "IMP-AOD",
+    "IMP-DKK"
+  ],
+  "teams": [
+    {
+      "killteamId": "AEL-BOK",
+      "nameEn": "Blades Of Khaine",
+      "nameZh": "凯恩之刃",
+      "version": "April '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 6,
+      "archetypes": [
+        "Seek & Destroy",
+        "Security",
+        "Recon",
+        "Infiltration"
+      ]
+    },
+    {
+      "killteamId": "AEL-COR",
+      "nameEn": "Corsair Voidscarred",
+      "nameZh": "虚空创痕海盗",
+      "version": "January '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "AEL-EDM",
+      "nameEn": "Exodite Dragon Masters",
+      "nameZh": "流亡驭龙师",
+      "version": "November '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 4,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "AEL-HOTA",
+      "nameEn": "Hand Of The Archon",
+      "nameZh": "执政官之手",
+      "version": "January '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 9,
+      "archetypes": [
+        "Recon",
+        "Seek and Destroy"
+      ]
+    },
+    {
+      "killteamId": "AEL-MND",
+      "nameEn": "Mandrakes",
+      "nameZh": "曼德拉",
+      "version": "November '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 6,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "AEL-VDT",
+      "nameEn": "Void-Dancer Troupe",
+      "nameZh": "虚空舞者剧团",
+      "version": "June '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 4,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-BLD",
+      "nameEn": "Blooded",
+      "nameZh": "浴血者",
+      "version": "April '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 13,
+      "archetypes": [
+        "Infiltration",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-CULT",
+      "nameEn": "Chaos Cult",
+      "nameZh": "混沌教派",
+      "version": "November '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Infiltration",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-FELL",
+      "nameEn": "Fellgor Ravagers",
+      "nameZh": "恶角兽掠夺者",
+      "version": "August '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-GORE",
+      "nameEn": "Goremongers",
+      "nameZh": "洒血狂",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-GPI",
+      "nameEn": "Gellerpox Infected",
+      "nameZh": "盖勒痘魔",
+      "version": "August '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 9,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-LEG",
+      "nameEn": "Legionaries",
+      "nameZh": "军团",
+      "version": "October '25",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 10,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-MW",
+      "nameEn": "Murderwing",
+      "nameZh": "屠戮之翼",
+      "version": "November '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 9,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-NC",
+      "nameEn": "Nemesis Claw",
+      "nameZh": "复仇之爪",
+      "version": "June '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Infiltration",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-PM",
+      "nameEn": "Plague Marines",
+      "nameZh": "死亡守卫瘟疫战士",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "CHAOS-WC",
+      "nameEn": "Warpcoven",
+      "nameZh": "次元密会",
+      "version": "November '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 10,
+      "archetypes": [
+        "Recon",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "IMP-AES",
+      "nameEn": "Exaction Squad",
+      "nameZh": "强征小队",
+      "version": "June '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 12,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-AOD",
+      "nameEn": "Angels Of Death",
+      "nameZh": "死亡天使",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": true,
+      "operativeCount": 9,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-BC",
+      "nameEn": "Battleclade",
+      "nameZh": "战斗支队",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "IMP-CI",
+      "nameEn": "Celestian Insidiants",
+      "nameZh": "洁天使隐伏者",
+      "version": "November '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-DKK",
+      "nameEn": "Death Korps",
+      "nameZh": "死亡军团",
+      "version": "April '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": true,
+      "operativeCount": 12,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-DW",
+      "nameEn": "Deathwatch",
+      "nameZh": "死亡守望",
+      "version": "November '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Seek & Destroy",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "IMP-ESS",
+      "nameEn": "Elucidian Starstriders",
+      "nameZh": "艾露西亚星行者",
+      "version": "November '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Recon",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "IMP-HC",
+      "nameEn": "Hunter Clade",
+      "nameZh": "猎手支队",
+      "version": "January '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 14,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-INB",
+      "nameEn": "Imperial Navy Breachers",
+      "nameZh": "帝国海军跳帮者",
+      "version": "November '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-INQ",
+      "nameEn": "Inquisitorial Agents",
+      "nameZh": "审判庭特勤",
+      "version": "November '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 56,
+      "archetypes": [
+        "Recon",
+        "Security",
+        "Seek & Destroy",
+        "Infiltration"
+      ]
+    },
+    {
+      "killteamId": "IMP-KAS",
+      "nameEn": "Kasrkin",
+      "nameZh": "卡舍津",
+      "version": "April '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Security",
+        "Seek and Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-LOTD",
+      "nameEn": "Legion Of The Damned",
+      "nameZh": "咒缚军团",
+      "version": "December '26",
+      "season": "Armageddon",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 5,
+      "archetypes": [
+        "Seek & Destroy",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "IMP-NOV",
+      "nameEn": "Novitiates",
+      "nameZh": "见习修女",
+      "version": "August '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 12,
+      "archetypes": [
+        "Recon",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "IMP-PHO",
+      "nameEn": "Phobos Strike Team",
+      "nameZh": "恐惧突击小队",
+      "version": "November '25",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 13,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "IMP-RAT",
+      "nameEn": "Ratlings",
+      "nameZh": "莱特林",
+      "version": "November '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 13,
+      "archetypes": [
+        "Security",
+        "Infiltration"
+      ]
+    },
+    {
+      "killteamId": "IMP-SANC",
+      "nameEn": "Sanctifiers",
+      "nameZh": "净化者",
+      "version": "February '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Security",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-SCT",
+      "nameEn": "Scout Squad",
+      "nameZh": "侦查小队",
+      "version": "April '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 6,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "IMP-SPEC",
+      "nameEn": "Spectre Squad",
+      "nameZh": "魅影小队",
+      "version": "August '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 12,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "IMP-TEMPAQ",
+      "nameEn": "Tempestus Aquilons",
+      "nameZh": "风暴飞鹰",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "IMP-WS",
+      "nameEn": "Wolf Scouts",
+      "nameZh": "狼侦察",
+      "version": "August '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "NEC-CAN",
+      "nameEn": "Canoptek Circle",
+      "nameZh": "冥工之环",
+      "version": "August '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 5,
+      "archetypes": [
+        "Recon",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "NEC-HIER",
+      "nameEn": "Hierotek Circle",
+      "nameZh": "神圣技师之环",
+      "version": "November '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 9,
+      "archetypes": [
+        "Recon",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "ORK-KOM",
+      "nameEn": "Kommandos",
+      "nameZh": "特种兵",
+      "version": "June '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Seek & Destroy",
+        "Infiltration"
+      ]
+    },
+    {
+      "killteamId": "ORK-NOBZ",
+      "nameEn": "Nobz Mob",
+      "nameZh": "强蛮人暴群",
+      "version": "December '26",
+      "season": "Armageddon",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 10,
+      "archetypes": [
+        "Seek & Destroy",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "ORK-WK",
+      "nameEn": "Wrecka Krew",
+      "nameZh": "破坏专队",
+      "version": "June '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Seek & Destroy",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "TAU-FSKB",
+      "nameEn": "Farstalker Kinband",
+      "nameZh": "远猎者族团",
+      "version": "July '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "TAU-PF",
+      "nameEn": "Pathfinders",
+      "nameZh": "探路者",
+      "version": "November '26",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 16,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "TAU-SB",
+      "nameEn": "XV26 Stealth Battlesuits",
+      "nameZh": "XV26 隐形战斗服",
+      "version": "August '26",
+      "season": "Tomb world",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Infiltration",
+        "Recon"
+      ]
+    },
+    {
+      "killteamId": "TAU-VESP",
+      "nameEn": "Vespid Stingwings",
+      "nameZh": "胡蜂尖翼",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 7,
+      "archetypes": [
+        "Recon",
+        "Seek & Destroy"
+      ]
+    },
+    {
+      "killteamId": "TYR-BBRO",
+      "nameEn": "Brood Brothers",
+      "nameZh": "族群裔兵",
+      "version": "November '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 15,
+      "archetypes": [
+        "Infiltration",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "TYR-RAV",
+      "nameEn": "Raveners",
+      "nameZh": "蛇虫",
+      "version": "August '26",
+      "season": "Volkus",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 6,
+      "archetypes": [
+        "Seek & Destroy",
+        "Infiltration"
+      ]
+    },
+    {
+      "killteamId": "TYR-WB",
+      "nameEn": "Wyrmblade",
+      "nameZh": "虫刃",
+      "version": "November '25",
+      "season": "Octarius",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 9,
+      "archetypes": [
+        "Seek & Destroy",
+        "Infiltration"
+      ]
+    },
+    {
+      "killteamId": "VOT-HKS",
+      "nameEn": "Hearthkyn Salvagers",
+      "nameZh": "炉心打捞者",
+      "version": "April '26",
+      "season": "Gallowdark",
+      "classified": false,
+      "playable": false,
+      "operativeCount": 11,
+      "archetypes": [
+        "Recon",
+        "Security"
+      ]
+    },
+    {
+      "killteamId": "VOT-HKY",
+      "nameEn": "Hernkyn Yaegirs",
+      "nameZh": "远行者猎手",
+      "version": "November '26",
+      "season": "BHETA-DECIMA",
+      "classified": true,
+      "playable": false,
+      "operativeCount": 8,
+      "archetypes": [
+        "Infiltration",
+        "Seek & Destroy"
+      ]
+    }
+  ]
+}

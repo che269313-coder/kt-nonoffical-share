@@ -1,0 +1,1276 @@
+{
+  "killteamId": "IMP-PHO",
+  "factionId": "IMP",
+  "nameEn": "Phobos Strike Team",
+  "version": "November '25",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Recon"
+  ],
+  "compositionEn": "A PHOBOS STRIKE TEAM kill team is composed of:\n\n- 1 PHOBOS STRIKE TEAM operative selected from the following list:\n  - INFILTRATOR SERGEANT\n  - INCURSOR SERGEANT\n  - REIVER SERGEANT with one of the following options:\n    - Special issue bolt pistol; combat knife\n    - Bolt carbine; fists\n- 5 PHOBOS STRIKE TEAM operatives selected from the following list:\n  - INFILTRATOR COMMSMAN\n  - INFILTRATOR HELIX ADEPT\n  - INFILTRATOR SABOTEUR\n  - INFILTRATOR VETERAN\n  - INFILTRATOR VOXBREAKER\n  - INFILTRATOR WARRIOR\n  - INCURSOR MARKSMAN\n  - INCURSOR MINELAYER\n  - INCURSOR WARRIOR\n  - REIVER WARRIOR with one of the following options:\n    - Special issue bolt pistol; combat knife\n    - Bolt carbine; fists\n\nOther than WARRIOR operatives, your kill team can only include each operative on this list once.",
+  "operatives": [
+    {
+      "id": "IMP-PHO-INFSGT",
+      "nameEn": "Infiltrator Sergeant",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 13,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "INFILTRATOR",
+        "SERGEANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.7,
+        "silhouetteWidthMm": 37.8,
+        "headHeightMm": 47.34,
+        "torsoRadiusMm": 13.61,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFSGT-MBC-0",
+          "weaponId": "IMP-PHO-INFSGT-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFSGT-F-0",
+          "weaponId": "IMP-PHO-INFSGT-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFSGT-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFSGT-A-TA",
+          "nameEn": "Tactical Advantage",
+          "textEn": "You can do each of the following once per battle:\n\n- When rolling-off to decide initiative, if this operative is in the killzone, you can re-roll your dice.\n- You can use a firefight ploy for 0CP if this is the specified PHOBOS STRIKE TEAM operative (including Command Re-roll if the attack or defence dice was rolled for this operative),\nor the Patient Ambush firefight ploy for 0CP if this operative is ready and not within control range of enemy operatives.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INFCOM",
+      "nameEn": "Infiltrator Commsman",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFILTRATOR",
+        "COMMSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 61.9,
+        "silhouetteWidthMm": 32.2,
+        "headHeightMm": 52.61,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFCOM-MBC-0",
+          "weaponId": "IMP-PHO-INFCOM-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFCOM-F-0",
+          "weaponId": "IMP-PHO-INFCOM-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFCOM-A-CA",
+          "nameEn": "Comms Array",
+          "textEn": "Once per turning point, during a friendly PHOBOS STRIKE TEAM operative's activation or counteraction, before or after it performs an action,\nif this operative is in the killzone, you can change one strategy ploy you have used this turning point (it does not cost you any CP to do so).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFCOM-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFCOM-A-SA",
+          "nameEn": "Strategic Oversight",
+          "textEn": "In the Ready step of each Strategy phase, when you gain CP, if this operative is in the killzone and not within control range of enemy operatives, you can use this rule.\nIf you do, roll one D6: on a 4+, you gain one additional CP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INFHEL",
+      "nameEn": "Infiltrator Helix Adept",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MEDIC",
+        "INFILTRATOR",
+        "HELIX ADEPT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.7,
+        "silhouetteWidthMm": 33.0,
+        "headHeightMm": 45.65,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFHEL-MBC-0",
+          "weaponId": "IMP-PHO-INFHEL-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFHEL-F-0",
+          "weaponId": "IMP-PHO-INFHEL-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFHEL-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly PHOBOS STRIKE TEAM operative would be incapacitated while visible to and within 3\" of this operative,\r you can use this rule, providing neither this nor that operative is within control range of an enemy operative.\r If you do, that friendly operative is not incapacitated, has 1D3 wounds remaining, and cannot be incapacitated for the remainder of that action.  \n\r After that action, that friendly operative can immediately perform a free Dash action, but must end that move with this operative's control range.\r Subtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends.  \n\r You cannot use this rule if this operative is incapacitated, or if it is a Shoot action and this operative would be a primary or secondary target.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFHEL-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFHEL-HG",
+          "nameEn": "Helix Gauntlet",
+          "textEn": "Select one friendly PHOBOS STRIKE TEAM operative within this operative's control range to regain up to 1D3+3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INFSAB",
+      "nameEn": "Infiltrator Saboteur",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFILTRATOR",
+        "SABOTEUR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.0,
+        "silhouetteWidthMm": 37.5,
+        "headHeightMm": 44.2,
+        "torsoRadiusMm": 13.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFSAB-MBC-0",
+          "weaponId": "IMP-PHO-INFSAB-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFSAB-RD-0",
+          "weaponId": "IMP-PHO-INFSAB-RD",
+          "nameEn": "Remote Detonator",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-IMP-PHO-DETONATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFSAB-F-0",
+          "weaponId": "IMP-PHO-INFSAB-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFSAB-A-DET",
+          "nameEn": "*Detonate",
+          "textEn": "Don't select a valid target. Instead, shoot against each operative within 2\" of your Explosives marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured.\nRoll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Explosives marker is not in the killzone.\nAt the end of the action, remove your Explosives marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFSAB-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFSAB-A-PE",
+          "nameEn": "Plant Explosives",
+          "textEn": "This operative is carrying your Explosives marker.\nIt can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INFVET",
+      "nameEn": "Infiltrator Veteran",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFILTRATOR",
+        "VETERAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.8,
+        "silhouetteWidthMm": 40.1,
+        "headHeightMm": 45.73,
+        "torsoRadiusMm": 14.44,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFVET-CBC-0",
+          "weaponId": "IMP-PHO-INFVET-CBC",
+          "nameEn": "Custom Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-IMP-PHO-CUSTOM"
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFVET-F-0",
+          "weaponId": "IMP-PHO-INFVET-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFVET-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INFVOX",
+      "nameEn": "Infiltrator Voxbreaker",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFILTRATOR",
+        "VOXBREAKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 67.7,
+        "silhouetteWidthMm": 39.5,
+        "headHeightMm": 57.55,
+        "torsoRadiusMm": 14.22,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFVOX-MBC-0",
+          "weaponId": "IMP-PHO-INFVOX-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFVOX-F-0",
+          "weaponId": "IMP-PHO-INFVOX-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFVOX-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFVOX-A-VB",
+          "nameEn": "Voxbreak",
+          "textEn": "Whenever an enemy operative is within 6\" of this operative, your opponent cannot re-roll their attack or defence dice for that operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFVOX-SCAN",
+          "nameEn": "Auspex Scan",
+          "textEn": "Until the start of this operative's next activation or until it is incapacitated (whichever comes first),\nwhenever a friendly PHOBOS STRIKE TEAM operative is shooting an enemy operative within 8\" of this operative,\nthat enemy operative cannot be obscured; if that friendly operative is an INCURSOR, its ranged weapons also have the Seek Light weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INFWAR",
+      "nameEn": "Infiltrator Warrior",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INFILTRATOR",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 54.5,
+        "silhouetteWidthMm": 35.6,
+        "headHeightMm": 46.32,
+        "torsoRadiusMm": 12.82,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INFWAR-MBC-0",
+          "weaponId": "IMP-PHO-INFWAR-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INFWAR-F-0",
+          "weaponId": "IMP-PHO-INFWAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INFWAR-A-OS",
+          "nameEn": "Omni-Scrambler",
+          "textEn": "**STRATEGIC GAMBIT** if a friendly INFILTRATOR operative is in the killzone.\nSelect one enemy operative visible to a friendly INFILTRATOR operative, or within 6\" of a friendly VOXBREAKER operative.\nIn the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n\n- Your opponent has activated a number of enemy operatives equal to the number of friendly INFILTRATOR operatives in the killzone when this STRATEGIC GAMBIT was used.\n- It is the last enemy operative to be activated.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INFWAR-A-VG",
+          "nameEn": "Vanguard",
+          "textEn": "Once per turning point, one friendly PHOBOS STRIKE TEAM operative with this rule can perform the Pick Up Marker or a mission action for 1 less AP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INCSGT",
+      "nameEn": "Incursor Sergeant",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 13,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "INCURSOR",
+        "SERGEANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.6,
+        "silhouetteWidthMm": 37.5,
+        "headHeightMm": 44.71,
+        "torsoRadiusMm": 13.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INCSGT-OBC-0",
+          "weaponId": "IMP-PHO-INCSGT-OBC",
+          "nameEn": "Occulus Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INCSGT-F-0",
+          "weaponId": "IMP-PHO-INCSGT-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INCSGT-A-MSA",
+          "nameEn": "Multi-Spectrum Array",
+          "textEn": "Whenever a friendly INCURSOR operative is shooting, enemy operatives cannot be obscured.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INCSGT-A-TA",
+          "nameEn": "Tactical Advantage",
+          "textEn": "You can do each of the following once per battle:\n\n- When rolling-off to decide initiative, if this operative is in the killzone, you can re-roll your dice.\n- You can use a firefight ploy for 0CP if this is the specified PHOBOS STRIKE TEAM operative (including Command Re-roll if the attack or defence dice was rolled for this operative),\nor the Patient Ambush firefight ploy for 0CP if this operative is ready and not within control range of enemy operatives.\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INCMARK",
+      "nameEn": "Incursor Marksman",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INCURSOR",
+        "MARKSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.6,
+        "silhouetteWidthMm": 32.1,
+        "headHeightMm": 43.01,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INCMARK-SMBC-0",
+          "weaponId": "IMP-PHO-INCMARK-SMBC",
+          "nameEn": "Stalker Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INCMARK-F-0",
+          "weaponId": "IMP-PHO-INCMARK-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INCMARK-A-MSA",
+          "nameEn": "Multi-Spectrum Array",
+          "textEn": "Whenever a friendly INCURSOR operative is shooting, enemy operatives cannot be obscured.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INCMARK-A-TT",
+          "nameEn": "Track Target",
+          "textEn": "This operative can perform the Guard action (see close quarters rules, Kill Team Core Book) in any killzone.\nIt can perform the Guard action while it has a Conceal order, but when you perform the free Shoot or Fight action during the interruption, you must change its order to Engage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INCML",
+      "nameEn": "Incursor Minelayer",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INCURSOR",
+        "MINELAYER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.0,
+        "silhouetteWidthMm": 43.3,
+        "headHeightMm": 45.05,
+        "torsoRadiusMm": 15.59,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INCML-OBC-0",
+          "weaponId": "IMP-PHO-INCML-OBC",
+          "nameEn": "Occulus Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INCML-F-0",
+          "weaponId": "IMP-PHO-INCML-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INCML-A-HW",
+          "nameEn": "Haywire Mine",
+          "textEn": "This operative is carrying your Haywire Mine marker.\nIt can perform the Pick Up Marker action on that marker, but that marker cannot be placed within an enemy operative's control range\n(if this operative is incapacitated while carrying that marker and that marker cannot be placed, it is removed with this operative).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INCML-A-MSA",
+          "nameEn": "Multi-Spectrum Array",
+          "textEn": "Whenever a friendly INCURSOR operative is shooting, enemy operatives cannot be obscured.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INCML-A-PM",
+          "nameEn": "Proximity Mine",
+          "textEn": "The first time your Haywire Mine marker is within another operative's control range,\nremove that marker, subtract 1 from that operative's APL stat until the end of its next activation, and inflict 2D3+3 damage on it;\nif it is not incapacitated, end its action (if any), even if that action's effects aren't fulfilled.\nIf it cannot be placed, move it the minimum amount to do so.\nNote that this operative is ignored for these effects (i.e. it cannot set it off or take damage from that marker).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-INCWAR",
+      "nameEn": "Incursor Warrior",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "INCURSOR",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.0,
+        "silhouetteWidthMm": 39.0,
+        "headHeightMm": 44.2,
+        "torsoRadiusMm": 14.04,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-INCWAR-OBC-0",
+          "weaponId": "IMP-PHO-INCWAR-OBC",
+          "nameEn": "Occulus Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-INCWAR-F-0",
+          "weaponId": "IMP-PHO-INCWAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-INCWAR-A-MSA",
+          "nameEn": "Multi-Spectrum Array",
+          "textEn": "Whenever a friendly INCURSOR operative is shooting, enemy operatives cannot be obscured.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-INCWAR-A-VG",
+          "nameEn": "Vanguard",
+          "textEn": "Once per turning point, one friendly PHOBOS STRIKE TEAM operative with this rule can perform the Pick Up Marker or a mission action for 1 less AP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-RVRSGT",
+      "nameEn": "Reiver Sergeant",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 13,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "REIVER",
+        "SERGEANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.7,
+        "silhouetteWidthMm": 49.2,
+        "headHeightMm": 38.0,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-RVRSGT-BC-0",
+          "weaponId": "IMP-PHO-RVRSGT-BC",
+          "nameEn": "Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-RVRSGT-SIBP-0",
+          "weaponId": "IMP-PHO-RVRSGT-SIBP",
+          "nameEn": "Special Issue Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-RVRSGT-CK-0",
+          "weaponId": "IMP-PHO-RVRSGT-CK",
+          "nameEn": "Combat Knife",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "IMP-PHO-RVRSGT-F-0",
+          "weaponId": "IMP-PHO-RVRSGT-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-RVRSGT-A-GCGL",
+          "nameEn": "Grav-Chute and Grapnel Launcher",
+          "textEn": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-RVRSGT-A-TA",
+          "nameEn": "Tactical Advantage",
+          "textEn": "You can do each of the following once per battle:\n\n- When rolling-off to decide initiative, if this operative is in the killzone, you can re-roll your dice.\n- You can use a firefight ploy for 0CP if this is the specified PHOBOS STRIKE TEAM operative (including Command Re-roll if the attack or defence dice was rolled for this operative),\nor the Patient Ambush firefight ploy for 0CP if this operative is ready and not within control range of enemy operatives.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-RVRSGT-A-TER",
+          "nameEn": "Terror",
+          "textEn": "Whenever an enemy operative is within 3\" of friendly REIVER operatives, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.  \n\nWhenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of friendly REIVER operatives.\nNote this is not a change to the APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-PHO-RVRWAR",
+      "nameEn": "Reiver Warrior",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 12,
+      "keywords": [
+        "PHOBOS STRIKE TEAM",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "REIVER",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.8,
+        "silhouetteWidthMm": 45.0,
+        "headHeightMm": 36.38,
+        "torsoRadiusMm": 16.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-PHO-RVRWAR-BC-0",
+          "weaponId": "IMP-PHO-RVRWAR-BC",
+          "nameEn": "Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-ACCURATE",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-RVRWAR-SIBP-0",
+          "weaponId": "IMP-PHO-RVRWAR-SIBP",
+          "nameEn": "Special Issue Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-PHO-RVRWAR-CK-0",
+          "weaponId": "IMP-PHO-RVRWAR-CK",
+          "nameEn": "Combat Knife",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "IMP-PHO-RVRWAR-F-0",
+          "weaponId": "IMP-PHO-RVRWAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-PHO-RVRWAR-A-GCGL",
+          "nameEn": "Grav-Chute and Grapnel Launcher",
+          "textEn": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-RVRWAR-A-TER",
+          "nameEn": "Terror",
+          "textEn": "Whenever an enemy operative is within 3\" of friendly REIVER operatives, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.  \n\nWhenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of friendly REIVER operatives.\nNote this is not a change to the APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-PHO-RVRWAR-A-VG",
+          "nameEn": "Vanguard",
+          "textEn": "Once per turning point, one friendly PHOBOS STRIKE TEAM operative with this rule can perform the Pick Up Marker or a mission action for 1 less AP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-PHO-S-ATSKNF",
+      "type": "strategy",
+      "nameEn": "And They Shall Know No Fear",
+      "textEn": "You can ignore any changes to the stats of friendly PHOBOS STRIKE TEAM operatives from being injured (including their weapons' stats).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-S-DS",
+      "type": "strategy",
+      "nameEn": "Deadly Shots",
+      "textEn": "Whenever a friendly PHOBOS STRIKE TEAM operative is shooting during an activation in which it has not performed the Charge, Fall Back or Reposition action, or against an operative that is not in cover and is more than 6\" from it,\r that friendly operative's ranged weapons have the Balanced weapon rule.  \r \r Note that for the first requirement, that operative is not restricted from performing those actions after shooting.  \r **Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-S-GWF",
+      "type": "strategy",
+      "nameEn": "Guerrilla Warfare",
+      "textEn": "Friendly PHOBOS STRIKE TEAM operatives can perform the following unique action:  \n\r **Guerrilla Warfare (1 AP):**\r Change this operative's order.  \n\r An operative cannot perform this action while within control range of an enemy operative.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-S-LA",
+      "type": "strategy",
+      "nameEn": "Lethal Assaults",
+      "textEn": "Whenever a friendly PHOBOS STRIKE TEAM operative is fighting, its melee weapons have the Balanced weapon rule.\nIf that friendly operative is doing so during an activation in which it performed the Charge action, its melee weapons also have the Lethal 5+ weapon rule.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-T-CS",
+      "type": "firefight",
+      "nameEn": "Critical Shot",
+      "textEn": "Use this firefight ploy when you resolve a critical success for a friendly PHOBOS STRIKE TEAM operative that is shooting with a bolt weapon. Inflict D3 additional damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-T-PA",
+      "type": "firefight",
+      "nameEn": "Patient Ambush",
+      "textEn": "Use this firefight ploy when it is your turn to activate a friendly operative. You can skip that activation.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-T-SA",
+      "type": "firefight",
+      "nameEn": "Stealth Assault",
+      "textEn": "Use this firefight ploy when a friendly PHOBOS STRIKE TEAM operative that has a Conceal order is activated, is given an Engage order, performs the Charge and then the Fight action,\nand you're resolving your first attack dice from this activation.\nAfter doing so, you can immediately resolve another of your attack dice (before your opponent). The operative cannot have performed any other actions during this activation (but can do so after resolving this ploy).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-PHO-T-TP",
+      "type": "firefight",
+      "nameEn": "Transhuman Physiology",
+      "textEn": "Use this firefight ploy when an operative is shooting a friendly PHOBOS STRIKE TEAM operative, in the Roll Defence Dice step.\nYou can retain one of your normal successes as a critical success instead.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-PHO-PS",
+      "nameEn": "Purity Seals",
+      "textEn": "Once per turning point, when a friendly PHOBOS STRIKE TEAM operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+    },
+    {
+      "id": "IMP-PHO-AUG",
+      "nameEn": "Additional Utility Grenades",
+      "textEn": "This equipment allows you to select four utility grenades from the utility grenades equipment (see universal equipment).  \n\nYou cannot also select that equipment as normal (i.e. to give you six)."
+    },
+    {
+      "id": "IMP-PHO-CB",
+      "nameEn": "Combat Blades",
+      "textEn": "Friendly PHOBOS STRIKE TEAM operatives have the following melee weapon:"
+    },
+    {
+      "id": "IMP-PHO-SIA",
+      "nameEn": "Special Issue Ammunition",
+      "textEn": "Once per turning point, when a friendly PHOBOS STRIKE TEAM operative is performing the Shoot action and you select a bolt carbine, marksman bolt carbine or occulus bolt carbine,\nyou can use this rule. If you do, until the end of the turning point, that weapon has the Piercing 1 weapon rule."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-PHO-TA-AS",
+      "nameEn": "Astartes",
+      "textEn": "During each friendly PHOBOS STRIKE TEAM operative's activation, it can perform either two Shoot actions or two Fight actions.\nIf it is two Shoot actions, a bolt weapon must be selected for at least one of them.\nA bolt weapon is any ranged weapon that includes 'bolt' in its name, e.g. marksman bolt carbine, special issue bolt pistol, etc.  \n\nEach friendly PHOBOS STRIKE TEAM operative can counteract regardless of its order."
+    },
+    {
+      "id": "IMP-PHO-TA-CUBA",
+      "nameEn": "Custom - Balanced",
+      "textEn": "Custom Bolt Carbine gains the Balanced weapon rule."
+    },
+    {
+      "id": "IMP-PHO-TA-CULE",
+      "nameEn": "Custom - Lethal 5+",
+      "textEn": "Custom Bolt Carbine gains the Lethal 5+ weapon rule."
+    },
+    {
+      "id": "IMP-PHO-TA-CUPICR",
+      "nameEn": "Custom - Piercing Crits 1",
+      "textEn": "Custom Bolt Carbine gains the Piercing Crits 1 weapon rule."
+    },
+    {
+      "id": "IMP-PHO-TA-CURE",
+      "nameEn": "Custom - Rending",
+      "textEn": "Custom Bolt Carbine gains the Rending weapon rule."
+    },
+    {
+      "id": "IMP-PHO-TA-CUSA",
+      "nameEn": "Custom - Saturate",
+      "textEn": "Custom Bolt Carbine gains the Saturate weapon rule."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-IMP-PHO-CUSTOM",
+      "nameEn": "Custom",
+      "textEn": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle:\n\n- Balanced\n- Lethal 5+\n- Piercing Crits 1\n- Rending\n- Saturate\n",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "1a2803a893b3367de93a039cafa1787c061d0e0f02d88354742b07d9cf260749"
+    },
+    {
+      "id": "WR-IMP-PHO-DETONATE",
+      "nameEn": "Detonate",
+      "textEn": "Do not select a valid target. Instead, shoot against each operative within 2\" of your Explosives marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Explosives marker isn't in the killzone. At the end of the action, remove your Explosives marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "8e9318f34d2a8647f6d76b30679c3de0c6b9b769bd310fe990f7ccb2ce464739"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "5ec3ac617e1328ebeee9bac0fbbdfd720518868c0309995bde138976266b4ef7",
+    "version": "November '25",
+    "compositionHash": "fdf28cdff8b9665972320fe0713ce7d2641b3344ee1f1cc1cd69f75d2f17bfd5"
+  }
+}

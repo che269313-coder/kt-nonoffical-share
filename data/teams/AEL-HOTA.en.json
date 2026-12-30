@@ -1,0 +1,1010 @@
+{
+  "killteamId": "AEL-HOTA",
+  "factionId": "AEL",
+  "nameEn": "Hand Of The Archon",
+  "version": "January '26",
+  "season": "Gallowdark",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Seek and Destroy"
+  ],
+  "compositionEn": "A HAND OF THE ARCHON kill team is composed of:\n\n- 1 HAND OF THE ARCHON ARCHSYBARITE operative with one of the following options:\n  - Blast pistol; venom blade\n  - Splinter pistol; venom blade\n  - Splinter pistol; agoniser\n  - Splinter pistol; power weapon\n  - Splinter rifle; array of blades\n- 8 HAND OF THE ARCHON operatives selected from the following list:\n  - AGENT\n  - CRIMSON DUELLIST\n  - DISCIPLE OF YAELINDRA\n  - ELIXICANT\n  - FLAYER\n  - GUNNER with one of the following options:\n    - Blaster; array of blades\n    - Shredder; array of blades\n  - HEAVY GUNNER with one of the following options:\n    - Dark lance; array of blades\n    - Splinter cannon; array of blades\n  - SKYSPLINTER ASSASSIN\n\nOther than AGENT operatives, your kill team can only include each operative on this list once.  \n\nYour kill team can only include up to two darklight weapons (blast pistol, blaster and dark lance are darklight weapons).",
+  "operatives": [
+    {
+      "id": "AEL-HOTA-KAS",
+      "nameEn": "Kabalite Archsybarite",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 9,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "LEADER",
+        "ARCHSYBARITE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.4,
+        "silhouetteWidthMm": 42.8,
+        "headHeightMm": 42.84,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KAS-BP-0",
+          "weaponId": "AEL-HOTA-KAS-BP",
+          "nameEn": "Blast Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KAS-SP-0",
+          "weaponId": "AEL-HOTA-KAS-SP",
+          "nameEn": "Splinter Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KAS-SR-0",
+          "weaponId": "AEL-HOTA-KAS-SR",
+          "nameEn": "Splinter Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KAS-AG-0",
+          "weaponId": "AEL-HOTA-KAS-AG",
+          "nameEn": "Agoniser",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KAS-AOB-0",
+          "weaponId": "AEL-HOTA-KAS-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "AEL-HOTA-KAS-PW-0",
+          "weaponId": "AEL-HOTA-KAS-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KAS-VB-0",
+          "weaponId": "AEL-HOTA-KAS-VB",
+          "nameEn": "Venom Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 4
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KAS-A-CUN",
+          "nameEn": "Cunning",
+          "textEn": "In the Gambit step of each Strategy phase, if you pass at the first opportunity, you gain 1CP. Ignore each STRATEGIC GAMBIT from the mission pack (if any) when determining this.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KAS-A-RIF",
+          "nameEn": "Rifles",
+          "textEn": "Whenever a friendly HAND OF THE ARCHON operative is shooting with a splinter rifle during an activation in which it has not performed the Charge, Fall Back or Reposition action,\nthat weapon has the Accurate 1 weapon rule. Note that operative isn't restricted from performing those actions after shooting.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KAS-A-TV",
+          "nameEn": "Torturous Vision",
+          "textEn": "Once during each of this operative’s activations, if it doesn’t have any of your Pain tokens when it performs either the Fight or Shoot action, it can gain one of your Pain tokens when you select a valid target or an enemy operative to fight against.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KAG",
+      "nameEn": "Kabalite Agent",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "AGENT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.6,
+        "silhouetteWidthMm": 40.8,
+        "headHeightMm": 32.81,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KAG-SR-0",
+          "weaponId": "AEL-HOTA-KAG-SR",
+          "nameEn": "Splinter Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KAG-AOB-0",
+          "weaponId": "AEL-HOTA-KAG-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KAG-A-RIF",
+          "nameEn": "Rifles",
+          "textEn": "Whenever a friendly HAND OF THE ARCHON operative is shooting with a splinter rifle during an activation in which it has not performed the Charge, Fall Back or Reposition action,\nthat weapon has the Accurate 1 weapon rule. Note that operative isn't restricted from performing those actions after shooting.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KAG-A-SC",
+          "nameEn": "Sadistic Competition",
+          "textEn": "Once per turning point, when a friendly HAND OF THE ARCHON operative gains one of your Pain tokens, one friendly HAND OF THE ARCHON AGENT operative that doesn't have one of your Pain tokens can also gain one.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KCD",
+      "nameEn": "Kabalite Crimson Duellist",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "CRIMSON DUELLIST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.1,
+        "silhouetteWidthMm": 39.4,
+        "headHeightMm": 34.09,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KCD-SP-0",
+          "weaponId": "AEL-HOTA-KCD-SP",
+          "nameEn": "Splinter Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KCD-RF-0",
+          "weaponId": "AEL-HOTA-KCD-RF",
+          "nameEn": "Razorflail",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-AEL-HOTA-TANGLE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KCD-A-CD",
+          "nameEn": "Crimson Duellist",
+          "textEn": "This operative can perform two Fight actions during its activation.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KDOY",
+      "nameEn": "Kabalite Disciple Of Yaelindra",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "DISCIPLE OF YAELINDRA"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.8,
+        "silhouetteWidthMm": 36.0,
+        "headHeightMm": 36.38,
+        "torsoRadiusMm": 12.96,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KDOY-SP-0",
+          "weaponId": "AEL-HOTA-KDOY-SP",
+          "nameEn": "Stinger Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-AEL-HOTA-STINGER"
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KDOY-AOB-0",
+          "weaponId": "AEL-HOTA-KDOY-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KDOY-TG",
+          "nameEn": "Torment Grenade",
+          "textEn": "Select one enemy operative visible to and within 6\" of this operative. That operative and each other operative within 1\" of it takes a poison test.\nFor an operative to take a poison test, roll one D6, adding 1 to the result if that operative has a Save stat of 4+ or worse:\non a 3+, inflict D3 damage on that operative and it gains one of your Poison tokens (if it does not already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KELX",
+      "nameEn": "Kabalite Elixicant",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "ELIXICANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.0,
+        "silhouetteWidthMm": 28.2,
+        "headHeightMm": 32.3,
+        "torsoRadiusMm": 10.15,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KELX-SR-0",
+          "weaponId": "AEL-HOTA-KELX-SR",
+          "nameEn": "Splinter Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KELX-SN-0",
+          "weaponId": "AEL-HOTA-KELX-SN",
+          "nameEn": "Stim-Needler",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 0,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KELX-AOB-0",
+          "weaponId": "AEL-HOTA-KELX-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KELX-A-CD",
+          "nameEn": "Combat Drugs",
+          "textEn": "At the end of the Select Operatives step, if this operative is selected for deployment, select one of the following COMBAT DRUG rules for friendly HAND OF THE ARCHON operatives to have for the battle:\n\n- **Painbringer:** Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 6, subtract 1 from that inflicted damage.\n- **Adrenalight:** In the Ready step of each Strategic phase, you can select one friendly operative that has this COMBAT DRUG to gain one of your Pain tokens.\n- **Hypex:** You can ignore any changes to this operative's Move stat from being injured.\n",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KELX-A-RIF",
+          "nameEn": "Rifles",
+          "textEn": "Whenever a friendly HAND OF THE ARCHON operative is shooting with a splinter rifle during an activation in which it has not performed the Charge, Fall Back or Reposition action,\nthat weapon has the Accurate 1 weapon rule. Note that operative isn't restricted from performing those actions after shooting.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KELX-AD",
+          "nameEn": "Administer Drug",
+          "textEn": "Select one friendly HAND OF THE ARCHON operative visible to and within 3\" of this operative, then select one of the following for that friendly operative:\n- It regains 2D3 lost wounds.\n- Select a different COMBAT DRUG rule for it to have for the battle (this replaces its previous one).\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KFLAY",
+      "nameEn": "Kabalite Flayer",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "FLAYER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.4,
+        "silhouetteWidthMm": 36.3,
+        "headHeightMm": 36.04,
+        "torsoRadiusMm": 13.07,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KFLAY-PS-0",
+          "weaponId": "AEL-HOTA-KFLAY-PS",
+          "nameEn": "Pain Sculptors",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-AEL-HOTA-FLAY"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KFLAY-A-ITP",
+          "nameEn": "Insensible To Pain",
+          "textEn": "Normal and Critical Dmg of 3 or more inflicts 1 less damage on this operative.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KGNR",
+      "nameEn": "Kabalite Gunner",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.7,
+        "silhouetteWidthMm": 31.8,
+        "headHeightMm": 33.75,
+        "torsoRadiusMm": 11.45,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KGNR-BL-0",
+          "weaponId": "AEL-HOTA-KGNR-BL",
+          "nameEn": "Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KGNR-SH-0",
+          "weaponId": "AEL-HOTA-KGNR-SH",
+          "nameEn": "Shredder",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KGNR-AOB-0",
+          "weaponId": "AEL-HOTA-KGNR-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KHGNR",
+      "nameEn": "Kabalite Heavy Gunner",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "HEAVY GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.2,
+        "silhouetteWidthMm": 39.9,
+        "headHeightMm": 30.77,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KHGNR-DL-0",
+          "weaponId": "AEL-HOTA-KHGNR-DL",
+          "nameEn": "Dark Lance",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 6,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KHGNR-SC-0",
+          "weaponId": "AEL-HOTA-KHGNR-SC",
+          "nameEn": "Splinter Cannon",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KHGNR-SC-1",
+          "weaponId": "AEL-HOTA-KHGNR-SC",
+          "nameEn": "Splinter Cannon",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KHGNR-AOB-0",
+          "weaponId": "AEL-HOTA-KHGNR-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-HOTA-KSA",
+      "nameEn": "Kabalite Skysplinter Assassin",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "HAND OF THE ARCHON",
+        "AELDARI",
+        "DRUKHARI",
+        "SKYSPLINTER ASSASSIN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 48.3,
+        "silhouetteWidthMm": 41.8,
+        "headHeightMm": 41.05,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-HOTA-KSA-RW-0",
+          "weaponId": "AEL-HOTA-KSA-RW",
+          "nameEn": "Razorwing",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SEEK"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KSA-SC-0",
+          "weaponId": "AEL-HOTA-KSA-SC",
+          "nameEn": "Shardcarbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-HOTA-KSA-AOB-0",
+          "weaponId": "AEL-HOTA-KSA-AOB",
+          "nameEn": "Array Of Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-HOTA-KSA-A-MH",
+          "nameEn": "Merciless Hunter",
+          "textEn": "If this operative does not perform the Mark unique action (see right) during its activation, it can perform two Shoot actions during its activation, but a razorwing must be selected for one (and only one) of those actions.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KSA-A-OMEN",
+          "nameEn": "Omen",
+          "textEn": "In the Select Operatives step, when you're selecting equipment, you can select one enemy operative or one other friendly HAND OF THE ARCHON operative (reveal your selection when you reveal equipment).  \n\nWhenever attack or defence dice are rolled for that operative:\n\n- If it's an enemy operative, your opponent must re-roll their dice results of 6.\n- If it's a friendly operative, you can re-roll any of your dice results of 1.\n",
+          "apCost": null
+        },
+        {
+          "id": "AEL-HOTA-KSA-MARK",
+          "nameEn": "Mark",
+          "textEn": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever this operative is shooting that enemy operative you can use this effect. If you do:\n- This operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "AEL-HOTA-S-BA",
+      "type": "strategy",
+      "nameEn": "Blade Artists",
+      "textEn": "Friendly HAND OF THE ARCHON operatives' melee weapons have the Rending weapon rule.  \n**Rending:** If you retain any critical hits, retain 1 normal hit as a critical hit instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-S-DON",
+      "type": "strategy",
+      "nameEn": "Denizens Of Night",
+      "textEn": "Whenever an enemy operative is shooting a friendly HAND OF THE ARCHON operative that's more than 2\" from enemy operatives, if Heavy or Light terrain is intervening,\nor any part of that friendly operative's base is underneath Vantage terrain, you can re-roll one of your defence dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-S-FDD",
+      "type": "strategy",
+      "nameEn": "From Darkness, Death",
+      "textEn": "Whenever a friendly HAND OF THE ARCHON operative is activated, before you determine its order, you can select one enemy operative that friendly operative isn't a valid target for.\nUntil the end of that activation, the first time that friendly operative is shooting against or fighting against that enemy operative, you can retain one of your normal successes as a critical success instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-S-MS",
+      "type": "strategy",
+      "nameEn": "Merciless Sadists",
+      "textEn": "Whenever a friendly HAND OF THE ARCHON operative is shooting against or fighting against a wounded enemy operative, that friendly operative's weapons have the Balanced weapon rule.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-T-CD",
+      "type": "firefight",
+      "nameEn": "Cruel Deception",
+      "textEn": "Use this firefight ploy during a friendly HAND OF THE ARCHON operative's activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-T-CS",
+      "type": "firefight",
+      "nameEn": "Devious Scheme",
+      "textEn": "Use this firefight ploy after an opponent uses a firefight ploy (excluding one that costs 0CP).\nThe next time they would use that ploy, they must spend 1 additional CP to do so (at which point this effect ends).\nYou cannot use this ploy again during the battle until its effect has ended.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-T-HA",
+      "type": "firefight",
+      "nameEn": "Heinous Arrogance",
+      "textEn": "Use this firefight ploy when it's your turn to activate a friendly operative. You can skip that activation.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-HOTA-T-POTW",
+      "type": "firefight",
+      "nameEn": "Prey On The Wounded",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly HAND OF THE ARCHON operative, if it's shooting against or fighting against a wounded enemy operative. You can re-roll any of your attack dice.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "AEL-HOTA-CS",
+      "nameEn": "Chain Snare",
+      "textEn": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly HAND OF THE ARCHON operative, if no other enemy operatives are within that friendly operative's control range,\nyou can use this rule.\nIf you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative.\nIf any result is a 4+, that enemy operative cannot perform that action during that activation or counteraction (no AP are spent on it), and you cannot use this rule again during this turning point."
+    },
+    {
+      "id": "AEL-HOTA-WB",
+      "nameEn": "Wicked Blades",
+      "textEn": "Add 1 to the Atk stat of friendly HAND OF THE ARCHON operatives' array of blades."
+    },
+    {
+      "id": "AEL-HOTA-TC",
+      "nameEn": "Toxic Coating",
+      "textEn": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is fighting or retaliating and you're selecting a melee weapon, you can use this rule.\nIf you do, until the end of that sequence, that operative's melee weapon has the Lethal 5+ weapon rule."
+    },
+    {
+      "id": "AEL-HOTA-RP",
+      "nameEn": "Refined Poison",
+      "textEn": "Up to twice per turning point, whenever a friendly HAND OF THE ARCHON operative is performing the Shoot action and you select a shardcarbine, splinter cannon, splinter pistol, splinter rifle or stinger pistol,\nyou can use this rule. If you do, until the end of that action, add 1 to the Normal Dmg stat of that weapon."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "AEL-HOTA-TA-POFRPA",
+      "nameEn": "Power From Pain",
+      "textEn": "After a friendly HAND OF THE ARCHON operative performs an action, it gains one of your Pain tokens if:\n\n- An enemy operative was injured during that action, but was not incapacitated.\n- An enemy operative was incapacitated during that action. If that enemy operative had a Wounds stat of 12 or more, that friendly operative gains two of your Pain tokens instead.\n\nYou can spend friendly operatives' Pain tokens on the invigorations below when the \"when\" condition is met.\nYou cannot use more than one invigoration per activation or counteraction, except Stimulated Senses, which can be used once per activation or counteraction in addition to another invigoration.  \n  \n\n**Dark Animus**\n\n- When: During the operative's activation, before or after it performs an action.\n- Effect: Until the start of the operative's next activation, add 1 to its APL stat.\n\n**Accelerated Rejuvenation**\n\n- When: During the operative's activation or counteraction, before or after it performs an action.\n- Effect: The operative regains D3+1 lost wounds.\n\n**Vitalised Surge**\n\n- When: After the operative incapacitates an enemy operative and that enemy operative is removed from the killzone.\n- Effect: The operative can immediately perform a free Dash action, even if it's performed an action that prevents it from performing the Dash action.\n\n**Stimulated Senses**\n\n- When: After rolling your attack or defence dice for the operative.\n- Effect: You can re-roll any of your dice results of one result (e.g. results of 2).\n"
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-AEL-HOTA-FLAY",
+      "nameEn": "Flay",
+      "textEn": "Whenever this operative is using this weapon, the first time you strike with a critical success during that sequence, you can select one friendly HAND OF THE ARCHON operative within 6\" of it to gain one of your Pain tokens.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "2f97b59b231559c1b94acefb6aabcdab239db96a223c96cccd06c15559a303d1"
+    },
+    {
+      "id": "WR-AEL-HOTA-STINGER",
+      "nameEn": "Stinger",
+      "textEn": "Whenever an enemy operative is incapacitated by this weapon, before it's removed from the killzone, inflict D3 damage on each other operative visible to and within 2\" of it.\nEach operative subsequently incapacitated as a result of this weapon rule will cause this to happen again.",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "855f2038a70928022bf4a52f9d76996888aa00aac6c2a3de26e32bf912d91111"
+    },
+    {
+      "id": "WR-AEL-HOTA-TANGLE",
+      "nameEn": "Tangle",
+      "textEn": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "c1f8b13346d952b40da098ca9c1f951ce13013ae11f347930c7c1205ae64ff01"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "74930d1c6df1a0d56810f125f635fc70314991ff0be73a916f25b7925004026a",
+    "version": "January '26",
+    "compositionHash": "3b469365d7a299ee24239c6215e3c6fdf3ca0d526c32dab0de4451535bb14ee8"
+  }
+}

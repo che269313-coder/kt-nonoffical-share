@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# deps / build
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# 3D assets are intentionally out of scope for this repo
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.blend
+*.unitypackage
+data/models/
+models/
+
+# audio is out of scope
+*.mp3
+*.m4a
+*.ogg
+*.wav
+audio/
+
+# scratch
+tools/.codex-*/
+*.log

@@ -1,0 +1,1209 @@
+{
+  "killteamId": "IMP-DW",
+  "factionId": "IMP",
+  "nameEn": "Deathwatch",
+  "version": "November '26",
+  "season": "Tomb world",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Seek & Destroy",
+    "Security"
+  ],
+  "compositionEn": "\nA DEATHWATCH kill team is composed of 5 DEATHWATCH operatives selected from the following list:\n- WATCH SERGEANT\n- AEGIS\n- BLADEMASTER\n- BOMBARD\n- BREACHER\n- DEMOLISHER\n- DISRUPTOR\n- GUNNER\n- HEADTAKER\n- HORDE-SLAYER\n- MARKSMAN\n\nYour kill team can only include each operative on this list once, and can only include up to one GRAVIS operative.",
+  "operatives": [
+    {
+      "id": "IMP-DW-SGT",
+      "nameEn": "Deathwatch Watch Sergeant",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "LEADER",
+        "WATCH SERGEANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 58.4,
+        "silhouetteWidthMm": 48.7,
+        "headHeightMm": 49.64,
+        "torsoRadiusMm": 17.53,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-SGT-PP-01",
+          "weaponId": "IMP-DW-SGT-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-SGT-PP-02",
+          "weaponId": "IMP-DW-SGT-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-SGT-PW-01",
+          "weaponId": "IMP-DW-SGT-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-SGT-AA",
+          "nameEn": "Adaptable Armoury",
+          "textEn": "You can select one additional equipment option.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DW-SGT-SC",
+          "nameEn": "Strategic Command",
+          "textEn": "You can do each of the following once per battle if this operative is in the killzone:\n- Use a DEATHWATCH strategy ploy for 0CP.\n- Use a DEATHWATCH firefight ploy for 0CP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-AEG",
+      "nameEn": "Deathwatch Aegis Veteran",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 2,
+      "wounds": 15,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "AEGIS"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.3,
+        "silhouetteWidthMm": 51.1,
+        "headHeightMm": 43.6,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-AEG-BP-01",
+          "weaponId": "IMP-DW-AEG-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-AEG-PMSS-01",
+          "weaponId": "IMP-DW-AEG-PMSS",
+          "nameEn": "Power Maul & Storm Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-SHARED-SHIELD"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-AEG-SH",
+          "nameEn": "*Shield",
+          "textEn": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DW-AEG-SS",
+          "nameEn": "Storm Shield",
+          "textEn": "Whenever an operative is shooting this operative, worsen the x of the Piercing weapon rule by 1 (if any). Note that Piercing 1 would therefore be ignored.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-BLM",
+      "nameEn": "Deathwatch Blademaster Veteran",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "BLADEMASTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 57.3,
+        "silhouetteWidthMm": 57.5,
+        "headHeightMm": 48.7,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-BLM-SIBP-01",
+          "weaponId": "IMP-DW-BLM-SIBP",
+          "nameEn": "Special Issue Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BLM-XPB-01",
+          "weaponId": "IMP-DW-BLM-XPB",
+          "nameEn": "Xenophase Blade",
+          "profileNameEn": "Duel",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BLM-XPB-02",
+          "weaponId": "IMP-DW-BLM-XPB",
+          "nameEn": "Xenophase Blade",
+          "profileNameEn": "Phase Sweep",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-IMP-DW-PHASE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-BLM-AS",
+          "nameEn": "Adaptive Swordsmanship",
+          "textEn": "You can ignore any changes to the Hit stat of this operative's Xenophase blade. Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-BOM",
+      "nameEn": "Deathwatch Bombard Veteran",
+      "moveIn": 5,
+      "apl": 3,
+      "save": 3,
+      "wounds": 18,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "BOMBARD"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 60.8,
+        "silhouetteWidthMm": 40.0,
+        "headHeightMm": 51.68,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-BOM-BP-01",
+          "weaponId": "IMP-DW-BOM-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BOM-FC-01",
+          "weaponId": "IMP-DW-BOM-FC",
+          "nameEn": "Frag Cannon",
+          "profileNameEn": "Shell",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BOM-FC-02",
+          "weaponId": "IMP-DW-BOM-FC",
+          "nameEn": "Frag Cannon",
+          "profileNameEn": "Shrapnel",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BOM-F-01",
+          "weaponId": "IMP-DW-BOM-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-BRC",
+      "nameEn": "Deathwatch Breacher Veteran",
+      "moveIn": 5,
+      "apl": 3,
+      "save": 3,
+      "wounds": 18,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "BREACHER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 63.0,
+        "silhouetteWidthMm": 45.8,
+        "headHeightMm": 53.55,
+        "torsoRadiusMm": 16.49,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-BRC-AGL-01",
+          "weaponId": "IMP-DW-BRC-AGL",
+          "nameEn": "Auxiliary Grenade Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BRC-AGL-02",
+          "weaponId": "IMP-DW-BRC-AGL",
+          "nameEn": "Auxiliary Grenade Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BRC-HSBR-01",
+          "weaponId": "IMP-DW-BRC-HSBR",
+          "nameEn": "Hellstorm Bolt Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BRC-MB-01",
+          "weaponId": "IMP-DW-BRC-MB",
+          "nameEn": "Melta Bomb",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-BRC-F-01",
+          "weaponId": "IMP-DW-BRC-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-DEM",
+      "nameEn": "Deathwatch Demolisher Veteran",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "DEMOLISHER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.4,
+        "silhouetteWidthMm": 43.7,
+        "headHeightMm": 42.84,
+        "torsoRadiusMm": 15.73,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-DEM-BP-01",
+          "weaponId": "IMP-DW-DEM-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-DEM-HTH-01",
+          "weaponId": "IMP-DW-DEM-HTH",
+          "nameEn": "Heavy Thunder Hammer",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-DEM-AF",
+          "nameEn": "Aggressive Force",
+          "textEn": "Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it. This isn't cumulative with the Shield that Slays strategy ploy.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DW-DEM-BA",
+          "nameEn": "Brutal Assault",
+          "textEn": "Whenever this operative is fighting, its Heavy thunder hammer has the Brutal weapon rule. Whenever this operative performs the Charge action, its Heavy thunder hammer has the Ceaseless weapon rule until the end of the activation/counteraction.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-DIS",
+      "nameEn": "Deathwatch Disruptor Veteran",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 13,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "DISRUPTOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.4,
+        "silhouetteWidthMm": 36.1,
+        "headHeightMm": 44.54,
+        "torsoRadiusMm": 13.0,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-DIS-MBC-01",
+          "weaponId": "IMP-DW-DIS-MBC",
+          "nameEn": "Marksman Bolt Carbine",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-DIS-F-01",
+          "weaponId": "IMP-DW-DIS-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-DIS-AOS",
+          "nameEn": "Advanced Omni-Scrambler",
+          "textEn": "STRATEGIC GAMBIT.\nSelect one enemy operative visible to or within 6\" of this operative, then roll one D6. In the following Firefight phase, that enemy operative cannot be activated or perform actions until one of the following is true:\n- Your opponent has activated a number of enemy operatives equal to the result of the D6.\n- It's the last enemy operative to be activated.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DW-DIS-AT",
+          "nameEn": "Auspex Triangulation",
+          "textEn": "The Advanced Auspex Scan firefight ploy costs you 0CP when both of the following are true:\n- This operative isn't within control range of enemy operatives.\n- The target of that Shoot action (primary target, if relevant) is visible to this operative.\n\nNote that it doesn't have to be this operative performing the Shoot action, and that any subsequent Shoot actions during that activation/counteraction must meet these same requirements (or that ploy has no effect on those subsequent Shoot actions).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-GNR",
+      "nameEn": "Deathwatch Gunner Veteran",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.5,
+        "silhouetteWidthMm": 32.3,
+        "headHeightMm": 45.48,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-GNR-BP-01",
+          "weaponId": "IMP-DW-GNR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-GNR-HPI-01",
+          "weaponId": "IMP-DW-GNR-HPI",
+          "nameEn": "Heavy Plasma Incinerator",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-GNR-HPI-02",
+          "weaponId": "IMP-DW-GNR-HPI",
+          "nameEn": "Heavy Plasma Incinerator",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-GNR-F-01",
+          "weaponId": "IMP-DW-GNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-HTK",
+      "nameEn": "Deathwatch Headtaker Veteran",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 13,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "HEADTAKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 54.2,
+        "silhouetteWidthMm": 50.0,
+        "headHeightMm": 46.07,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-HTK-SIBP-01",
+          "weaponId": "IMP-DW-HTK-SIBP",
+          "nameEn": "Special Issue Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-HTK-CK-01",
+          "weaponId": "IMP-DW-HTK-CK",
+          "nameEn": "Combat Knives",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-HTK-CHT",
+          "nameEn": "Clandestine Headtaker",
+          "textEn": "This operative can perform the Charge action while it has a Conceal order. Whenever this operative is fighting against an operative it wasn't visible to at the start of the activation/counteraction, the first time you strike during that sequence, you can immediately resolve another of your successes as a strike (before your opponent).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DW-HTK-GCGL",
+          "nameEn": "Grav-chute and Grapnel Launcher",
+          "textEn": "Whenever this operative is climbing, treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically). Whenever this operative is dropping, ignore the vertical distance.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-HSL",
+      "nameEn": "Deathwatch Horde-Slayer Veteran",
+      "moveIn": 5,
+      "apl": 3,
+      "save": 3,
+      "wounds": 18,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "GRAVIS",
+        "HORDE-SLAYER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 60.8,
+        "silhouetteWidthMm": 40.3,
+        "headHeightMm": 51.68,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-HSL-BP-01",
+          "weaponId": "IMP-DW-HSL-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-HSL-IHB-01",
+          "weaponId": "IMP-DW-HSL-IHB",
+          "nameEn": "Infernus Heavy Bolter",
+          "profileNameEn": "Flame",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-HSL-IHB-02",
+          "weaponId": "IMP-DW-HSL-IHB",
+          "nameEn": "Infernus Heavy Bolter",
+          "profileNameEn": "Focused Bolt",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-HSL-IHB-03",
+          "weaponId": "IMP-DW-HSL-IHB",
+          "nameEn": "Infernus Heavy Bolter",
+          "profileNameEn": "Sweeping Bolt",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-HSL-F-01",
+          "weaponId": "IMP-DW-HSL-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-DW-MRK",
+      "nameEn": "Deathwatch Marksman Veteran",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "DEATHWATCH",
+        "IMPERIUM",
+        "ADEPTUS ASTARTES",
+        "MARKSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.3,
+        "silhouetteWidthMm": 32.1,
+        "headHeightMm": 43.6,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DW-MRK-SBR-01",
+          "weaponId": "IMP-DW-MRK-SBR",
+          "nameEn": "Stalker Bolt Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-DW-MRK-SBR-02",
+          "weaponId": "IMP-DW-MRK-SBR",
+          "nameEn": "Stalker Bolt Rifle",
+          "profileNameEn": "Heavy",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DW-MRK-F-01",
+          "weaponId": "IMP-DW-MRK-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DW-MRK-VIG",
+          "nameEn": "Vigilant Marksman",
+          "textEn": "This operative can perform the Guard action during its activation regardless of the killzone (see close quarters rules, Kill Team: Tomb World).\nWhen using the close quarters rules, once per turning point, after this operative performs a free Shoot action on guard, it can immediately perform a free Guard action.\nHowever, if it does, it cannot counteract (nor Guard twice if it's counteracted).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-DW-S-MT",
+      "type": "strategy",
+      "nameEn": "Mission Tactics",
+      "textEn": "Select Conceal or Engage. Whenever a friendly DEATHWATCH operative is shooting against, fighting against, or retaliating against an enemy operative that has that order, that friendly operative's weapons have the Balanced weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-S-TLV",
+      "type": "strategy",
+      "nameEn": "The Long Vigil",
+      "textEn": "Whenever an operative is shooting a friendly DEATHWATCH operative that's wholly within your territory, you can re-roll one of your defence dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-S-TSTS",
+      "type": "strategy",
+      "nameEn": "The Shield That Slays",
+      "textEn": "Whenever a friendly DEATHWATCH operative is wholly within your opponent's territory, Normal Dmg of 4 or more inflicts 1 less damage on it.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-S-ATSKNF",
+      "type": "strategy",
+      "nameEn": "And They Shall Know No Fear",
+      "textEn": "You can ignore any changes to the stats of friendly DEATHWATCH operatives from being injured (including their weapons' stats).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-T-SNTA",
+      "type": "firefight",
+      "nameEn": "Suffer Not The Alien",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly DEATHWATCH operative, if it's shooting against, fighting against, or retaliating against an operative that doesn't have the CHAOS or IMPERIUM keyword. That friendly operative's weapons have the Ceaseless weapon rule until the end of that sequence; if that enemy operative also doesn't have the CHAOS keyword, that friendly operative's weapons have the Relentless weapon rule until the end of that sequence instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-T-AT",
+      "type": "firefight",
+      "nameEn": "Auspicator Tracking",
+      "textEn": "Use this firefight ploy when a friendly DEATHWATCH operative is counteracting, before it performs any actions. You can change its order.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-T-AAS",
+      "type": "firefight",
+      "nameEn": "Advanced Auspex Scan",
+      "textEn": "Use this firefight ploy when a friendly DEATHWATCH operative performs the Shoot action. Until the end of the activation/counteraction, its ranged weapons have the Saturate weapon rule and enemy operatives cannot be obscured.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DW-T-THP",
+      "type": "firefight",
+      "nameEn": "Transhuman Physiology",
+      "textEn": "Use this firefight ploy when an operative is shooting a friendly DEATHWATCH operative, in the Roll Defence Dice step. You can retain one of your normal successes as a critical success instead.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-DW-DW",
+      "nameEn": "Digital Weapons",
+      "textEn": "Once per turning point, when a friendly DEATHWATCH operative performs the Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence."
+    },
+    {
+      "id": "IMP-DW-SST",
+      "nameEn": "Scrutavore Servo-Thrall",
+      "textEn": "Once per turning point, during a friendly DEATHWATCH operative's activation, you can use this rule. If you do, during that activation, that operative can perform a mission action for 1 less AP.\nHaving an enemy operative within its control range doesn't prevent that friendly operative from performing that mission action.\nHowever, in such an instance, after it does so, you and your opponent roll-off. If your opponent wins, you cannot use this equipment for the rest of the battle."
+    },
+    {
+      "id": "IMP-DW-SVBSC",
+      "nameEn": "Sanctus-V Bioscryer Cuffs",
+      "textEn": "Once during each friendly DEATHWATCH operative's activation, before or after it performs an action, if it's not within control range of enemy operatives, you can use this rule. If you do, select one of the following:\n- That friendly operative regains up to D3 lost wounds.\n- Remove any changes to that friendly operative's APL stat.\n- Remove one of the following tokens that friendly operative has (before that token's activation effects are resolved, if relevant): Neutron Fragment, Poison, Terrorchem."
+    },
+    {
+      "id": "IMP-DW-AR",
+      "nameEn": "Ammunition Reserve",
+      "textEn": "Once per battle, you can use the Special Issue Ammunition faction rule for up to two Shoot actions during one turning point, but you must select different weapon rules for both uses. This takes precedence over the normal Special Issue Ammunition rules."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-DW-TA-VEAS",
+      "nameEn": "Veteran Astartes",
+      "textEn": "During each friendly DEATHWATCH operative's activation, it can perform either two Shoot actions or two Fight actions. If it's two Shoot actions and an auxiliary grenade launcher, frag cannon, heavy plasma incinerator, infernus heavy bolter, plasma pistol or stalker bolt rifle is selected for both, or if a melta bomb is selected for either, 1 additional AP must be spent for the second action.\n\nEach friendly DEATHWATCH operative can counteract regardless of its order. Whenever it does, it can perform an additional 1AP action for free during that counteraction, but both actions must be different and you cannot perform a Fight and Shoot action during the same counteraction."
+    },
+    {
+      "id": "IMP-DW-TA-SPISAM",
+      "nameEn": "Special Issue Ammunition",
+      "textEn": "Once per turning point, when a friendly DEATHWATCH operative is performing the Shoot action, in the Select Weapon step, you can use this rule. If you do, select one of the following weapon rules for that operative's ranged weapons to have until the end of the action.\nThis rule cannot be used with explosive grenades (see universal equipment) or melta bombs.\n\n- Blast 1\" (you cannot select this if the weapon profile being used has the Torrent weapon rule)\n- Devastating 1\n- Lethal 5+\n- Piercing Crits 1\n- Saturate\n- Severe"
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-IMP-DW-PHASE",
+      "nameEn": "Phase Sweep",
+      "textEn": "Whenever this operative performs the Fight action with this weapon profile, if it isn't incapacitated, it can immediately perform a free Fight action afterwards, but you must select this weapon profile and it can only fight against each enemy operative within its control range once per activation or counteraction using this weapon profile.\nThis takes precedence over action restrictions, and you can continue to perform free Fight actions until this operative is incapacitated or has fought against every enemy operative within its control range.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "c028e4471ec00b967e19be25ed2169f7900ef2b1aeff258ba95e0bd3cb8b62b7"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "e2879eecc647a0c351baff21fb1082567a5b0d072901d2d3a2e7d194d8ada795",
+    "version": "November '26",
+    "compositionHash": "5af691bb84c36ad01bde12079d2a9470e6613566e62f841b246d4ce86138b4d4"
+  }
+}

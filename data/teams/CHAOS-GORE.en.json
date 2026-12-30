@@ -1,0 +1,705 @@
+{
+  "killteamId": "CHAOS-GORE",
+  "factionId": "CHAOS",
+  "nameEn": "Goremongers",
+  "version": "August '26",
+  "season": "Volkus",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A GOREMONGER kill team is composed of:\n\n- 1 GOREMONGER BLOOD HERALD\n- 7 GOREMONGER operatives selected from the following list:\n  - ASPIRANT\n  - BLOODTAKER\n  - IMPALER\n  - INCITER\n  - SKULLCLAIMER\n  - STALKER\n\nOther than ASPIRANT operatives, your kill team can only include each operative on this list once.",
+  "operatives": [
+    {
+      "id": "CHAOS-GORE-BH",
+      "nameEn": "Goremonger Blood Herald",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 11,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "LEADER",
+        "BLOOD HERALD"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 58.4,
+        "silhouetteWidthMm": 52.2,
+        "headHeightMm": 49.64,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-BH-IOK-0",
+          "weaponId": "CHAOS-GORE-BH-IOK",
+          "nameEn": "Icon Of Khorne",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-BH-CB-0",
+          "weaponId": "CHAOS-GORE-BH-CB",
+          "nameEn": "Chainblade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-BH-A-IA",
+          "nameEn": "Impending Apotheosis",
+          "textEn": "Once per battle, when an attack dice inflicts Normal damage on this operative, you can ignore that inflicted damage.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-GORE-BH-A-KF",
+          "nameEn": "Khorne's Favour",
+          "textEn": "Once during each of this operative's activations, if its GORE TANK is empty, you can increase its GORE TANK.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-GORE-ASP",
+      "nameEn": "Goremonger Aspirant",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "ASPIRANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 48.8,
+        "silhouetteWidthMm": 41.0,
+        "headHeightMm": 41.48,
+        "torsoRadiusMm": 14.76,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-ASP-AP-0",
+          "weaponId": "CHAOS-GORE-ASP-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-ASP-CG-0",
+          "weaponId": "CHAOS-GORE-ASP-CG",
+          "nameEn": "Chainglaive",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-ASP-A-OB",
+          "nameEn": "Obsessive Bloodlust",
+          "textEn": "Once per turning point, when an operative with this rule ends the Fight action, if it's no longer within control range of enemy operatives, you can use this rule. If you do, it can immediately perform a free Charge action (even if it's already performed the Charge action during that activation),\nbut it cannot move more than 2\" during that action. Doing so doesn't prevent it from performing the Charge, Dash or Reposition action afterwards during that activation.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-GORE-BT",
+      "nameEn": "Goremonger Bloodtaker",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "BLOODTAKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 43.5,
+        "silhouetteWidthMm": 35.0,
+        "headHeightMm": 36.98,
+        "torsoRadiusMm": 12.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-BT-AP-0",
+          "weaponId": "CHAOS-GORE-BT-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-BT-RB-0",
+          "weaponId": "CHAOS-GORE-BT-RB",
+          "nameEn": "Ritual Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-CHAOS-GORE-RITUAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-BT-TFR",
+          "nameEn": "Transfusion Ritual",
+          "textEn": "Decrease this operative's GORE TANK. Instead of using a SANGUAVITAE rule, you can increase the GORE TANK of one other friendly GOREMONGER operative within 8\" of this operative.\nThis operative cannot perform this action while within control range of an enemy operative, or if its GORE TANK is empty.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-GORE-IMP",
+      "nameEn": "Goremonger Impaler",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "IMPALER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 43.5,
+        "silhouetteWidthMm": 32.2,
+        "headHeightMm": 36.98,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-IMP-AP-0",
+          "weaponId": "CHAOS-GORE-IMP-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-IMP-FSR-0",
+          "weaponId": "CHAOS-GORE-IMP-FSR",
+          "nameEn": "Fleshskewer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            },
+            {
+              "id": "WR-CHAOS-GORE-DRAG"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-IMP-FSM-0",
+          "weaponId": "CHAOS-GORE-IMP-FSM",
+          "nameEn": "Fleshskewer",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-IMP-GF",
+          "nameEn": "Gore-fuel",
+          "textEn": "Decrease this operative's GORE TANK. Until this operative uses any profile of its fleshskewer, all profiles of it have the Severe weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative, or if its GORE TANK is empty.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-GORE-INC",
+      "nameEn": "Goremonger Inciter",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "INCITER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 41.7,
+        "silhouetteWidthMm": 36.5,
+        "headHeightMm": 35.45,
+        "torsoRadiusMm": 13.14,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-INC-DAPR-0",
+          "weaponId": "CHAOS-GORE-INC-DAPR",
+          "nameEn": "Dual Autopistols",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-INC-DAPM-0",
+          "weaponId": "CHAOS-GORE-INC-DAPM",
+          "nameEn": "Dual Autopistols",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-INC-A-ITH",
+          "nameEn": "Incite The Hunt",
+          "textEn": "Whenever this operative incapacitates an enemy operative from more than 2\" away, before that enemy operative is removed from the killzone, you can increase the GORE TANK of one friendly GOREMONGER operative within 8\" of that enemy operative.  \n\nWhenever this operative inflicts damage on an enemy operative with either profile of its dual autopistols but doesn't incapacitate it, that enemy operative gains one of your Bleeding tokens (if it doesn't already have one).  \n\nDuring a friendly GOREMONGER operative's activation or counteraction, before or after it performs an action, if it's within 8\" of an enemy operative that has one of your Bleeding tokens, you can remove that token and increase that friendly operative's GORE TANK.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-GORE-INC-DAS",
+          "nameEn": "Dash And Spray",
+          "textEn": "Perform a free Dash action and a free Shoot action with this operative in any order. You can only select dual autopistols (focused) for that Shoot action.\nThis operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-GORE-SC",
+      "nameEn": "Goremonger Skullclaimer",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "SKULLCLAIMER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.5,
+        "silhouetteWidthMm": 39.1,
+        "headHeightMm": 39.52,
+        "torsoRadiusMm": 14.08,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-SC-AP-0",
+          "weaponId": "CHAOS-GORE-SC-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-SC-GCA-0",
+          "weaponId": "CHAOS-GORE-SC-GCA",
+          "nameEn": "Great Chainaxe",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-SC-A-BRU",
+          "nameEn": "Brutish",
+          "textEn": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-GORE-SC-A-CS",
+          "nameEn": "Claim Skull",
+          "textEn": "Once per turning point, if this operative incapacitates an enemy operative with its great chainaxe, you gain 1CP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-GORE-ST",
+      "nameEn": "Goremonger Stalker",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "GOREMONGER",
+        "CHAOS",
+        "STALKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.9,
+        "silhouetteWidthMm": 35.3,
+        "headHeightMm": 44.11,
+        "torsoRadiusMm": 12.71,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-GORE-ST-AP-0",
+          "weaponId": "CHAOS-GORE-ST-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-GORE-ST-PR-0",
+          "weaponId": "CHAOS-GORE-ST-PR",
+          "nameEn": "Pickrippers",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-GORE-ST-A-CP",
+          "nameEn": "Climbing Picks",
+          "textEn": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-GORE-ST-A-RTS",
+          "nameEn": "Rooftop Stalker",
+          "textEn": "Whenever this operative is fighting during an activation in which it dropped from Vantage terrain at least 2\" higher than the killzone floor, or whenever this operative is fighting against an enemy operative that's on Vantage terrain at least 2\" higher than the killzone floor, this operative's melee weapons have the Relentless weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-GORE-S-AE",
+      "type": "strategy",
+      "nameEn": "Augmented Endurance",
+      "textEn": "Whenever an operative is shooting a friendly GOREMONGER operative, if that friendly operative's GORE TANK is:\n\n- Half, you can re-roll one of your defence dice.\n- Full, you can re-roll any of your defence dice.\n",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-S-EV",
+      "type": "strategy",
+      "nameEn": "Enhanced Violence",
+      "textEn": "Whenever a friendly GOREMONGER operative's GORE TANK is:\n\n- Half, its melee weapons have the Balanced weapon rule.\n- Full, its melee weapons have the Relentless weapon rule.\n",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-S-GT",
+      "type": "strategy",
+      "nameEn": "Gory Tenacity",
+      "textEn": "Whenever a friendly GOREMONGER operative is fighting or retaliating, the first time your opponent strikes it during that sequence, halve the damage inflicted (rounding up and to a minimum of 2).",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-S-HFB",
+      "type": "strategy",
+      "nameEn": "Hunt For Blood",
+      "textEn": "Select one friendly GOREMONGER operative. If it has a Conceal order, change it to Engage. Then it can immediately perform a free Charge action, but cannot move more than 3\" during that action.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-T-DD",
+      "type": "firefight",
+      "nameEn": "Destructive Demise",
+      "textEn": "Use this firefight ploy when a friendly GOREMONGER operative is incapacitated, before it's removed from the killzone. Inflict damage determined by that friendly operative's GORE TANK on one enemy operative within that friendly operative's control range.\n  \nInflict:\n\n- D3 if empty.\n- D3+1 if half.\n- D3+2 if full.\n",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-T-GT",
+      "type": "firefight",
+      "nameEn": "Gorethirst",
+      "textEn": "Use this firefight ploy when you would counteract. You can do so with one friendly GOREMONGER operative that has a Conceal order, but you must change its order to Engage and it cannot perform any actions other than Charge, Shoot or Fight during that counteraction.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-T-LF",
+      "type": "firefight",
+      "nameEn": "Lacerate Flesh",
+      "textEn": "Use this firefight ploy when a friendly GOREMONGER operative with an empty GORE TANK is activated or counteracts. Increase that operative's GORE TANK.\nAt the end of that activation/counteraction, decrease its GORE TANK (you cannot use this decrease to use a SANGUAVITAE rule); if you cannot decrease its GORE TANK, inflict D3 damage on it.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-GORE-T-UBA",
+      "type": "firefight",
+      "nameEn": "Unbridled Aggression",
+      "textEn": "Use this firefight ploy when a friendly GOREMONGER operative is fighting during an activation in which it performed the Charge action, at the end of the Roll Attack Dice step.\nUntil the end of that sequence, that operative's melee weapons have the Severe weapon rule.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-GORE-GT",
+      "nameEn": "Gory Totem",
+      "textEn": "Before the battle, you can set up one of your Gory Totem markers wholly within your territory and more than 2\" from other markers (excluding your Bloody Cadaver marker).\nWhenever an enemy operative within 3\" of your Gory Totem marker is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice."
+    },
+    {
+      "id": "CHAOS-GORE-BC",
+      "nameEn": "Bloody Cadaver",
+      "textEn": "Before the battle, you can set up one of your Bloody Cadaver markers wholly within your territory and more than 2\" from other markers (excluding your Gory Totem marker).\nFriendly GOREMONGER operatives can perform the Pick Up Marker action on that marker. In the Ready step of each Strategy phase, you can increase the GORE TANK of one friendly GOREMONGER operative that controls that marker, unless that friendly operative is within control range of an enemy operative."
+    },
+    {
+      "id": "CHAOS-GORE-CS",
+      "nameEn": "Chaos Sigil",
+      "textEn": "Once per turning point, when an operative is shooting a friendly GOREMONGER operative, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. Note that Piercing 1 would therefore be ignored."
+    },
+    {
+      "id": "CHAOS-GORE-WC",
+      "nameEn": "Wrist Chains",
+      "textEn": "Once per turning point, when a friendly GOREMONGER operative performs the Shoot action and you're selecting a ranged weapon, you can use this rule.\nIf you do, until the end of that action, the following melee weapons are treated as ranged weapons with the Range 2\" weapon rule: chainblade, chainglaive, great chainaxe (ignore its Brutal weapon rule), pickrippers. If that melee weapon has the Balanced or Relentless weapon rules as a result of the Enhanced Violence strategy ploy, it has those weapon rules while it is a ranged weapon."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-GORE-TA-SA",
+      "nameEn": "Sanguavitae",
+      "textEn": "Each SANGUAVITAE rule specifies when it can be used, and you must decrease the operative's GORE TANK to do so.  \n\nYou cannot use the same SANGUAVITAE rule more than once per activation or counteraction, and you cannot use more than two SANGUAVITAE rules per activation or counteraction.  \n\nYou cannot use Mania and Fury during the same activation.  \n  \n\n**Rejuvenate:**  \n\nWHEN: During a friendly GOREMONGER operative's activation or counteraction, before or after it performs an action.  \n\nEFFECT: That operative regains D3+1 lost wounds.\n  \n\n**Mania:**  \n\nWHEN: During a friendly GOREMONGER operative's activation, before or after it performs an action.  \n\nEFFECT: Until the start of that operative's next activation, add 1 to its APL stat.\n  \n\n**Fury:**  \n\nWHEN: During a friendly GOREMONGER operative's activation, before or after it performs an action.  \n\nEFFECT: That operative can perform two Fight actions during that activation, and the second one is free.\n  \n\n**Rake:**  \n\nWHEN: When a friendly GOREMONGER operative performs the Charge action during its activation.  \n\nEFFECT: When that operative finishes moving during that action, you can inflict D3 damage on one enemy operative within its control range.\n  \n\n**Surge:**  \n\nWHEN: When a friendly GOREMONGER operative performs the Charge or Reposition action.  \n\nEFFECT: Until the end of that action, add 1\" to that operative's Move stat.\n  \n\n**Rage:**  \n\nWHEN: When a friendly GOREMONGER operative performs the Fight action.  \n\nEFFECT: Until the end of that action, add 1 to the Atk stat of that operative's melee weapons.\n"
+    },
+    {
+      "id": "CHAOS-GORE-TA-RUOFKH",
+      "nameEn": "Runes Of Khorne",
+      "textEn": "Each friendly GOREMONGER operative cannot lose more than 8 wounds per Shoot action."
+    },
+    {
+      "id": "CHAOS-GORE-TA-GOTA",
+      "nameEn": "Gore Tank",
+      "textEn": "Each friendly GOREMONGER operative has a GORE TANK that has three levels: full, half and empty.\nThey start the battle at half. Whenever a GORE TANK increases, it goes up one level; whenever it decreases, it goes down one level.\nA GORE TANK cannot increase when it's already full, or decrease when it's already empty.  \n\nWhenever a friendly GOREMONGER operative incapacitates an operative within its control range, or visible to and within 2\" of it, you can increase its GORE TANK.  \n\nWhenever a friendly GOREMONGER operative uses a SANGUAVITAE rule, you must decrease its GORE TANK."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-CHAOS-GORE-DRAG",
+      "nameEn": "Drag",
+      "textEn": "Whenever this operative is shooting with this weapon, at the start of the Resolve Attack Dice step (before inflicting damage), you can move the target up to x\". X is your total number of successful unblocked attack dice, multiplied by 2.\nThe target must be moved to a location it can be placed as close as possible to this operative, determined by the x\" you choose to use. The move must be done in one or more straight-line increments, and increments are always rounded up to the nearest inch.\nWhenever the target is dropping during that move, ignore the vertical distance. Then you can discard any of your successful unblocked attack dice (in other words, you can choose not to inflict damage with any number of them).",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "36227f3d8475f4518876722bf9c58c0cfccc01af0f52deb1b8f75f62a2bd1580"
+    },
+    {
+      "id": "WR-CHAOS-GORE-RITUAL",
+      "nameEn": "Ritual",
+      "textEn": "Whenever this operative is using this weapon, the first time you inflict damage on an operative within its control range during that sequence, you can increase this operative's GORE TANK.\nNote this is cumulative with the normal rules for increasing its GORE TANK (i.e. if it incapacitates an operative within its control range).",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "e89bd0f6c8ea6fe9351f91fd306e27f6098fdd41a2cb682ee36145c0c2851b12"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "9d64d22610ebac178e1c821f2acc029a7615e44027ee92712b1fbb4d9d4d571c",
+    "version": "August '26",
+    "compositionHash": "cb21c35a583bfd68f6a442c9ea6378cb1fed2cf17387a365e0819db8b01ecaa9"
+  }
+}

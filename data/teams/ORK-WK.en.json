@@ -1,0 +1,799 @@
+{
+  "killteamId": "ORK-WK",
+  "factionId": "ORK",
+  "nameEn": "Wrecka Krew",
+  "version": "June '26",
+  "season": "Volkus",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Seek & Destroy",
+    "Security"
+  ],
+  "compositionEn": "A WRECKA KREW kill team is composed of:\n\n- 1 WRECKA KREW BOSS NOB operative with one of the following options:\n  - Rokkit Pistol; Smash Hammer\n  - Two Rokkit Pistols; Choppa\n- 2 WRECKA KREW BOMB SQUIG operatives\n- 5 WRECKA KREW operatives selected from the following list:\n  - BREAKA BOY DEMOLISHA\n  - BREAKA BOY FIGHTER\n  - BREAKA BOY KRUSHA\n  - TANKBUSTA GUNNER with one of the following options:\n    - 'Eavy Rokkit Launcha; Fists\n    - Rokkit Launcha; Fists    \n  - TANKBUSTA ROKKITEER with one of the following options:\n    - Rokkit Launcha; Pusla Rokkit; Fists\n    - Rokkit Launcha; Rokkit Rack; Fists\n\nOther than BOMB SQUIG, BREAKA BOY FIGHTER, and TANKBUSTA GUNNER operatives, your kill team can only include each operative above once.",
+  "operatives": [
+    {
+      "id": "ORK-WK-NOB",
+      "nameEn": "Wrecka Boss Nob",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 14,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "LEADER",
+        "BOSS NOB"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 61.9,
+        "silhouetteWidthMm": 59.4,
+        "headHeightMm": 52.61,
+        "torsoRadiusMm": 21.38,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-NOB-RP-0",
+          "weaponId": "ORK-WK-NOB-RP",
+          "nameEn": "Rokkit Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 5,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-NOB-2RP-0",
+          "weaponId": "ORK-WK-NOB-2RP",
+          "nameEn": "Two Rokkit Pistols",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-NOB-2RP-1",
+          "weaponId": "ORK-WK-NOB-2RP",
+          "nameEn": "Two Rokkit Pistols",
+          "profileNameEn": "Salvo",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 5,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-ORK-WK-SALVO"
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-NOB-CHOP-0",
+          "weaponId": "ORK-WK-NOB-CHOP",
+          "nameEn": "Choppa",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "ORK-WK-NOB-SH-0",
+          "weaponId": "ORK-WK-NOB-SH",
+          "nameEn": "Smash Hammer",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-NOB-A-BOSS",
+          "nameEn": "Wrecka Boss",
+          "textEn": "Whenever this operative performs a Fight or Shoot action (excluding Guard), you gain 1 Wrecka point.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-WK-NOB-A-SALVO",
+          "nameEn": "*Salvo",
+          "textEn": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot this weapon against both primary targets in an order of your choice, then against all remaining secondary targets in the same manner (roll each sequence separately).\nEach target (primary or secondary) cannot be shot more than once during the action.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "ORK-WK-BBFTR",
+      "nameEn": "Breaka Boy Fighter",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 12,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "FIGHTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.1,
+        "silhouetteWidthMm": 39.8,
+        "headHeightMm": 32.38,
+        "torsoRadiusMm": 14.33,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-BBFTR-SH-0",
+          "weaponId": "ORK-WK-BBFTR-SH",
+          "nameEn": "Smash Hammer",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-BBFTR-BS",
+          "nameEn": "Break Stuff",
+          "textEn": "Select a terrain feature within this operative's control range.\nIf it is Equipment terrain, remove it. Otherwise, place one of your Breach markers within this operative's control range as close as possible to that terrain.\nWhenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain.\nThis operative cannot perform this action while within Control Range of an enemy operative, or if a terrain feature is not within its Control Range.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "ORK-WK-BBDEMO",
+      "nameEn": "Breaka Boy Demolisha",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 12,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "DEMOLISHA"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 43.8,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 15.77,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-BBDEMO-TH-0",
+          "weaponId": "ORK-WK-BBDEMO-TH",
+          "nameEn": "Tankhammer",
+          "profileNameEn": "Bash",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "ORK-WK-BBDEMO-TH-1",
+          "weaponId": "ORK-WK-BBDEMO-TH",
+          "nameEn": "Tankhammer",
+          "profileNameEn": "Detonate",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 0,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-ORK-WK-DETONATE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-BBDEMO-A-DET",
+          "nameEn": "*Detonate",
+          "textEn": "The first time this operative would inflict damage on an enemy operative with this weapon profile during the battle,\r separately inflict 1D6+6 damage on that operative and each other operative within that enemy operative's control range if it is a Normal success,\r or 2D6+6 damage if it is a Critical success.\r Then the action ends and you gain 1 Wrecka point, plus 1 for each operative that was incapacitated during that action. Damage from this weapon rule cannot be ignored or reduced.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-WK-BBDEMO-A-RT",
+          "nameEn": "Reckless Temperament",
+          "textEn": "Normal Dmg of 4 or more inflicts 1 less damage on this operative; if this operative has an Engage order, Critical Dmg of 4 or more also inflicts 1 less damage on this operative.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "ORK-WK-BBKRU",
+      "nameEn": "Breaka Boy Krusha",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 12,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BREAKA BOY",
+        "KRUSHA"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.4,
+        "silhouetteWidthMm": 38.1,
+        "headHeightMm": 33.49,
+        "torsoRadiusMm": 13.72,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-BBKRU-KB-0",
+          "weaponId": "ORK-WK-BBKRU-KB",
+          "nameEn": "Knucklebustas",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-ORK-WK-SMASH"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-BBKRU-A-AU",
+          "nameEn": "Armoured Up",
+          "textEn": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "ORK-WK-TBGNR",
+      "nameEn": "Tankbusta Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 12,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "TANKBUSTA",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.5,
+        "silhouetteWidthMm": 35.8,
+        "headHeightMm": 39.52,
+        "torsoRadiusMm": 12.89,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-TBGNR-ERL-0",
+          "weaponId": "ORK-WK-TBGNR-ERL",
+          "nameEn": "'Eavy Rokkit Launcha",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "(Dash)"
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-TBGNR-RL-0",
+          "weaponId": "ORK-WK-TBGNR-RL",
+          "nameEn": "Rokkit Launcha",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 5,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-TBGNR-F-0",
+          "weaponId": "ORK-WK-TBGNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-TBGNR-A-KS",
+          "nameEn": "Kompetitive Streak",
+          "textEn": "Once per Shoot action, if this operative shoots an enemy operative that another friendly operative has already shot during this Turning Point, you gain 1 Wrecka point.\nDetermine this when you select a valid target, but you can include any secondary targets when doing so (e.g. from the Blast weapon rule).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "ORK-WK-TBROK",
+      "nameEn": "Tankbusta Rokkiteer",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 12,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "TANKBUSTA",
+        "ROKKITEER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.3,
+        "silhouetteWidthMm": 47.3,
+        "headHeightMm": 38.5,
+        "torsoRadiusMm": 17.03,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-TBROK-PR-0",
+          "weaponId": "ORK-WK-TBROK-PR",
+          "nameEn": "Pulsa Rokkit",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 5,
+          "normalDmg": 0,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "RepoOnly"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-ORK-WK-PULSA"
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-TBROK-RL-0",
+          "weaponId": "ORK-WK-TBROK-RL",
+          "nameEn": "Rokkit Launcha",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 5,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-TBROK-RR-0",
+          "weaponId": "ORK-WK-TBROK-RR",
+          "nameEn": "Rokkit Rack",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 5,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-RELENTLESS"
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-TBROK-F-0",
+          "weaponId": "ORK-WK-TBROK-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-TBROK-A-SA",
+          "nameEn": "Shokkwave",
+          "textEn": "Whenever an operative is withing x\" of your Pulsa marker, worsen the Hit stat of its weapons by 1 and subtract 2\" from its Move stat.\nThis is cumulative with being injured.\nX is that marker's Pulsa points. In the Ready step of each Strategy phase, subtract 1 from your Pulsa marker's points.\nIf a Pulsa marker ever has 0 points, remove it.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "ORK-WK-SQUIG",
+      "nameEn": "Wrecka Bomb Squig",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "WRECKA KREW",
+        "ORK",
+        "BOMB SQUIG"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 25.1,
+        "silhouetteWidthMm": 25.5,
+        "headHeightMm": 21.34,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-WK-SQUIG-EX-0",
+          "weaponId": "ORK-WK-SQUIG-EX",
+          "nameEn": "Explosives",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-ORK-WK-EXPLOSIVE"
+            }
+          ]
+        },
+        {
+          "id": "ORK-WK-SQUIG-B-0",
+          "weaponId": "ORK-WK-SQUIG-B",
+          "nameEn": "Bite",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-WK-SQUIG-A-BOOM",
+          "nameEn": "Boom!",
+          "textEn": "Whenever this operative is incapacitated during a battle in which it has not used its Explosives, roll 1D6, or 2D6 if you wish.\nIf any result is a 4+, this operative performs a free Shoot action with its Explosives before it is removed from the killzone.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-WK-SQUIG-A-EX",
+          "nameEn": "*Explosive",
+          "textEn": "This operative can perform the Shoot action with this weapon while within Control Range of an enemy operative.\nDo not select a valid target. Instead, this operative is always the primary target and cannot be in Cover or Obscured.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-WK-SQUIG-A-EXP",
+          "nameEn": "Expendable",
+          "textEn": "This operative is ignored for your opponent's kill/elimination op (when it is incapacitated, and when determining your starting number of operatives).\r It is also ignored for victory conditions and scoring VPs if either require operatives to \"escape\", \"survive\", or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+          "apCost": null
+        },
+        {
+          "id": "ORK-WK-SQUIG-A-ST",
+          "nameEn": "Stoopid",
+          "textEn": "During the Firefight phase, whenever you determine this operative's order, you cannot select Conceal.\nThis operative cannot perform any actions other than Charge, Dash, Fight, Reposition, and Shoot, or use any weapons that are not on its datacard.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "ORK-WK-S-AMP",
+      "type": "strategy",
+      "nameEn": "Amped Up",
+      "textEn": "Each friendly WRECKA KREW operative that has an Engage order can immediately reagin 1D3+1 lost Wounds (roll separately for each).",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-S-DES",
+      "type": "strategy",
+      "nameEn": "Destruction",
+      "textEn": "Friendly WRECKA KREW operatives' ranged weapons have the Saturate weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-S-TG",
+      "type": "strategy",
+      "nameEn": "Tuff Gitz",
+      "textEn": "Whenever an operative is shooting a friendly WRECKA KREW operative that has an Engage order, you can re-roll one of your Defense dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-S-WAAAGH",
+      "type": "strategy",
+      "nameEn": "WAAAGH!",
+      "textEn": "Friendly WRECKA KREW operatives' melee weapons have the Balanced weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-T-DEMO",
+      "type": "firefight",
+      "nameEn": "Demolition Job",
+      "textEn": "Use this Firefight ploy after a friendly WRECKA KREW operative performs the Fight or Shoot action; just before incapacitated operatives are removed (if any).\nPlace one of your Demolition markers within the target's Control Range (if it is using a Blast weapon, the primary target).\nWhenever a friendly WRECKA KREW operative (excluding BOMB SQUIG) is shooting against, fighting against, or retaliating against an operative that is within 3\" of that marker,\nyou can spend a Wrecka Point for free (even if you have none).\nIn the Ready step of the next Strategy phase, remove that marker.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-T-JSA",
+      "type": "firefight",
+      "nameEn": "Just A Scratch",
+      "textEn": "Use this Firefight ploy when an attack die inflicts Normal dmg on a friendly WRECKA KREW operative (excluding BOMB SQUIG).\nIgnore that inflicted damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-T-KB",
+      "type": "firefight",
+      "nameEn": "Kaboom!",
+      "textEn": "Use this Firefight ploy when a friendly WRECKA KREW operative performs the Shoot action and a weapon with the Blast weapon rule is selected.\nUntil the end of that action, add 1\" to that weapons' Blast and it has the Severe weapon rule when shooting the primary target.\nYou cannot use this ploy and the Drill Rokkit rule (see equipment) during the same action.\nNote that Severe does not generate a Wrecka point (as it is not a 6).",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-WK-T-PS",
+      "type": "firefight",
+      "nameEn": "Proppa Scrap",
+      "textEn": "Use this Firefight ploy during a friendly WRECKA KREW BREAKA BOY or WRECKA KREW BOSS NOB operative's activation.\nDuring that activation, that operative can perform two Fight actions.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "ORK-WK-DR",
+      "nameEn": "Drill Rokkits",
+      "textEn": "Once per Turning Point, whenever a friendly WRECKA KREW operative is performing the Shoot action and you select a Rokkit Launcha or 'Eavy Rokkit Launcha, you can use this rule.\nIf you do, until the end of that action, that weapon loses the Blast weapon rule but has the Piercing 1 weapon rule."
+    },
+    {
+      "id": "ORK-WK-XA",
+      "nameEn": "Extra Armour",
+      "textEn": "Subtract 1\" from the Move stat of friendly WRECKA KREW operatives improve their Save stat by 1. This excludes BOMB SQUIG operatives and isn't cumulative with the Protective rule of a Portable Barricade from universal equipment."
+    },
+    {
+      "id": "ORK-WK-EO",
+      "nameEn": "Engine Oil",
+      "textEn": "Once per Turning Point, whenever a friendly WRECKA KREW operative (excluding BOMB SQUIG) is activated, you can use this rule.\nIf you do, until the end of that activation, you can ignore any changes to that operative's stats from being injured (including its weapons' stats)."
+    },
+    {
+      "id": "ORK-WK-GL",
+      "nameEn": "Glyphs",
+      "textEn": "When this item of equipment is selected, also select the Waaagh! or Destruction strategy ploy.\nThe first time you would use that ploy during the battle, it costs 0CP; whenever you would use it thereafter, it costs 0CP if you have any Wrecka points."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "ORK-WK-TA-TAUP",
+      "nameEn": "Tanked Up",
+      "textEn": "The first time a friendly WRECKA KREW operative (excluding BOMB SQUIG) that has an Engage order performs either the Charge, Shoot or Fight action (excluding Guard) during each of its activations/counteractions, add 1 to its APL stat until the start of its next activation."
+    },
+    {
+      "id": "ORK-WK-TA-WRRA",
+      "nameEn": "Wrecka Rampage",
+      "textEn": "Whenever a friendly WRECKA KREW operative is shooting, fighting, or retaliating, in the Roll Attack Dice step:\n\n- For each attack die result of 6 you retain, you gain one Wrecka point\n- You can spend up to 2 of your Wrecka points (unless it's a BOMB SQUIG, then you cannot spend any). For each point you spend this way, retain one of your fails as a normal success instead of discarding it\n\nYou can gain and spend Wrecka points during the same action and can do so in an order of your choice, unless you started the action with 6, in which case you can only spend them.\nIf you start an action with 6 Wrecka points, you cannot gain any more during that action."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-ORK-WK-DETONATE",
+      "nameEn": "Detonate",
+      "textEn": "The first time you would inflict damage on an enemy operative with this weapon profile during the battle, inflict D6+6 damage on that enemy operative and each other operative within its control range if it's a normal success, or 2D6+6 damage if it's a critical success (roll separately for each). Then the action ends and you gain 1 Wrecka point, plus 1 for each operative that was incapacitated during that action. Damage from this weapon rule cannot be ignored or reduced.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "4bb1156097899d751bee97bcf9aaf31d730fac81f230115791e50d320d9853f7"
+    },
+    {
+      "id": "WR-ORK-WK-EXPLOSIVE",
+      "nameEn": "Explosive",
+      "textEn": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative.\nDo not select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "6004b3de810b8df491a49cc09bc2d613152f60cc715bdc419fae1b192976a639"
+    },
+    {
+      "id": "WR-ORK-WK-PULSA",
+      "nameEn": "Pulsa",
+      "textEn": "Do not select a valid target. Instead, place your Pulsa marker Visible to this operative, or on Vantage terrain of a terrain feature Visible to this operative.\nThat marker gains 1 Pulsa point, then roll attack dice: \nIt gains 1 additional Pulsa point for each success (to a maximum of 3 additional points). Separately inflict 1D3 damage on each operative wholly within x\" of that marker, where x is that marker's Pulsa points.\nThen the action ends.",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "4da514fb0e46cfb94d9e72839acac0991015536173521db98b4de7898914511e"
+    },
+    {
+      "id": "WR-ORK-WK-SALVO",
+      "nameEn": "Salvo",
+      "textEn": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both primary targets in an order of your choice, then against all remaining secondary targets in the same manner (roll each sequence separately). Each target (primary and secondary) cannot be shot more than once during the action.",
+      "sourcePath": "raw.weapon_rules[3]",
+      "sourceTextHash": "ffb389ac02347cf7c96b39ccc890939a43581310504236fb76c9119253b40e44"
+    },
+    {
+      "id": "WR-ORK-WK-SMASH",
+      "nameEn": "Smash",
+      "textEn": "Whenever you strike, you can move the enemy operative in a straight line increment of up to 1\".\nIf you do, it must finish the move further away from this operative and in a location it can be placed.\nThen move this operative in a straight line increment of up to 1\", but it must end that move within that enemy operative's control range (if either is not possible, you cannot move them).",
+      "sourcePath": "raw.weapon_rules[4]",
+      "sourceTextHash": "d054c6f897a5d4b28dd6a6418e01e878612e01c2605db76ab26f44ad4643f6bc"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "ff03bba1365891b3af0f8eb2916c71633cb236fb5f965b9f08af72f07a3f4984",
+    "version": "June '26",
+    "compositionHash": "5cf145eb387c631b462da1b2df92f0fd93b5417baaf04ff6115a6d4ce045f9d7"
+  }
+}

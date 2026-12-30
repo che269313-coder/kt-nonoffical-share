@@ -1,0 +1,1280 @@
+{
+  "killteamId": "IMP-AES",
+  "factionId": "IMP",
+  "nameEn": "Exaction Squad",
+  "version": "June '26",
+  "season": "Gallowdark",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Security",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "An EXACTION SQUAD kill team is composed of:\n\n- 1 EXACTION SQUAD PROCTOR-EXACTANT operative with one of the following options:\n  - Combat shotgun; repression baton\n  - Shotpistol; dominator maul & assault shield\n- 10 EXACTION SQUAD operatives selected from the following list:\n  - CASTIGATOR\n  - CHIRURGANT\n  - LEASHMASTER\n  - R-VR CYBER-MASTIFF\n  - MALOCATOR\n  - MARKSMAN\n  - REVELATUM\n  - SUBDUCTOR\n  - VIGILANT\n  - VOX-SIGNIFIER\n  - GUNNER with one of the following options:\n    - Grenade launcher; repression baton\n    - Heavy stubber; repression baton\n    - Webber; repression baton\n        \n\n  \n\nOther than GUNNER, SUBDUCTOR and VIGILANT operatives, your kill team can only include each operative on this list once.  \n\nYour kill team can only include up to two GUNNER operatives (each must have a different option) and up to four SUBDUCTOR operatives.",
+  "operatives": [
+    {
+      "id": "IMP-AES-PE",
+      "nameEn": "Arbites Proctor-Exactant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 9,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "LEADER",
+        "ARBITES",
+        "PROCTOR-EXACTANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.6,
+        "silhouetteWidthMm": 36.9,
+        "headHeightMm": 37.91,
+        "torsoRadiusMm": 13.28,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-PE-CS-0",
+          "weaponId": "IMP-AES-PE-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-PE-CS-1",
+          "weaponId": "IMP-AES-PE-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-PE-SP-0",
+          "weaponId": "IMP-AES-PE-SP",
+          "nameEn": "Shot Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-PE-DMAS-0",
+          "weaponId": "IMP-AES-PE-DMAS",
+          "nameEn": "Dominator Maul & Assault Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-IMP-AES-REPRESS"
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-PE-RB-0",
+          "weaponId": "IMP-AES-PE-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-PE-A-AS",
+          "nameEn": "Assault Shield",
+          "textEn": "If this operative has a dominator maul & assault shield, it has a 3+ Save stat.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-PE-A-NA",
+          "nameEn": "Nuncio-Aquila",
+          "textEn": "\n- Whenever an enemy operative is within 3\" of your Nuncio-aquila marker (or this operative if your Nuncio-aquila marker isn't in the killzone), your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.\n- Whenever determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3\" of your Nuncio-aquila marker\n(or this operative if your Nuncio-aquila marker isn't in the killzone). Note this isn't a change to the APL stat, so any changes are cumulative with this\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-PE-DNA",
+          "nameEn": "Deploy Nuncio-Aquila",
+          "textEn": "If your Nuncio-aquila marker isn't in the killzone, place it within 6\" horizontally of this operative; otherwise, move your Nuncio-aquila marker up to 6\" horizontally.\nIf this operative is removed from the killzone, remove your Nuncio-aquila marker from the killzone.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-CAST",
+      "nameEn": "Arbites Castigator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "CASTIGATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.9,
+        "silhouetteWidthMm": 34.9,
+        "headHeightMm": 32.21,
+        "torsoRadiusMm": 12.56,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-CAST-CS-0",
+          "weaponId": "IMP-AES-CAST-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-CAST-CS-1",
+          "weaponId": "IMP-AES-CAST-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-CAST-EM-0",
+          "weaponId": "IMP-AES-CAST-EM",
+          "nameEn": "Excruciator Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-CAST-A-CA",
+          "nameEn": "Castigator's Arrest",
+          "textEn": "Whenever an enemy operative is within control range of this operative, if no other enemy operatives are within this operative's control range, that enemy operative cannot perform the Fall Back action.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-CAST-A-EF",
+          "nameEn": "Engendered Focus",
+          "textEn": "You can ignore any changes to this operative's stats (including its weapons' stats, but excluding its Save stat).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-CAST-A-ZD",
+          "nameEn": "Zealous Dedication",
+          "textEn": "Whenever an attack dice inflicts damage of 3 or more on this operative, roll one D6: on a 5+, subtract 1 from that inflicted damage.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-CHI",
+      "nameEn": "Arbites Chirurgant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "MEDIC",
+        "ARBITES",
+        "CHIRURGANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.8,
+        "silhouetteWidthMm": 31.4,
+        "headHeightMm": 32.98,
+        "torsoRadiusMm": 11.3,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-CHI-CS-0",
+          "weaponId": "IMP-AES-CHI-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-CHI-CS-1",
+          "weaponId": "IMP-AES-CHI-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-CHI-RB-0",
+          "weaponId": "IMP-AES-CHI-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-CHI-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly EXACTION SQUAD operative would be incapacitated while visible to and within 3\" of this operative,\r you can use this rule, providing neither this nor that operative is within control range of an enemy operative.\r If you do, that friendly operative isn't incapacitated, has 1 wound remaining, and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's\r control range. Subtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that\r friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it is a Shoot action and this operative would be a primary or secondary target.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-CHI-MDK",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly EXACTION SQUAD operative within this operative's control range to regain up to 2D3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-GNR",
+      "nameEn": "Arbites Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.0,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 32.3,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-GNR-GL-0",
+          "weaponId": "IMP-AES-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-GNR-HS-0",
+          "weaponId": "IMP-AES-GNR-HS",
+          "nameEn": "Heavy Stubber",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-GNR-HS-1",
+          "weaponId": "IMP-AES-GNR-HS",
+          "nameEn": "Heavy Stubber",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-GNR-WEB-0",
+          "weaponId": "IMP-AES-GNR-WEB",
+          "nameEn": "Webber",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 12
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-GNR-RB-0",
+          "weaponId": "IMP-AES-GNR-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-LSH",
+      "nameEn": "Arbites Leashmaster",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "LEASHMASTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.6,
+        "silhouetteWidthMm": 31.7,
+        "headHeightMm": 32.81,
+        "torsoRadiusMm": 11.41,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-LSH-CS-0",
+          "weaponId": "IMP-AES-LSH-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-LSH-CS-1",
+          "weaponId": "IMP-AES-LSH-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-LSH-SP-0",
+          "weaponId": "IMP-AES-LSH-SP",
+          "nameEn": "Shotpistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-LSH-RB-0",
+          "weaponId": "IMP-AES-LSH-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-LSH-A-AP",
+          "nameEn": "Attack Pattern",
+          "textEn": "STRATEGIC GAMBIT in the first turning point. Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for the battle:\n\n- Aggressive: Its melee weapons have the Relentless weapon rule.\n- Swift: Add 2\" to its Move stat.\n- Defensive: Improve its Save stat by 1.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-LSH-A-HND",
+          "nameEn": "Handler",
+          "textEn": "Whenever this operative is activated, you can activate a ready friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative at the same time. Complete their activations action by action in any order.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-LSH-RC",
+          "nameEn": "R-VR Command",
+          "textEn": "Select one friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative and change one of its attack patterns.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-RVR",
+      "nameEn": "R-VR Cyber-Mastiff",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "R-VR CYBER-MASTIFF"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 31.7,
+        "silhouetteWidthMm": 25.1,
+        "headHeightMm": 26.95,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-RVR-MB-0",
+          "weaponId": "IMP-AES-RVR-MB",
+          "nameEn": "Mechanical Bite",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-RVR-A-BST",
+          "nameEn": "Beast",
+          "textEn": "This operative cannot perform any actions other than Apprehend, Charge, Dash, Fall Back, Fight, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren't on its datacard.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-RVR-APP",
+          "nameEn": "Apprehend",
+          "textEn": "Select one enemy operative within this operative's control range.\nUntil that enemy operative is no longer within this operative's control range, or until this operative performs this action again (whichever comes first),\nworsen the Hit stat of that enemy operative's weapons by 1 (this isn't cumulative with being injured);\nin addition, that enemy operative cannot perform the Fall Back action.\nThis operative cannot perform this action unless an enemy operative is within its control range.",
+          "apCost": 0
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-MAL",
+      "nameEn": "Arbites Malocator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "MALOCATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.1,
+        "silhouetteWidthMm": 32.8,
+        "headHeightMm": 34.09,
+        "torsoRadiusMm": 11.81,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-MAL-CS-0",
+          "weaponId": "IMP-AES-MAL-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-MAL-CS-1",
+          "weaponId": "IMP-AES-MAL-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-MAL-RB-0",
+          "weaponId": "IMP-AES-MAL-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-MAL-A-AF",
+          "nameEn": "Acute Focus",
+          "textEn": "Once during each of this operative's activations, it can perform the Pick Up Marker, Place Marker, Veriscant or a mission action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-MAL-VER",
+          "nameEn": "Veriscant",
+          "textEn": "Select one enemy operative visible to this operative. Until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first),\r whenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative's weapons have the Lethal 5+ and Severe weapon rules.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-MRK",
+      "nameEn": "Arbites Marksman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "MARKSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.9,
+        "silhouetteWidthMm": 40.5,
+        "headHeightMm": 32.21,
+        "torsoRadiusMm": 14.58,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-MRK-ESG-0",
+          "weaponId": "IMP-AES-MRK-ESG",
+          "nameEn": "Executioner Shotgun",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-MRK-ESG-1",
+          "weaponId": "IMP-AES-MRK-ESG",
+          "nameEn": "Executioner Shotgun",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-MRK-ESG-2",
+          "weaponId": "IMP-AES-MRK-ESG",
+          "nameEn": "Executioner Shotgun",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-MRK-RB-0",
+          "weaponId": "IMP-AES-MRK-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-MRK-OPT",
+          "nameEn": "Optics",
+          "textEn": "Until the start of this operative's next activation:\n- The concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule.\n- Whenever it's shooting with its executioner shotgun, enemy operatives cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-REV",
+      "nameEn": "Arbites Revelatum",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "REVELATUM"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.5,
+        "silhouetteWidthMm": 28.1,
+        "headHeightMm": 31.88,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-REV-SSP-0",
+          "weaponId": "IMP-AES-REV-SSP",
+          "nameEn": "Scoped Shot Pistol",
+          "profileNameEn": "Short Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-REV-SSP-1",
+          "weaponId": "IMP-AES-REV-SSP",
+          "nameEn": "Scoped Shot Pistol",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-REV-RB-0",
+          "weaponId": "IMP-AES-REV-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-REV-A-FITF",
+          "nameEn": "First In The Field",
+          "textEn": "**STRATEGIC GAMBIT** in the first turning point.\nIf this operative is wholly within your drop zone, it can immediately perform a free Reposition action.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-AES-REV-SPT",
+          "nameEn": "Spot",
+          "textEn": "Select one enemy operative visible to and within 8\" of this operative. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting that enemy operative, you can use this effect. If you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-SUB",
+      "nameEn": "Arbites Subductor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "SUBDUCTOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.9,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 32.21,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-SUB-SP-0",
+          "weaponId": "IMP-AES-SUB-SP",
+          "nameEn": "Shot Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-SUB-SMAS-0",
+          "weaponId": "IMP-AES-SUB-SMAS",
+          "nameEn": "Shock Maul & Assault Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-IMP-AES-REPRESS"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-SUB-A-SS",
+          "nameEn": "Stubborn Subjugator",
+          "textEn": "You can ignore any changes to the Hit stat of this operative's melee weapons.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-VIG",
+      "nameEn": "Arbites Vigilant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "VIGILANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.2,
+        "silhouetteWidthMm": 29.5,
+        "headHeightMm": 34.17,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-VIG-CS-0",
+          "weaponId": "IMP-AES-VIG-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-VIG-CS-1",
+          "weaponId": "IMP-AES-VIG-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-VIG-RB-0",
+          "weaponId": "IMP-AES-VIG-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-VIG-A-SQV",
+          "nameEn": "Close Quarters Vigilance",
+          "textEn": "This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn't performed the Charge action during the activation,\nor if it's a counteraction. Note this operative isn't restricted from performing the Charge action after performing the Shoot action.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-AES-VOX",
+      "nameEn": "Arbites Vox-Signifier",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "EXACTION SQUAD",
+        "IMPERIUM",
+        "ADEPTUS ARBITES",
+        "ARBITES",
+        "VOX-SIGNIFIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.3,
+        "silhouetteWidthMm": 29.6,
+        "headHeightMm": 35.95,
+        "torsoRadiusMm": 10.66,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-AES-VOX-CS-0",
+          "weaponId": "IMP-AES-VOX-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "IMP-AES-VOX-CS-1",
+          "weaponId": "IMP-AES-VOX-CS",
+          "nameEn": "Combat Shotgun",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": []
+        },
+        {
+          "id": "IMP-AES-VOX-RB-0",
+          "weaponId": "IMP-AES-VOX-RB",
+          "nameEn": "Repression Baton",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-AES-VOX-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT**\nSelect one other friendly EXACTION SQUAD operative visible to this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-AES-S-DJ",
+      "type": "strategy",
+      "nameEn": "Dispense Justice",
+      "textEn": "Whenever a friendly EXACTION SQUAD operative is fighting or retaliating, if it hasn't moved more than its Move stat during the activation, or if it's a counteraction, its melee weapons have the Ceaseless weapon rule.  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-S-GRI",
+      "type": "strategy",
+      "nameEn": "Guilt Reveals Itself",
+      "textEn": "Whenever you're selecting a valid target for a friendly EXACTION SQUAD operative, enemy operatives within 4\" of it cannot be in cover (instead of 2\").\nWhile this can allow such operatives to be targeted (assuming they're visible), it does not remove their cover save (if any), unless the friendly EXACTION SQUAD operative is within 2\" as normal.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-S-IVJ",
+      "type": "strategy",
+      "nameEn": "Inviolate Jurisdiction",
+      "textEn": "Whenever an operative is shooting a friendly EXACTION SQUAD operative that's within 2\" of an objective marker or an enemy operative, you can re-roll one of your defence dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-S-TD",
+      "type": "strategy",
+      "nameEn": "Terminal Decree",
+      "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting an enemy operative within 6\" of it, or whenever a friendly EXACTION SQUAD GUNNER operative is shooting, that friendly operative's ranged weapons have the Balanced weapon rule.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-T-BB",
+      "type": "firefight",
+      "nameEn": "Brutal Backup",
+      "textEn": "Use this firefight ploy during a friendly EXACTION SQUAD operative's activation, before or after it performs an action.\nSelect one enemy operative within its control range. One other friendly EXACTION SQUAD operative can immediately perform a free Fight action, but it can only fight against that enemy operative.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-T-EO",
+      "type": "firefight",
+      "nameEn": "Execution Order",
+      "textEn": "Use this firefight ploy when an enemy operative performs a mission action (excluding Operate Hatch).\r Alternatively, use it at the end of the Firefight phase and select one enemy operative that controls an objective marker.  \n\r In either case, the next time your opponent would activate that enemy operative, you can interrupt that activation and activate a ready friendly EXACTION SQUAD operative.\r If you do, during that activation, that friendly operative must fight against or shoot against that enemy operative, and cannot do so against any other enemy operatives until it does\r (if this isn't possible, that friendly operative's activation is cancelled).  \n\r After completing that friendly operative's activation, continue that enemy operative's activation (if possible). You cannot use this firefight ploy again until that enemy operative is activated or incapacitated.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-T-EP",
+      "type": "firefight",
+      "nameEn": "Exact Punishment",
+      "textEn": "Use this firefight ploy after an enemy operative shoots against or fights against a friendly EXACTION SQUAD operative within 6\" of it, and that friendly operative isn't incapacitated as a result.\nThat friendly operative can immediately perform either a free Shoot or a free Fight action, but other enemy operatives cannot be selected as a valid target or to fight against during that action\n(note that secondary targets from the Blast weapon rule can still be targeted).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-AES-T-LAOTEL",
+      "type": "firefight",
+      "nameEn": "Long Arm Of The Emperor's Law",
+      "textEn": "Use this firefight ploy when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a weapon with the Range x weapon rule (excluding frag or krak grenade). Until the end of that action, add 3\" to x.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-AES-MAN",
+      "nameEn": "Manacles",
+      "textEn": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly EXACTION SQUAD operative, if no other enemy operatives are within that friendly operative's control range,\nyou can use this rule.\nIf you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than that friendly operative.\nIf any result is a 4+, that enemy operative cannot perform that action during that activation or counteraction (no AP are spent on it), and you cannot use this rule again during this turning point."
+    },
+    {
+      "id": "IMP-AES-SPL",
+      "nameEn": "Strobing Phosphor-Lumen",
+      "textEn": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly EXACTION SQUAD operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1."
+    },
+    {
+      "id": "IMP-AES-SIS",
+      "nameEn": "Special-Issue Shells",
+      "textEn": "Up to twice per turning point, when a friendly EXACTION SQUAD operative is performing the Shoot action and you select a combat shotgun, executioner shotgun, scoped shotpistol or shotpistol, you can use this rule.\nIf you do, select one of the following weapon rules for that weapon to have until the end of that action:\n\n- Saturate.\n- Piercing 1, but only if the target has a Save stat of 3+ or better.\n- Torrent 1\", but you cannot select more than one secondary target.\n"
+    },
+    {
+      "id": "IMP-AES-RMV",
+      "nameEn": "Reinforced Mirror-Visor",
+      "textEn": "You can ignore any changes to the APL stats of friendly EXACTION SQUAD operatives, and they aren't affected by enemy operatives' Shock weapon rule."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-AES-TA-MAFOJU",
+      "nameEn": "Marked For Justice",
+      "textEn": "**STRATEGIC GAMBIT** Select one enemy operative to be your mark for the turning point.\nWhenever a friendly EXACTION SQUAD operative is shooting against, fighting against or retaliating against your mark, that friendly operative's weapons have the Punishing weapon rule.\nWhenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point)."
+    },
+    {
+      "id": "IMP-AES-TA-RUEF",
+      "nameEn": "Ruthless Efficiency",
+      "textEn": "Whenever a friendly EXACTION SQUAD operative is shooting (excluding with frag or krak grenades) and you're selecting a valid target, you can use this rule.\nIf you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-IMP-AES-REPRESS",
+      "nameEn": "Repress",
+      "textEn": "Whenever this operative is using this weapon:\n\n- Each of your blocks can be allocated to block two unresolved successes (instead of one).\n- If this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker).\n",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "4c58907f2fb8c9a071bf1b2f43fb71ecb4f1cf2a3315ffb67972718d22989227"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "4e46a8b57ec34e86544cd8b5b9586515e4ab5d69a2a1a51887502fe426c12a77",
+    "version": "June '26",
+    "compositionHash": "f6929fa8146563cb9488d1e3d409aab7ae2b6f4d25fb76c2f9a516f2d3aa30a1"
+  }
+}

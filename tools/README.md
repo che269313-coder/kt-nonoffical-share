@@ -1,0 +1,64 @@
+# 美术生成提示词（从主项目原样搬来）
+
+两个脚本都是主项目里用 Codex CLI 的 `image_gen` 批量出图 + 本地 Python/PIL 后处理的原始脚本，
+**逐字保留**，只换了个目录。脚本里的相对路径仍按主项目（`ROOT/apps/web/public/art/...`）写，
+在本仓库直接跑会写错位置，请当提示词模板与规范参考看，或改 `OUT_DIR` 再跑。
+
+## 1. 立绘 `gen-kt-portraits-codex.mjs`
+
+- 目标尺寸：**4:3，1024×768，WebP q90**；裁剪偏上（头部/头盔不会被切）
+- 每个干员一条 `hint`（英文描述），套进统一风格句：
+
+```
+Style: Hearthstone / MTG grimdark oil painting, heroic upright 3/4 bust centered in
+upper 65% of frame, rich dark shadow fade at bottom 25%, NO text, NO borders, NO watermarks.
+```
+
+- 完整 `hint` 例子（`imp-aod-cpt`）：
+
+```
+Heroic cobalt-blue armored sci-fi space knight captain in burnished gold trim, iron halo
+behind helmet, ornate crimson cloak, raising a crackling energy power fist and glowing
+blue plasma pistol, normal upright 3/4 heroic bust angle, smoky gothic ruins
+```
+
+- 当前脚本里只写了 `IMP-AOD`（9 人）和 `IMP-DKK`（12 人）共 21 条 hint；想补其它队伍照这个格式加条目即可。
+
+## 2. 2.5D 棋子贴片 `gen-kt-minis-25d-codex.mjs`
+
+- 目标：**1:1，1024×1024 出图 → 512×512 RGBA WebP q88**，Flood-Fill 抠纯白底（luma≥228、chroma≤26），2px 羽化 + 白色去污染，底部 488px 处居中贴底
+- 每个干员一条 `desc` + 一条 `base`（底盘尺寸）
+- 统一镜头/风格要求原文：
+
+```
+- Camera Angle: HIGH 45-DEGREE ISOMETRIC TOP-DOWN TABLETOP VIEW (looking down at ~42-48
+  degrees from above onto the painted miniature and its circular black-rimmed textured
+  gaming base, so the round base clearly reads as a 3D ellipse underneath the model,
+  EXACTLY like a tabletop wargaming miniature viewed from a player standing over the
+  table — NEVER a flat eye-level front view!).
+- Subject: Single complete hand-painted 28mm/32mm sci-fi plastic miniature figurine with
+  crisp edge highlights, realistic metallic drybrushing, weathered armor, and dark matte
+  black-rimmed circular textured base.
+- Background: PURE SOLID FLAT WHITE BACKGROUND (#FFFFFF), ZERO shadows extending to canvas
+  edge, ZERO scenery, ZERO props outside the circular base, ZERO text, ZERO watermarks.
+  Square 1:1 composition (1024x1024) with generous white margin around the entire figure
+  and base.
+```
+
+- 单条组装格式：`A single hand-painted tabletop wargame miniature figurine of a <desc>, standing firmly on a <base>.`
+- 例子（`imp-aod-cpt`）：
+
+```
+desc: cobalt-blue armored sci-fi space knight captain with gold trim, ornate iron halo on
+      backpack, crimson cape, oversized blue-gold power fist on right arm and glowing blue
+      plasma pistol in left hand
+base: 40mm dark grey rocky rubble round miniature base
+```
+
+- 脚本里同样只有 `IMP-AOD`（9 人，40mm/32mm 岩石底）和 `IMP-DKK`（12 人，25mm 泥地底）。
+
+## 3. 命名与校验
+
+- 输出文件名 = 干员 ID 小写，`<id>.webp`，例如 `imp-aod-cpt.webp`
+- 主项目 `scripts/team-art.mjs` 的校验要求：宽高均 ≥100px；`miniatures` 必须有透明通道（alpha 最小 ≤5、最大 ≥248）；同队内立绘/棋子不得出现重复哈希
+- 其它 6 队（`IMP-KAS` `CHAOS-PM` `TAU-SB` `AEL-MND` `VOT-HKS` `ORK-KOM`）不是 AI 出的，是从官方 Datacards PDF（立绘）和整版图集 PNG（棋子抠图）提取的

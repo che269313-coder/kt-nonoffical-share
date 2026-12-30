@@ -1,0 +1,719 @@
+{
+  "killteamId": "TAU-VESP",
+  "factionId": "TAU",
+  "nameEn": "Vespid Stingwings",
+  "version": "August '26",
+  "season": "Volkus",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Recon",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A VESPID STINGWINGS kill team is composed of:\n\n- 1 VESPID STINGWING STRAIN LEADER operative\n- 1 VESPID STINGWING OVERSIGHT DRONE operative\n- 9 VESPID STINGWING operatives selected from the following list:\n  - LONGSTING\n  - SHADESTRAIN\n  - SKYBLAST\n  - SWARMGUARD\n  - WARRIOR\n\nOther than WARRIOR operatives, your kill team can only include each operative above once.",
+  "operatives": [
+    {
+      "id": "TAU-VESP-VSL",
+      "nameEn": "Vespid Strain Leader",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "STRAIN",
+        "LEADER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.1,
+        "silhouetteWidthMm": 40.0,
+        "headHeightMm": 39.19,
+        "torsoRadiusMm": 14.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-VSL-NB-0",
+          "weaponId": "TAU-VESP-VSL-NB",
+          "nameEn": "Neutron Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VSL-C-0",
+          "weaponId": "TAU-VESP-VSL-C",
+          "nameEn": "Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-VESP-VSL-A-CH",
+          "nameEn": "Communion Helm",
+          "textEn": "Once during each of this operative's activations, you can do one of the following:\n• Spend 1 Communion point for free.\n• Spend 1 Communion point and select one friendly VESPID STINGWING operative within 3\" of this operative. That other friendly operative can immediately perform a free 1AP mission action (you must still spend a Communion point for it to perform that action as normal, and this cannot be ignored using the Convergence Stimulant equipment).",
+          "apCost": null
+        },
+        {
+          "id": "TAU-VESP-VSL-A-COM",
+          "nameEn": "Commune",
+          "textEn": "When selecting your operatives for the battle, also select one VESPID STINGWING Strategy Ploy. Whenever this operative is in the killzone and not within control range of an enemy operative, that Ploy costs you 0CP.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-VESP-OSD",
+      "nameEn": "Oversight Drone",
+      "moveIn": 8,
+      "apl": 2,
+      "save": 2,
+      "wounds": 5,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "OVERSIGHT",
+        "DRONE"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 30.3,
+        "silhouetteWidthMm": 27.9,
+        "headHeightMm": 25.75,
+        "torsoRadiusMm": 10.04,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-OSD-RAM-0",
+          "weaponId": "TAU-VESP-OSD-RAM",
+          "nameEn": "Ram",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-VESP-OSD-A-EDR",
+          "nameEn": "Evasive Drone",
+          "textEn": "\r - This operative cannot perform any action other than Aerial Guidance, Charge, Dash, Fall Back, Fight, or Reposition.\r - Whenever determining control of objective markers, treat this operative's APL stat as 1 lower.\r - Whenever determining what is Visible To this operative, the round disc at the top of the miniature is its head.\r - Whenever this operative has a Conceal order and is in Cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\r - Whenever an operative is shooting this operative, ignore the Piercing weapon rule.\r ",
+          "apCost": null
+        },
+        {
+          "id": "TAU-VESP-OSD-AG",
+          "nameEn": "Aerial Guidance",
+          "textEn": "**SUPPORT:** Until the start of this operative's next activation, whenever another friendly VESPID STINGWING operative within 6\" of this operative is shooting an enemy operative Visible To this operative, that friendly operative's ranged weapons have the Lethal 5+ and Saturate weapon rules. This has no effect while this operative is within control range of an enemy operative.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-VESP-VLS",
+      "nameEn": "Vespid Longsting",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "LONGSTING"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.5,
+        "silhouetteWidthMm": 50.3,
+        "headHeightMm": 42.92,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-VLS-NRR-0",
+          "weaponId": "TAU-VESP-VLS-NRR",
+          "nameEn": "Neutron Rail Rifle",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-TAU-VESP-NEUTRON"
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VLS-NRR-1",
+          "weaponId": "TAU-VESP-VLS-NRR",
+          "nameEn": "Neutron Rail Rifle",
+          "profileNameEn": "Aimed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-TAU-VESP-NEUTRON"
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VLS-C-0",
+          "weaponId": "TAU-VESP-VLS-C",
+          "nameEn": "Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-VESP-VSS",
+      "nameEn": "Vespid Shadestrain",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "SHADESTRAIN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 75.7,
+        "silhouetteWidthMm": 49.1,
+        "headHeightMm": 64.34,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-VSS-NS-0",
+          "weaponId": "TAU-VESP-VSS-NS",
+          "nameEn": "Neutron Sting",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VSS-NG-0",
+          "weaponId": "TAU-VESP-VSS-NG",
+          "nameEn": "Neutron Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VSS-C-0",
+          "weaponId": "TAU-VESP-VSS-C",
+          "nameEn": "Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-VESP-VSS-A-CAM",
+          "nameEn": "Camouflaged",
+          "textEn": "Whenever an operative is shooting this operative, ignore the Piercing weapon rule and all Cover saves are retained as critical successes. This rule has no effect if this operative is not selected as the valid target, e.g. if it is a secondary target from the Blast weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-VESP-VSS-A-GR",
+          "nameEn": "Ghost Rig",
+          "textEn": "While this operative has a Conceal order, your opponent cannot select it as a valid target unless it is within 6\" of the operative trying to target it. Note that this rule has no effect if this operative is not selected as the valid target, e.g. if it is a secondary target from the Blast weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-VESP-VSB",
+      "nameEn": "Vespid Skyblast",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "SKYBLAST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 70.5,
+        "silhouetteWidthMm": 61.7,
+        "headHeightMm": 59.92,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-VSB-NGL-0",
+          "weaponId": "TAU-VESP-VSB-NGL",
+          "nameEn": "Neutron Grenade Launcher",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-TAU-VESP-NEUTRONB"
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VSB-C-0",
+          "weaponId": "TAU-VESP-VSB-C",
+          "nameEn": "Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-VESP-VSB-A-NF",
+          "nameEn": "Neutron Fallout",
+          "textEn": "Once during each enemy operative's activation, as soon as it is within 2\" of one of your Neutron Fallout markers, inflict 1D3 damage on it (multiple markers are not cumulative).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-VESP-VSG",
+      "nameEn": "Vespid Swarmguard",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "SWARMGUARD"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 62.3,
+        "silhouetteWidthMm": 59.3,
+        "headHeightMm": 52.95,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-VSG-FL-0",
+          "weaponId": "TAU-VESP-VSG-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VSG-FL-1",
+          "weaponId": "TAU-VESP-VSG-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "Skytorch",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-TAU-VESP-SKYTORCH"
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-VSG-C-0",
+          "weaponId": "TAU-VESP-VSG-C",
+          "nameEn": "Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-VESP-VSG-ST",
+          "nameEn": "Skytorch Assault",
+          "textEn": "Perform a free Reposition action with this operative. During that action, it must FLY and can move an additional 2\". Then perform a free Shoot action. You can only select a flamer (skytorch) for that Shoot action.\nThis operative cannot perform this action while it has a Conceal order, or while within control range of an enemy operative",
+          "apCost": 2
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-VESP-WAR",
+      "nameEn": "Vespid Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "VESPID STINGWING",
+        "T'AU EMPIRE",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.0,
+        "silhouetteWidthMm": 47.0,
+        "headHeightMm": 37.4,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-VESP-WAR-NB-0",
+          "weaponId": "TAU-VESP-WAR-NB",
+          "nameEn": "Neutron Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "TAU-VESP-WAR-C-0",
+          "weaponId": "TAU-VESP-WAR-C",
+          "nameEn": "Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-VESP-WAR-A-WI",
+          "nameEn": "Warrior Instincts",
+          "textEn": "Whenever this operative is shooting, if you do not spend Communion points during that sequence, its Neutron Blaster has the Accurate 1 weapon rule until the end of that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "TAU-VESP-S-AA",
+      "type": "strategy",
+      "nameEn": "Aerial Agility",
+      "textEn": "Whenever an operative is shooting a friendly VESPID STINGWING operative while counteracting or interrupting, or during an activation in which that shooting operative moved or was set up, roll one D6 whenever an attack dice would inflict Normal Dmg: on a 5+, ignore that inflicted damage.\nYou cannot ignore more than one attack dice per Shoot action sequence this way.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-S-AP",
+      "type": "strategy",
+      "nameEn": "Airborne Predators",
+      "textEn": "Whenever a friendly VESPID STINGWING operative moves or uses FLY, its weapons have the Balanced weapon rule until the end of that activation.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-S-HES",
+      "type": "strategy",
+      "nameEn": "Hardened Exoskeleton",
+      "textEn": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting or retaliating, Normal Damage of 4 or more inflicts 1 less damage on it.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-S-ST",
+      "type": "strategy",
+      "nameEn": "Sting",
+      "textEn": "Improve the Hit stat of friendly VESPID STINGWING operatives' claws by 1, and those weapons have the Lethal 5+ and Shock weapon rules.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-T-VV",
+      "type": "firefight",
+      "nameEn": "Vicious Venom",
+      "textEn": "Use this Firefight Ploy when a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting and strikes with a critical success. Inflict D3 additional damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-T-OCL",
+      "type": "firefight",
+      "nameEn": "Ocelli",
+      "textEn": "Use this Firefight Ploy when a friendly VESPID STINGWING operative performs the Shoot action during an activation in which it has used FLY.\r Until the end of that action, it gains all benefits from the first and second main features of Vantage terrain. When determining the height difference between operatives for Vantage terrain rules, treat that friendly operative as being 3\" higher than it currently is (but not when determining the distance for Communion).",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-T-NO",
+      "type": "firefight",
+      "nameEn": "Neutron Overload",
+      "textEn": "Use this Firefight Ploy when you resolve a critical success for a friendly VESPID STINGWING operative that is shooting with a Neutron weapon during an activation in which it has moved or used FLY. If the target is within 4\" of it, inflict D3 additional damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-VESP-T-DFL",
+      "type": "firefight",
+      "nameEn": "Darting Flight",
+      "textEn": "Use this Firefight Ploy when a friendly VESPID STINGWING operative performs the Reposition action. Until the end of that action, it can move an additional D3\", or be set up an additional D3\" away if it uses FLY. In either case, it cannot perform Fight or Shoot actions for the rest of the Turning Point.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "TAU-VESP-NS",
+      "nameEn": "Neurostimulant",
+      "textEn": "In the Ready step of each Strategy phase, when determining how many Communion points to gain, you can roll two D3 and select one D3 to use."
+    },
+    {
+      "id": "TAU-VESP-AGS",
+      "nameEn": "Aggression Stimulant",
+      "textEn": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) is fighting, its melee weapons have the Ceaseless weapon rule."
+    },
+    {
+      "id": "TAU-VESP-AS",
+      "nameEn": "Accelerant Stimulant",
+      "textEn": "Whenever a friendly VESPID STINGWING operative (excluding OVERSIGHT DRONE) performs the Charge or Dash action, it can move an additional 1\". If it uses FLY for this action, you can set it back up 1\" further away."
+    },
+    {
+      "id": "TAU-VESP-CS",
+      "nameEn": "Convergence Stimulant",
+      "textEn": "Once per Turning Point, a friendly VESPID STINGWING operative can perform the Pick Up Marker or a mission action without spending a Communion point."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "TAU-VESP-TA-NECH",
+      "nameEn": "Neutron Charge",
+      "textEn": "Neutron weapons are any weapons that have the word \"Neutron\" in their name. Whenever a friendly VESPID STINGWING operative moves or uses FLY, its Neutron weapons have the Piercing 1 weapon rule until the end of the Turning Point."
+    },
+    {
+      "id": "TAU-VESP-TA-CO",
+      "nameEn": "Communion",
+      "textEn": "Communion points are used to maintain the tactical focus of friendly VESPID STINGWING operatives.\nIn the Ready step of each Strategy phase, you gain 1D3 Communion points, plus 1 if a friendly OVERSIGHT DRONE operative is in the killzone.\nCommunion points are used as follows (OVERSIGHT DRONE operatives are unaffected by the following):\n\n- Whenever a friendly VESPID STINGWING operative is performing the Shoot action, it can only target the closest enemy operative within 8\" of it (excluding enemy operatives within control range of other friendly VESPID STINGWING operatives) unless you spend 1 of your Communion points. For weapons with the Blast and Torrent weapon rules, only the first target must be selected in this way.\n- Whenever a friendly VESPID STINGWING operative (excluding DRONE) performs the Charge action, it must finish the action within control range of the closest enemy operative unless you spend 1 of your Communion points.\n- Whenever you would perform the Pick Up Marker or a mission action (excluding Operate Hatch) with a friendly VESPID STINGWING operative, you must also spend one of your Communion points to do so.\n- Whenever a friendly VESPID STINGWING operative is shooting, you can spend one (and only one) of your Communion points to re-roll one Attack Die.\n"
+    },
+    {
+      "id": "TAU-VESP-TA-FL",
+      "nameEn": "Fly",
+      "textEn": "Whenever a friendly VESPID STINGWING operative performs an action in which it moves, it can FLY.\nIf it does so, do not move it. Instead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat (or 3\" if it was a Dash) of its original location, measuring horizontal distance only.\nNote that it gains no additional distance when performing the Charge action.  \n\nIt must be set up in a location it can be placed, and unless it was the Charge action, it cannot be set up within control range of an enemy operative.\nIn a killzone that uses the Close Quarters rules (e.g. killzone Gallowdark), you cannot measure the distance over or through wall terrain, and that operative cannot be set up on the other side of an access point (in other words, it cannot FLY through an open hatchway)."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-TAU-VESP-NEUTRON",
+      "nameEn": "Fragmento de neutrones",
+      "textEn": "Si el blanco no está incapacitado pero resuelves cualesquiera dados de ataque, el blanco gana una de tus fichas de Fragmento de neutrones. Cuando un operativo que tenga uno de tus marcadores de Fragmento de neutrones se active, inflingele D3 daño en el por cada marcador de Fragmento de neutrones que tenga (tira de forma separada por cada uno).",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "e6af32977097de3999fa7a642f996f4ca39b29b46825e21886f16fce762c90a4"
+    },
+    {
+      "id": "WR-TAU-VESP-NEUTRONB",
+      "nameEn": "Bombardeo de neutrones",
+      "textEn": "Coloca uno de tus marcadores de Lluvia de neutrones dentro de la zona de control del blanco principal.",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "c680cd9a6f70c7828f32fa3908dbf1eb5ca4bfbd4113f76ef9cd2ec309c87fbd"
+    },
+    {
+      "id": "WR-TAU-VESP-SKYTORCH",
+      "nameEn": "Antorcha celeste",
+      "textEn": "Un agente solo puede usar esta arma durante una activación en la que haya realizado la acción de Reposicionarse con VOLAR. Si lo hace, no elijas un blanco válido. En lugar de eso, dispara contra cada agente dentro de su zona de achicharramiento (excepto agentes que estén completamente bajo terreno Aventajado); no se consideran a cubierto ni ofuscados. Tira cada secuencia por separado en orden desde el agente más lejano al más cercano. La zona de achicharramiento es el área entre la posición actual y previa del agente. Se puede colocar temporalmente bajo este agente un marcador redondo de Antorcha celeste de 28 mm antes de moverlo, como ayuda a la hora de determinar esto. Recuerda que Ráfaga 0” significa que no puedes elegir blancos secundarios, pero esta arma sigue teniendo la regla de arma Ráfaga a efectos de todas las demás reglas, p.ej., la regla de Fortaleza Condensada (ver Zona de aniquilación: Volkus, Libro Básico de Kill Team)",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "4ab482e75d92ef8eec9f5f29a4e9bfcc13df2a08a30fb7c620a7fc2dd16e1754"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "64ab1de1a23686cbb0e1ab72c469a4b580ab2751861f582714afbd7eeec615fc",
+    "version": "August '26",
+    "compositionHash": "70fbe7115623de65013f15e94e52a57c228a6665ed22483829219258ef244b7e"
+  }
+}

@@ -1,0 +1,1358 @@
+{
+  "killteamId": "IMP-RAT",
+  "factionId": "IMP",
+  "nameEn": "Ratlings",
+  "version": "November '26",
+  "season": "Volkus",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Security",
+    "Infiltration"
+  ],
+  "compositionEn": "A RATLING kill team is composed of:\n\n- 1 RATLING FIXER operative with one of the following options:  \n  - Battle Rifle, Fists\n  - Sniper Rifle, Fists\n- 10 RATLING operatives selected from the following list:\n  - BATTLEMUTT\n  - BULLGRYN* with one from each of the following:\n    - Grenadier Gauntlet or Power Maul\n    - Brute Shield or Slabshield  \n  - OGRYN*\n  - BIG SHOT\n  - BOMBER\n  - HARDBIT\n  - RAIDER\n  - SNEAK\n  - SNIPER\n  - SPOTTER\n  - STASHMASTER\n  - VOX-THIEF\n\n*You cannot select more than three of these operatives combined. Up to three times, instead of selecting one of these operatives, you can select one RATLING ploy to cost you 0CP for the battle.  \n\nOther than BULLGRYN, OGRYN, and SNIPER operatives, your kill team can only include each operative above once.",
+  "operatives": [
+    {
+      "id": "IMP-RAT-FIX",
+      "nameEn": "Ratling Fixer",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "FIXER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.3,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 30.0,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-FIX-BR-0",
+          "weaponId": "IMP-RAT-FIX-BR",
+          "nameEn": "Battle Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-FIX-SR-0",
+          "weaponId": "IMP-RAT-FIX-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-FIX-SR-1",
+          "weaponId": "IMP-RAT-FIX-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-FIX-F-0",
+          "weaponId": "IMP-RAT-FIX-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-FIX-A-MC",
+          "nameEn": "Munitorum Contacts",
+          "textEn": "You can select one additional equipment option.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-FIX-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-FIX-A-TD",
+          "nameEn": "Target Designation",
+          "textEn": "**Strategic Gambit**\nSelect one enemy operative.\nUntil the end of the Turning Point, whenever a friendly RATLING operative is shooting that enemy operative with a Rifle, that weapon has the Lethal 5+ weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-BIG",
+      "nameEn": "Ratling Big Shot",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BIG SHOT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 26.5,
+        "silhouetteWidthMm": 34.3,
+        "headHeightMm": 22.52,
+        "torsoRadiusMm": 12.35,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-BIG-TSR-0",
+          "weaponId": "IMP-RAT-BIG-TSR",
+          "nameEn": "Tankstopper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-BIG-TSR-1",
+          "weaponId": "IMP-RAT-BIG-TSR",
+          "nameEn": "Tankstopper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-BIG-F-0",
+          "weaponId": "IMP-RAT-BIG-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-BIG-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-HARD",
+      "nameEn": "Ratling Hardbit",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "HARDBIT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.6,
+        "silhouetteWidthMm": 25.6,
+        "headHeightMm": 32.81,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-HARD-BR-0",
+          "weaponId": "IMP-RAT-HARD-BR",
+          "nameEn": "Battle Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-HARD-CK-0",
+          "weaponId": "IMP-RAT-HARD-CK",
+          "nameEn": "Combat Knife",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BALANCED"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-HARD-A-HNT",
+          "nameEn": "Hunter",
+          "textEn": "This operative can perform the Charge action while it has a Conceal order.\nIf it does so during its activation, until the end of that activation, add 1 to the ATK stat of its Combat Knife and that melee weapon has the Brutal weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-HARD-A-LIW",
+          "nameEn": "Lie In Wait",
+          "textEn": "Whenever this operative is retaliating while Light or Heavy terrain is within its Control Range, you resolve the first attack die (i.e. defender instead of attacker).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-HARD-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-SPOT",
+      "nameEn": "Ratling Spotter",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SPOTTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 25.9,
+        "silhouetteWidthMm": 29.2,
+        "headHeightMm": 22.01,
+        "torsoRadiusMm": 10.51,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-SPOT-SR-0",
+          "weaponId": "IMP-RAT-SPOT-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-SPOT-SR-1",
+          "weaponId": "IMP-RAT-SPOT-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-SPOT-F-0",
+          "weaponId": "IMP-RAT-SPOT-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-SPOT-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-SPOT-SPOT",
+          "nameEn": "Spot",
+          "textEn": "**SUPPORT**\r Select one enemy operative visible to this operative. Until the end of the Turning Point, whenever a friendly RATLING operative within 3\" of this operative is shooting that enemy operative, you can use this effect.\r If you do:\r \r - That friendly operative's ranged weapons have the Seek Light weapon rule.\r - That enemy operative is not Obscured.\nThis operative cannot perform this action while within Control Range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-BOMB",
+      "nameEn": "Ratling Bomber",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 4,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BOMBER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 34.9,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 29.66,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-BOMB-EXA-0",
+          "weaponId": "IMP-RAT-BOMB-EXA",
+          "nameEn": "Explosive Arsenal",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-BOMB-SR-0",
+          "weaponId": "IMP-RAT-BOMB-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-BOMB-SR-1",
+          "weaponId": "IMP-RAT-BOMB-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-BOMB-BA-0",
+          "weaponId": "IMP-RAT-BOMB-BA",
+          "nameEn": "Bionic Arm",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-BOMB-A-MINE",
+          "nameEn": "Mine",
+          "textEn": "Mines you select from Univeral Equipment inflict 2D3+3 damage instead, and fiendly RATLING operatives (excluding OGRYN and BULLGRYN) are ignored for its effects (i.e. they cannot trigger it or take damage from it).\nThis takes precedence over the normal mines rules.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-BOMB-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-BOMB-A-TRIP",
+          "nameEn": "Tripwire",
+          "textEn": "When setting up equipment before the battle, you can set up to two of your Tripwire markers up wholly within your territory and more than 2\" from other markers, access points, and Accessible terrain.\r The first time that marker is within an enemy operative's control range, remove that marker, subtract 1 from that operative's APL stat until the end of its next activation and end its action (if any),\r even if that action's effects aren't fulfilled. If it cannot be placed, move it the minimum amount to do so.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-STASH",
+      "nameEn": "Ratling Stashmaster",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "STASHMASTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 30.7,
+        "silhouetteWidthMm": 25.8,
+        "headHeightMm": 26.09,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-STASH-SR-0",
+          "weaponId": "IMP-RAT-STASH-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-STASH-SR-1",
+          "weaponId": "IMP-RAT-STASH-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-STASH-F-0",
+          "weaponId": "IMP-RAT-STASH-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-STASH-A-LF",
+          "nameEn": "Light-Fingered",
+          "textEn": "Once during each of this operative's activations, it can perform the Place Marker, Pick Up Marker, or a Mission Action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-STASH-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-STASH-A-WS",
+          "nameEn": "Well Stocked",
+          "textEn": "If you select an Ammo Cache from Univeral Equipment, you can set up an additional Ammo Cache marker.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-RAID",
+      "nameEn": "Ratling Raider",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "RAIDER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 34.3,
+        "silhouetteWidthMm": 28.2,
+        "headHeightMm": 29.15,
+        "torsoRadiusMm": 10.15,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-RAID-SSR-0",
+          "weaponId": "IMP-RAT-RAID-SSR",
+          "nameEn": "Suppressed Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-RAID-SSR-1",
+          "weaponId": "IMP-RAT-RAID-SSR",
+          "nameEn": "Suppressed Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-RAID-DAG-0",
+          "weaponId": "IMP-RAT-RAID-DAG",
+          "nameEn": "Dagger",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-RAID-A-GH",
+          "nameEn": "Grappling Hook",
+          "textEn": "Whenever this operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-RAID-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-SNP",
+      "nameEn": "Ratling Sniper",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNIPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 27.8,
+        "silhouetteWidthMm": 29.1,
+        "headHeightMm": 23.63,
+        "torsoRadiusMm": 10.48,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-SNP-SR-0",
+          "weaponId": "IMP-RAT-SNP-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-SNP-SR-1",
+          "weaponId": "IMP-RAT-SNP-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-SNP-F-0",
+          "weaponId": "IMP-RAT-SNP-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-SNP-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-VOX",
+      "nameEn": "Ratling Vox-Thief",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-THIEF"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 32.4,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 27.54,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-VOX-SR-0",
+          "weaponId": "IMP-RAT-VOX-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-VOX-SR-1",
+          "weaponId": "IMP-RAT-VOX-SR",
+          "nameEn": "Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-VOX-F-0",
+          "weaponId": "IMP-RAT-VOX-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-VOX-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-VOX-IC",
+          "nameEn": "Intercept Communications",
+          "textEn": "**SUPPORT**\nSelect one other friendly RATLING operative visible to and within 6\" of this operative.\nUntil the end of its next activation, add 1 to that operative's APL stat.\nThis operative cannot perform this action while within Control Range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-SNK",
+      "nameEn": "Ratling Sneak",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 5,
+      "wounds": 6,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNEAK"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 31.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 26.35,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-SNK-SSR-0",
+          "weaponId": "IMP-RAT-SNK-SSR",
+          "nameEn": "Suppressed Sniper Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-SNK-SSR-1",
+          "weaponId": "IMP-RAT-SNK-SSR",
+          "nameEn": "Suppressed Sniper Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-SNK-F-0",
+          "weaponId": "IMP-RAT-SNK-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-SNK-A-EV",
+          "nameEn": "Evade",
+          "textEn": "Once per Turning Point, after an enemy operative performs an action, you can interrupt that action (or counteraction) and perform a free Dash action with this operative.\nNote this operative cannot use the Scarper faction rule (it has this rule instead).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-SNK-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-SNK-OPT",
+          "nameEn": "Optics",
+          "textEn": "Until the start of this operative's next activation, whenever it is shooting, enemy operatives cannot be Obscured and the stationary profile of this operative's suppressed sniper rifle has the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within Control Range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-OGR",
+      "nameEn": "Ogryn",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 16,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "OGRYN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.9,
+        "silhouetteWidthMm": 40.1,
+        "headHeightMm": 44.96,
+        "torsoRadiusMm": 15.2,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-OGR-RG-0",
+          "weaponId": "IMP-RAT-OGR-RG",
+          "nameEn": "Ripper Gun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PUNISHING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-OGR-B-0",
+          "weaponId": "IMP-RAT-OGR-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-OGR-A-BC",
+          "nameEn": "Bayonet Charge",
+          "textEn": "Whenever this operative finishes moving during the Charge action, you can inflict 1D3+1 damage on one enemy operative within its Control Range.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-OGR-A-BRU",
+          "nameEn": "Brute",
+          "textEn": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover.\nWhilst this can allow this operative to be targeted (assuming it is visible), it does not remove its cover save (if any).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-OGR-A-SW",
+          "nameEn": "Slow-Witted",
+          "textEn": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and Mission actions (excluding Operate Hatch).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-BULL",
+      "nameEn": "Bullgryn",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 16,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BULLGRYN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.6,
+        "silhouetteWidthMm": 47.7,
+        "headHeightMm": 43.86,
+        "torsoRadiusMm": 17.17,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-BULL-GG-0",
+          "weaponId": "IMP-RAT-BULL-GG",
+          "nameEn": "Grenadier Gauntlet",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-BULL-PM-0",
+          "weaponId": "IMP-RAT-BULL-PM",
+          "nameEn": "Power Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "IMP-RAT-BULL-BS-0",
+          "weaponId": "IMP-RAT-BULL-BS",
+          "nameEn": "Brute Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-RAT-BULL-SS-0",
+          "weaponId": "IMP-RAT-BULL-SS",
+          "nameEn": "Slabshield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-BULL-A-BRU",
+          "nameEn": "Brute",
+          "textEn": "Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover.\nWhilst this can allow this operative to be targeted (assuming it is visible), it does not remove its cover save (if any).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-BULL-A-SH",
+          "nameEn": "Shield",
+          "textEn": "If this operative has a Slabshield, it has a 3+ Save stat;\nif it has a Brute Shield, whenever it is fighting or retaliating, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-BULL-A-SW",
+          "nameEn": "Slow-Witted",
+          "textEn": "You must spend 1 additional AP for this operative to perform the Pick Up Marker and Mission actions (excluding Operate Hatch).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-RAT-MUTT",
+      "nameEn": "Ratling Battlemutt",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 4,
+      "keywords": [
+        "RATLING",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BATTLEMUTT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.0,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 33.15,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "IMP-RAT-MUTT-B-0",
+          "weaponId": "IMP-RAT-MUTT-B",
+          "nameEn": "Bite",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-RAT-MUTT-A-BST",
+          "nameEn": "Beast",
+          "textEn": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, and Reposition.\nIt cannot use any weapons that are not on its datacard.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-MUTT-A-EQ",
+          "nameEn": "Early Warning",
+          "textEn": "Once per Turning Point, after an enemy operative performs an action in which it moves, you can interrupt that activation (or counteraction) to use this rule.\r If you do, each friendly RATLING operative (excluding OGRYN and BULLGRYN) within 6\" of this operative and within 2\" of that enemy operative can perform a free Dash action or a free Fall Back action, but it cannot move more than 3\".\r In either case, each one cannot finish that move within 2\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move (if this is not possible for an operative, it cannot move).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-RAT-MUTT-A-SCAR",
+          "nameEn": "Scarper",
+          "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly RATLING operative (excluding BULLGRYN, OGRYN, and SNEAK), \nbut it cannot finish that move within 3\" of an enemy operative unless it is not visible to every enemy operative when it finishes that move.\n  \n\nEach friendly operative can only do this once per Turning Point, and cannot do so after the final activation of the Turning Point.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-RAT-S-CS",
+      "type": "strategy",
+      "nameEn": "Crack Shots",
+      "textEn": "Whenever a friendly RATLING operative is shooting an enemy operative more than 6\" from it, if that friendly operative has not performed the Charge, Fall Back, or Reposition action during the activation,\nor it is a counteraction, its rifle (if any) has the Balanced weapon rule.  \n\nNote that operative is not restricted from performing those actions after shooting.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-S-FA",
+      "type": "strategy",
+      "nameEn": "Frontline Assault",
+      "textEn": "Whenever a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative is shooting within, fighting within, or retaliating within your opponent's territory or within 3\" of an objective marker, its weapons have the Balanced weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-S-SH",
+      "type": "strategy",
+      "nameEn": "Shifty",
+      "textEn": "Whenever a friendly RATLING operative (excluding OGRYN or BULLGRYN) has a Conceal order and is in Cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Vantage terrain) except being within 2\".",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-S-SP",
+      "type": "strategy",
+      "nameEn": "Sniper Positions",
+      "textEn": "Whenever a friendly RATLING operative is more than 6\" from enemy operatives and has Heavy Terrain within its Control Range, the Stationary profile of its rifle (if any) has the Silent weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-T-LAR",
+      "type": "firefight",
+      "nameEn": "Larcenous",
+      "textEn": "Use this Firefight Ploy during a friendly RATLING operative's activation (excluding OGRYN or BULLGRYN).\nUntil the end of that activation, that operative does not have to control a marker to perform the Pick Up Marker or Mission actions that usually require this\n(taking precedence over that action's conditions - it only needs to contest the marker), and having an enemy operative within Control Range of it does not prevent it from doing so.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-T-SAH",
+      "type": "firefight",
+      "nameEn": "Shoot And Hide",
+      "textEn": "Use this Firefight Ploy after a friendly RATLING operative that has an Engage order performs the Shoot action with a rifle.\r If it is more than 3\" from enemy operatives, or not visible to every enemy operative, you can change its order to Conceal.\nAlternatively, use this firefight ploy when a friendly RATLING operative is on Vantage terrain and is shooting. During that action, you can ignore ramparts less than 2\" tall within its control range when determining visibility.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-T-SI",
+      "type": "firefight",
+      "nameEn": "Survival Instincts",
+      "textEn": "Use this Firefight Ploy when an enemy operative is shooting or fighting a friendly RATLING operative (excluding OGRYN or BULLGRYN) and you are allocating a die to block.\nIf it is a normal success, it can block one unresolved critical success;\nif it is a critical success, it can block two unresolved successes (normal or critical).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-RAT-T-SS",
+      "type": "firefight",
+      "nameEn": "Sharpshot",
+      "textEn": "Use this Firefight Ploy when a friendly RATLING operative if performing the Shoot action with a rifle and you are selecting a valid target.\nHaving other friendly RATLING operatives within an enemy operative's Control Range does not prevent that enemy operative from being selected.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-RAT-PR",
+      "nameEn": "Purloined Rations",
+      "textEn": "Once per Turning Point, whenever a friendly RATLING operative is shooting with a rifle and you've rolled your attack dice,you can use this rule. If you do, improve the Hit stat of its rifle by 1 until the end of that sequence."
+    },
+    {
+      "id": "IMP-RAT-LR",
+      "nameEn": "Lucky Round",
+      "textEn": "Once per Turning Point, whenever a friendly RATLING operative is shooting with a rifle and you've rolled your Attack dice, you can use this rule.\nIf you do, that weapon has the Severe weapon rule for that sequence."
+    },
+    {
+      "id": "IMP-RAT-SG",
+      "nameEn": "Stolen Goods",
+      "textEn": "At the end of the Select Operatives step, roll 1D3. If the result is:\n\n- 1, you lose 1 CP\n- 2, you gain 1 CP\n- 3, your opponent loses 1CP\n"
+    },
+    {
+      "id": "IMP-RAT-IA",
+      "nameEn": "Improvised Armour",
+      "textEn": "Whenever an operative is shooting a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative, defence dice results of 5+ are critical successes."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-RAT-TA-SL",
+      "nameEn": "Slabshield",
+      "textEn": "If this operative has a Slabshield, it has a 3+ Save stat."
+    },
+    {
+      "id": "IMP-RAT-TA-BR",
+      "nameEn": "Bruteshield",
+      "textEn": "If this operative has a Brute Shield, whenever it is fighting or retaliating, each of your blocks can be allocated to block two unresolved successes (instead of one)."
+    }
+  ],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "88188a187c8ffc95932d4b53f4afb4d06f9e4e5ed0ee5f7c10f18e46fbfe1c52",
+    "version": "November '26",
+    "compositionHash": "e4c46802b490dc6a116d101eb4445b563e9db60b738506613286a2964193d14a"
+  }
+}

@@ -1,0 +1,1143 @@
+{
+  "schemaVersion": 1,
+  "teamCount": 9,
+  "entries": {
+    "AEL-MND-ABS-A-BF": {
+      "teamId": "AEL-MND",
+      "labelZh": "荒火",
+      "summaryZh": "己方射击带己方荒火指示物的敌军时远程伤害 +1/+1 且获集中；敌方射击带己方荒火指示物的己方曼德拉时远程伤害 -1/-1（最低 1）。"
+    },
+    "AEL-MND-ABS-WIB": {
+      "teamId": "AEL-MND",
+      "labelZh": "荒火萦绕",
+      "summaryZh": "1AP 专属行动：选择一名可见且无己方荒火指示物的特工，使其获得荒火指示物，持续至潜渊者下次激活开始、残废或再次执行。"
+    },
+    "AEL-MND-BD": {
+      "teamId": "AEL-MND",
+      "labelZh": "骨镖",
+      "summaryZh": "每转折点一次：己方曼德拉特工可使用骨镖远程武器（4 攻，3+，2/4，范围 6″，撕裂，安静）。"
+    },
+    "AEL-MND-COTF-A-PC": {
+      "teamId": "AEL-MND",
+      "labelZh": "肢体收集",
+      "summaryZh": "敌方特工在夺肢者控制范围内执行后撤行动时，在其移动前造成 2D3 点伤害。"
+    },
+    "AEL-MND-COTF-A-SH": {
+      "teamId": "AEL-MND",
+      "labelZh": "灵魂收割",
+      "summaryZh": "以肢体收集或荒火利刃击杀敌军获 1 点（APL ≥3 则 2 点）收割点；己方曼德拉激活时可花费 1 点永久 APL +1 或回复 2D3 耐伤。"
+    },
+    "AEL-MND-CS": {
+      "teamId": "AEL-MND",
+      "labelZh": "链缚陷阱",
+      "summaryZh": "每转折点一次：敌方在己方曼德拉控制范围内且无其他敌军时尝试后撤，掷 2D6（目标耐伤更高则 1D6），4+ 阻止该后撤且不耗 AP。"
+    },
+    "AEL-MND-DM-A-HF": {
+      "teamId": "AEL-MND",
+      "labelZh": "阴魂不散的注视",
+      "summaryZh": "战略计划：选定 1 名敌方特工施加注视指示物至下轮就绪；对手准备激活它且挽歌之喉就绪时可抢先激活并强制攻击该目标。"
+    },
+    "AEL-MND-DM-PP": {
+      "teamId": "AEL-MND",
+      "labelZh": "投射空想幻视",
+      "summaryZh": "1AP 专属行动：选择 1 名有效目标或处于阴影的敌方特工，使其命中恶化 1 且移动 -2″（不与受创累加）。"
+    },
+    "AEL-MND-NF-A-HW": {
+      "teamId": "AEL-MND",
+      "labelZh": "磨难耳语",
+      "summaryZh": "对手激活暗夜恶魔 6″ 内敌方特工时掷 D6，大于其 APL 则本次无法激活该特工（无其他可选敌人时无效，每轮每目标限一次）。"
+    },
+    "AEL-MND-NF-A-OUB": {
+      "teamId": "AEL-MND",
+      "labelZh": "欧伯列斯",
+      "summaryZh": "就绪或以虚壳利刃使敌人残废时激活；激活期间受攻击骰伤害时掷 D6，5+ 无视该攻击骰伤害并失效。"
+    },
+    "AEL-MND-S-BITD": {
+      "teamId": "AEL-MND",
+      "labelZh": "暗影利刃",
+      "summaryZh": "1CP 战略计谋：拥有隐匿命令的己方曼德拉特工在起点或终点处于阴影时，可执行冲锋行动。"
+    },
+    "AEL-MND-S-CH": {
+      "teamId": "AEL-MND",
+      "labelZh": "恐惧蔓延",
+      "summaryZh": "1CP 战略计谋（第 2 转折点起）：敌方特工激活后，1 名隐匿且起始与结束均处于阴影的己方曼德拉可执行免费冲刺（每轮每名特工限一次）。"
+    },
+    "AEL-MND-S-GS": {
+      "teamId": "AEL-MND",
+      "labelZh": "阴暗尸布",
+      "summaryZh": "1CP 战略计谋：敌方射击处于阴影的己方曼德拉特工时，可无需掷骰保留 1 枚防御骰为普通成功（额外于掩护豁免）。"
+    },
+    "AEL-MND-S-IN": {
+      "teamId": "AEL-MND",
+      "labelZh": "梦魇，无法逃脱",
+      "summaryZh": "1CP 战略计谋：处于阴影的己方曼德拉特工进行射击、近战或反击时，可重掷 1 枚攻击骰。"
+    },
+    "AEL-MND-SG": {
+      "teamId": "AEL-MND",
+      "labelZh": "暗影铭文",
+      "summaryZh": "每转折点一次：处于阴影激活时使用，直至下次激活开始前在隐匿且处于掩护中时无法被选为有效目标（2″ 内除外）。"
+    },
+    "AEL-MND-SGM": {
+      "teamId": "AEL-MND",
+      "labelZh": "魂之宝石",
+      "summaryZh": "每转折点一次：己方曼德拉特工执行射击行动并选择荒火爆焰时，令该武器在本行动中获得「爆炸 1″」。"
+    },
+    "AEL-MND-SW-A-SPRT": {
+      "teamId": "AEL-MND",
+      "labelZh": "暗影传送门",
+      "summaryZh": "织影者使用暗影通道时在移除前与重放后控制范围内各置 1 枚传送门标识；友方经双门使用暗影通道不受每轮全队一次限制。"
+    },
+    "AEL-MND-SW-WD": {
+      "teamId": "AEL-MND",
+      "labelZh": "编织暗影",
+      "summaryZh": "1AP 专属行动：移除旧标记，在可见位置或可见制高点放置持续存在的 1″ 烟雾区域（织影者残废时移除）。"
+    },
+    "AEL-MND-T-NWTH": {
+      "teamId": "AEL-MND",
+      "labelZh": "无处可藏",
+      "summaryZh": "1CP 交战计谋：本激活中可如同地形模型不存在一般穿越其移动（冲锋不超过移动属性，且须停在合法位置）。"
+    },
+    "AEL-MND-T-SB": {
+      "teamId": "AEL-MND",
+      "labelZh": "暗影咬啮",
+      "summaryZh": "1CP 交战计谋：敌方冲锋后对处于阴影的己方曼德拉发起近战时，由防御方率先结算第一枚攻击骰。"
+    },
+    "AEL-MND-T-SF": {
+      "teamId": "AEL-MND",
+      "labelZh": "灵魂盛宴",
+      "summaryZh": "1CP 交战计谋：对 6″ 内敌方射击、近战或反击结算攻击骰后，按敌方 APL × 造成伤害的攻击骰数回复耐伤（自身残废时不可用）。"
+    },
+    "AEL-MND-T-SOOS": {
+      "teamId": "AEL-MND",
+      "labelZh": "淡出视线",
+      "summaryZh": "1CP 交战计谋：任意特工激活结束时，选择 1 名交战姿态且处于阴影的己方曼德拉，将其命令改为隐匿。"
+    },
+    "AEL-MND-TA-SHPA": {
+      "teamId": "AEL-MND",
+      "labelZh": "暗影通道",
+      "summaryZh": "每转折点一次：处于阴影的己方曼德拉执行转移时可移除并重新部署于阴影，不得位于敌方控制范围、成为敌方有效目标或在本轮射击/近战。"
+    },
+    "AEL-MND-TA-UMEN": {
+      "teamId": "AEL-MND",
+      "labelZh": "幽影存在",
+      "summaryZh": "受到射击时忽略「穿刺」武器规则；处于阴影时豁免属性改善 1 点。"
+    },
+    "AEL-MND-TA-WISH": {
+      "teamId": "AEL-MND",
+      "labelZh": "处于阴影",
+      "summaryZh": "位于不低于自身的重型地形 1″ 内、底座任意部分位于制高点之下，或控制范围内存在己方暗影传送门标识时，判定为处于阴影。"
+    },
+    "AEL-MND-WAR-A-SW": {
+      "teamId": "AEL-MND",
+      "labelZh": "暗影战士",
+      "summaryZh": "处于阴影时，曼德拉战士的幽钢利刃暴击伤害 +1。"
+    },
+    "CHAOS-PM-BG": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "疫病手雷",
+      "summaryZh": "己方瘟疫战士获得疫病手雷远程武器（4/4+/2-4，范围 6″、爆炸 2″、集中、严重、毒素；整场战斗全队至多使用两次）。"
+    },
+    "CHAOS-PM-BOMB-A-GRN": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "掷弹兵",
+      "summaryZh": "该特工可使用疫病手雷与穿甲手雷且不计入限次；使用这些手雷时命中属性改善 1，疫病手雷拥有「剧毒」。"
+    },
+    "CHAOS-PM-CHAMP-A-GB": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "慈父的祝福",
+      "summaryZh": "每当 7″ 内带己方毒素标识的敌人失去耐伤时，该特工回复等量耐伤（每转折点至多 3 点，未残废时）。"
+    },
+    "CHAOS-PM-FTR-FL": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "腐蚀连枷",
+      "summaryZh": "1 AP：对 2″ 内可见的其他特工分别造成 D3+2 伤害；敌方掷出 3 时获得己方毒素标识。视作近战行动，隐匿命令不可用。"
+    },
+    "CHAOS-PM-IB-A-IB": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "持徽手",
+      "summaryZh": "判断标识控制权时，该特工的 APL 属性视为高 1 点（不与属性修正冲突）。"
+    },
+    "CHAOS-PM-IB-A-IOC": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "传疫徽记",
+      "summaryZh": "当该特工位于对手领地内时，「传染」战略计谋消耗 0 CP。"
+    },
+    "CHAOS-PM-MAL-PM": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "腐烂瘴气",
+      "summaryZh": "1 AP 灵能：选择一名 7″ 内可见或本身为有效目标的敌人；若无己方毒素标识则获得一枚，若已有则改为造成 3 点伤害。不能在敌方控制范围内使用。"
+    },
+    "CHAOS-PM-MAL-PV": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "腐烂活力",
+      "summaryZh": "1 AP 灵能：选择 3″ 内可见友军，掷 2D6；结果为 7 回复 7 点，否则回复最高单骰点数。每转折点一次，不能在敌方控制范围内使用。"
+    },
+    "CHAOS-PM-PB": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "瘟疫之钟",
+      "summaryZh": "忽略己方瘟疫战士因受创产生的属性变化（包括武器属性）。"
+    },
+    "CHAOS-PM-PR": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "瘟疫弹药",
+      "summaryZh": "己方瘟疫战士的爆矢枪和爆矢手枪拥有「毒素」与「严重」武器规则。"
+    },
+    "CHAOS-PM-PV": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "排毒口",
+      "summaryZh": "敌方特工在友方瘟疫战士 3″ 内激活时：无己方毒素标识则掷 D3，出 3 获得一枚；已有则受到 D3 伤害（替代 1 伤）。"
+    },
+    "CHAOS-PM-S-COF": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "飞蝇云",
+      "summaryZh": "1 CP：在杀戮区放置飞蝇云标识；对 3″ 外的友方瘟疫战士射击时，若目标完全位于标识 1″ 内则视为被遮挡。下一战略阶段就绪步骤移除。"
+    },
+    "CHAOS-PM-S-CONT": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "传染",
+      "summaryZh": "1 CP（持徽手在敌领地内 0 CP）：敌人带己方毒素标识且位于友方瘟疫战士 3″ 内并互相可见，或位于友方持徽手 3″ 内并互相可见时：其移动属性 -2″，武器命中属性弱化 1。"
+    },
+    "CHAOS-PM-S-LD": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "缓步死亡",
+      "summaryZh": "己方瘟疫战士在本激活未移动超过 3″（或反击）时射击或近战，其武器获得「无休」。"
+    },
+    "CHAOS-PM-S-NURG": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "纳垢灵",
+      "summaryZh": "选择一名 3″ 内友方瘟疫战士附近的敌人，或一名带己方毒素标识且位于 7″ 内的敌人；直到其下次激活结束，其 APL 减 1。"
+    },
+    "CHAOS-PM-T-COR": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "腐烂诅咒",
+      "summaryZh": "1 CP：对手掷攻击或防御骰后，对其每个 3 点结果造成 1 点伤害，该结果视为失败且不可重掷。"
+    },
+    "CHAOS-PM-T-PD": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "剧毒破灭",
+      "summaryZh": "1 CP：己方瘟疫战士残废移出前，其 3″ 内可见敌人获得己方毒素标识；已拥有者改为受到 1 点伤害。"
+    },
+    "CHAOS-PM-T-SR": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "恶心韧性",
+      "summaryZh": "1 CP：攻击骰对己方瘟疫战士造成伤害时，直到本次激活/反击结束，该特工的恼人韧性固定减 1 伤（不低于 2），无需掷骰。"
+    },
+    "CHAOS-PM-T-VP": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "剧毒瘴气",
+      "summaryZh": "1 CP：在己方瘟疫战士激活或反击期间，选择一名 3″ 内，或可见且 7″ 内的敌人；其获得一枚己方毒素标识。"
+    },
+    "CHAOS-PM-TA-AS": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "阿斯塔特",
+      "summaryZh": "每次激活可执行两次射击或两次近战（连做两次时互斥）；两次射击中至少一次须使用爆矢手枪、爆矢枪或灵能武器，且同一灵能远程武器每激活限选一次。可无视命令进行反击。"
+    },
+    "CHAOS-PM-TA-DIRE": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "恼人韧性",
+      "summaryZh": "每当一枚攻击骰对己方瘟疫战士造成 3 点或更多伤害时，为该骰掷一枚 D6，4+ 时该骰伤害减 1。"
+    },
+    "CHAOS-PM-WAR-A-RF": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "可憎韧性",
+      "summaryZh": "敌方射击瘟疫战士士兵时，防御骰结果 5+ 即视为关键成功。"
+    },
+    "IMP-AOD-SNP-OPT": {
+      "teamId": "IMP-AOD",
+      "labelZh": "瞄准",
+      "descriptionZh": "1AP。直到下次激活开始前射击无视遮蔽。"
+    },
+    "IMP-AOD-T-WOV": {
+      "teamId": "IMP-AOD",
+      "labelZh": "复仇之怒",
+      "descriptionZh": "反应期间额外执行 1 次不同的 1AP 行动。"
+    },
+    "IMP-AOD-TA-CT": {
+      "teamId": "IMP-AOD",
+      "labelZh": "战团战术",
+      "descriptionZh": "选择 1 项主要战团战术与 1 项次要战团战术。"
+    },
+    "IMP-DKK-CM": {
+      "teamId": "IMP-DKK",
+      "labelZh": "计时器",
+      "descriptionZh": "TP1/2 己方领地友军逐一选择顺序并免费冲刺 3″。"
+    },
+    "IMP-DKK-GB": {
+      "teamId": "IMP-DKK",
+      "labelZh": "化学轰炸",
+      "descriptionZh": "在合法非制高点下方位置放置毒气标记，3″ 内 APL -1。"
+    },
+    "IMP-DKK-MDC-MDK": {
+      "teamId": "IMP-DKK",
+      "labelZh": "医疗包",
+      "descriptionZh": "1AP。治疗控制范围内 1 名受伤友军至多 2D3 点耐伤。"
+    },
+    "IMP-DKK-T-IDA": {
+      "teamId": "IMP-DKK",
+      "labelZh": "死即为偿罪",
+      "descriptionZh": "就绪且未接战友军残废移出前以受创态执行 1 次免费行动。"
+    },
+    "IMP-DKK-TA-GO": {
+      "teamId": "IMP-DKK",
+      "labelZh": "守卫命令",
+      "descriptionZh": "监军或副指挥官发布 1 条守卫命令（6″ 光环或通讯全图）。"
+    },
+    "IMP-KAS-CD": {
+      "teamId": "IMP-KAS",
+      "labelZh": "格斗匕首",
+      "summaryZh": "友军获得近战武器格斗匕首，3骰，4+命中，普通伤害3，暴击伤害4。"
+    },
+    "IMP-KAS-DT-A-MM": {
+      "teamId": "IMP-KAS",
+      "labelZh": "热熔地雷",
+      "summaryZh": "携带地雷，可拾取，放置后可免费冲刺。不可放在敌方控制范围内，携带时失能且无法放置则移除。"
+    },
+    "IMP-KAS-DT-A-PM": {
+      "teamId": "IMP-KAS",
+      "labelZh": "感应式地雷",
+      "summaryZh": "首次进入其他特工控制范围时移除并造成2D6+3伤害，幸存者中断行动。忽略携带该雷的爆破兵。"
+    },
+    "IMP-KAS-FG": {
+      "teamId": "IMP-KAS",
+      "labelZh": "前握把",
+      "summaryZh": "3″内数据卡上的非手枪远程武器获得精准1。"
+    },
+    "IMP-KAS-LRS": {
+      "teamId": "IMP-KAS",
+      "labelZh": "长距离瞄具",
+      "summaryZh": "对超过6″的目标，高能武器获得饱和。"
+    },
+    "IMP-KAS-MDC-A-MDC": {
+      "teamId": "IMP-KAS",
+      "labelZh": "医疗兵！",
+      "summaryZh": "每转折点首次有另一名可见且在3″内的友军将失能时，双方均不受敌人控制且医疗兵存活、未被本次射击列为主次目标时可救援。保留1W且本行动内不会失能，行动后可免费冲刺到医疗兵控制范围内。双方APL各减1至各自下次激活结束，若被救者正在激活则结束激活。"
+    },
+    "IMP-KAS-MDC-MDK": {
+      "teamId": "IMP-KAS",
+      "labelZh": "医疗包",
+      "summaryZh": "0AP，治疗控制范围内一名本转折点未被抢救的友军，恢复至多2D3点耐伤。敌方控制范围内不可用。"
+    },
+    "IMP-KAS-ROC": {
+      "teamId": "IMP-KAS",
+      "labelZh": "卡迪亚圣物",
+      "summaryZh": "每转折点一次，射击、近战或反击有至少两枚失败骰时，可舍弃一枚并将另一枚保留为普通成功。"
+    },
+    "IMP-KAS-RT-A-RKZ": {
+      "teamId": "IMP-KAS",
+      "labelZh": "侦察杀戮区",
+      "summaryZh": "以侦察兵为转移位置的中心时费用为0CP。"
+    },
+    "IMP-KAS-RT-AUS": {
+      "teamId": "IMP-KAS",
+      "labelZh": "扫描",
+      "summaryZh": "1AP，至下次激活开始或失能为止，8″内敌人受到扫描，友军射击这些目标时忽略遮蔽。敌方控制范围内不可用。"
+    },
+    "IMP-KAS-S-CS": {
+      "teamId": "IMP-KAS",
+      "labelZh": "肃清扫荡",
+      "summaryZh": "放置标记，射手与目标都在标记水平5″内时获得不懈，下次准备移除。"
+    },
+    "IMP-KAS-S-EFC": {
+      "teamId": "IMP-KAS",
+      "labelZh": "利用掩体",
+      "summaryZh": "友军在掩体中受到射击时可重投一颗防御骰。"
+    },
+    "IMP-KAS-S-EP": {
+      "teamId": "IMP-KAS",
+      "labelZh": "灭敌弹幕",
+      "summaryZh": "对无法保留掩体豁免或受到扫描的敌人，高能武器获得暴击穿刺1，高能齐射枪改为穿刺1。"
+    },
+    "IMP-KAS-S-REL": {
+      "teamId": "IMP-KAS",
+      "labelZh": "转移位置",
+      "summaryZh": "第一转折点后，选择距离敌人超过3″的友军。该特工与其3″内同样远离敌人的友军可按任意顺序免费冲刺。"
+    },
+    "IMP-KAS-SGT-AB-VL": {
+      "teamId": "IMP-KAS",
+      "labelZh": "精锐领袖",
+      "summaryZh": "军士在杀戮区时，军事技艺可以额外选择另一项不同的技艺。"
+    },
+    "IMP-KAS-SGT-TC": {
+      "teamId": "IMP-KAS",
+      "labelZh": "战术指挥",
+      "summaryZh": "0AP，指定一名友军获得一项未拥有的军事技艺至下次准备，或重新放置已有的扫荡标记。敌方控制范围内不可用。"
+    },
+    "IMP-KAS-SS-A-CAM": {
+      "teamId": "IMP-KAS",
+      "labelZh": "迷彩披风",
+      "summaryZh": "受射击时忽略饱和，若可保留掩体豁免，可多保留一个或改为一个暴击成功。不能与高地强化掩体叠加。"
+    },
+    "IMP-KAS-T-CR": {
+      "teamId": "IMP-KAS",
+      "labelZh": "掩护撤退",
+      "summaryZh": "友军后撤时，另一名可见且在6″内、未受敌人控制的友军可在移动后立即免费射击，可改为交战。"
+    },
+    "IMP-KAS-T-GNG": {
+      "teamId": "IMP-KAS",
+      "labelZh": "寸土不让",
+      "summaryZh": "友军激活中或交火结束时指定一个己方任务标记或目标标记，双方争夺APL总和均为2时己方控制，至激活结束或下转折点开始。"
+    },
+    "IMP-KAS-T-NT": {
+      "teamId": "IMP-KAS",
+      "labelZh": "消灭目标",
+      "summaryZh": "对无法保留掩体豁免或受到扫描的目标射击时，掷攻击骰后可重投任意攻击骰。"
+    },
+    "IMP-KAS-T-STI": {
+      "teamId": "IMP-KAS",
+      "labelZh": "把握先机",
+      "summaryZh": "无先手时在交火阶段开始指定一名友军免费执行一个1AP行动，不可移动。"
+    },
+    "IMP-KAS-TA-RAP": {
+      "teamId": "IMP-KAS",
+      "labelZh": "迅速开火",
+      "summaryZh": "整次激活不移动时可射击两次，警戒除外。两枪都须使用爆矢手枪、高能激光枪或高能激光手枪。"
+    },
+    "IMP-KAS-TA-SKATAR": {
+      "teamId": "IMP-KAS",
+      "labelZh": "军事技艺",
+      "summaryZh": "战略计划，选择一项直到下次准备。全员开火使远程武器获得严重。迅捷突击使转移移动属性加1″。冷静如冰使每次射击、近战或反击序列中首次至少3点普通伤害减1。为了卡迪亚使近战攻击骰加1（最多4），主动近战首次出击伤害加1。"
+    },
+    "IMP-KAS-TRP-A-AE": {
+      "teamId": "IMP-KAS",
+      "labelZh": "多功能装备",
+      "summaryZh": "每转折点全队士兵共享一次烟雾弹和一次震荡弹，独立于通用装备次数。"
+    },
+    "IMP-KAS-VOX-BC": {
+      "teamId": "IMP-KAS",
+      "labelZh": "战斗通讯",
+      "summaryZh": "1AP，指定另一名友军APL加1至其下次激活结束，修正后最多3。每次激活可用两次，敌方控制范围内不可用。"
+    },
+    "NEC-HIER-TA-LIME": {
+      "teamId": "NEC-HIER",
+      "labelZh": "活体金属（样例）",
+      "summaryZh": "就绪步骤先逐名恢复 D3+1 伤口"
+    },
+    "NEC-HIER-TA-REPR": {
+      "teamId": "NEC-HIER",
+      "labelZh": "重生协议（样例）",
+      "summaryZh": "活体金属后掷骰 3+ 返场 1W 就绪，并回调对手击杀档 VP"
+    },
+    "ORK-KOM-BOY-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-BOY-A-TWN": {
+      "teamId": "ORK-KOM",
+      "labelZh": "战术抛掷",
+      "summaryZh": "每转折点一次，一名己方小子可执行烟雾手雷行动、一名己方小子可执行震荡手雷行动，不计入装备手雷次数。"
+    },
+    "ORK-KOM-BRC-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-BRC-BRC": {
+      "teamId": "ORK-KOM",
+      "labelZh": "突破",
+      "summaryZh": "放置突破标记，1″ 内可将地形厚度不超过 1″ 的部分视为可穿越地形；可在冲锋或转移中减 1AP 执行并继续剩余移动。"
+    },
+    "ORK-KOM-BRN-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-CHP": {
+      "teamId": "ORK-KOM",
+      "labelZh": "砍刀",
+      "summaryZh": "装备：己方特种兵（炸弹跳跳与地精除外）获得近战武器「砍刀」3 骰、3+ 命中、4/5 伤害；已有更佳砍刀者使用更佳版本。"
+    },
+    "ORK-KOM-COMMS-A-IGAPL": {
+      "teamId": "ORK-KOM",
+      "labelZh": "小子们，我有个计划",
+      "summaryZh": "每次激活一次，通讯小子执行放置标记、拾取标记或任务行动时少消耗 1AP。"
+    },
+    "ORK-KOM-COMMS-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-COMMS-LI": {
+      "teamId": "ORK-KOM",
+      "labelZh": "监听",
+      "summaryZh": "1AP 支援：选择 6″ 内可见的另一名己方特种兵（炸弹跳跳除外），其 APL +1 至其下次激活结束；敌方控制范围内不可用。"
+    },
+    "ORK-KOM-CS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "折叠枪托",
+      "summaryZh": "装备：移除己方特种兵「震荡手枪」与「短铳」的「范围」武器规则。"
+    },
+    "ORK-KOM-DAK-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-DAK-DD": {
+      "teamId": "ORK-KOM",
+      "labelZh": "突突猛冲",
+      "summaryZh": "1AP：以任意顺序免费执行一次冲刺与一次仅限突突射枪的射击；敌方控制范围内或隐匿时不可用。"
+    },
+    "ORK-KOM-DYN": {
+      "teamId": "ORK-KOM",
+      "labelZh": "炸药",
+      "summaryZh": "装备：每场战斗一次，己方特种兵（炸弹跳跳与地精除外）可使用远程武器「炸药」5 骰、4+ 命中、4/5 伤害，范围 4″、爆炸 1″、重型（仅限转移）、集中、有限 1。"
+    },
+    "ORK-KOM-GROT-A-SZ": {
+      "teamId": "ORK-KOM",
+      "labelZh": "鬼祟小玩意",
+      "summaryZh": "地精不能拥有交战命令；处于掩护时不能被选为有效目标（优先于追踪、制高点等，2″ 内除外）。"
+    },
+    "ORK-KOM-GROT-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-GROT-GH": {
+      "teamId": "ORK-KOM",
+      "labelZh": "抓钩",
+      "summaryZh": "1AP：选择可见地形点，移出并在该点水平 1″ 内合法位置重新部署，不进入敌方控制范围；视为转移行动，与冲锋/后撤互斥。"
+    },
+    "ORK-KOM-HRP": {
+      "teamId": "ORK-KOM",
+      "labelZh": "鱼叉",
+      "summaryZh": "装备：每转折点一次，己方特种兵（炸弹跳跳与地精除外）可使用远程武器「鱼叉」4 骰、4+ 命中、4/5 伤害，范围 8″、致命 5+、晕眩。"
+    },
+    "ORK-KOM-NOB-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-NOB-GID": {
+      "teamId": "ORK-KOM",
+      "labelZh": "搞定它！",
+      "summaryZh": "1AP 支援：选择 6″ 内可见的另一名己方特种兵（炸弹跳跳除外），其 APL +1 至其下次激活结束；敌方控制范围内不可用。"
+    },
+    "ORK-KOM-NOB-KT": {
+      "teamId": "ORK-KOM",
+      "labelZh": "碾压时间",
+      "summaryZh": "头目强蛮人在自己的激活中可执行两次近战行动。"
+    },
+    "ORK-KOM-RKT-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-S-DD": {
+      "teamId": "ORK-KOM",
+      "labelZh": "突！突！突！",
+      "summaryZh": "战略计谋（1CP）：己方特种兵特工的远程武器获得「重击」。"
+    },
+    "ORK-KOM-S-SA": {
+      "teamId": "ORK-KOM",
+      "labelZh": "游荡",
+      "summaryZh": "战略计谋（1CP）：敌方射击拥有隐匿命令的己方特种兵时，可无需掷骰保留 1 枚防御骰为普通成功（掩护豁免之外）。"
+    },
+    "ORK-KOM-S-SHHH": {
+      "teamId": "ORK-KOM",
+      "labelZh": "嘘——！",
+      "summaryZh": "战略计谋（1CP，第一转折点后）：不是敌方有效目标，或拥有隐匿且距敌 >6″ 的己方特种兵可立即免费冲刺。"
+    },
+    "ORK-KOM-S-WAAGH": {
+      "teamId": "ORK-KOM",
+      "labelZh": "WAAAGH!",
+      "summaryZh": "战略计谋（1CP）：己方特种兵特工的近战武器获得「平衡」。"
+    },
+    "ORK-KOM-SLS-A-DAYG": {
+      "teamId": "ORK-KOM",
+      "labelZh": "就这点能耐？",
+      "summaryZh": "劈砍小子近战或反击后若未残废，可对该序列中的敌方特工造成 1D3 伤害。"
+    },
+    "ORK-KOM-SLS-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-SNP-A-TS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "割喉手",
+      "summaryZh": "阵营规则（数据卡重复登记）：友方特种兵特工（炸弹跳跳除外）可在拥有隐匿命令时执行冲锋行动。"
+    },
+    "ORK-KOM-SQUIG-A-BOOM": {
+      "teamId": "ORK-KOM",
+      "labelZh": "嘭！",
+      "summaryZh": "炸弹跳跳未使用爆炸物而被残废时，掷 1D6 或 2D6，若有 4+ 则在移出前以爆炸物免费射击。"
+    },
+    "ORK-KOM-SQUIG-A-EXP": {
+      "teamId": "ORK-KOM",
+      "labelZh": "消耗品",
+      "summaryZh": "炸弹跳跳在对手击杀/消灭行动、起始人数及要求逃离/存活/被残废的胜利条件与 VP 判定中被忽略。"
+    },
+    "ORK-KOM-SQUIG-A-STP": {
+      "teamId": "ORK-KOM",
+      "labelZh": "愚笨",
+      "summaryZh": "交火阶段不能为炸弹跳跳选择隐匿命令；只能执行冲锋、冲刺、近战、转移、射击，且只能使用数据卡武器。"
+    },
+    "ORK-KOM-T-JAS": {
+      "teamId": "ORK-KOM",
+      "labelZh": "擦伤罢了",
+      "summaryZh": "交战计谋（1CP）：己方特种兵（炸弹跳跳与地精除外）因普通攻击骰受到伤害时，忽略该枚伤害。"
+    },
+    "ORK-KOM-T-KBB": {
+      "teamId": "ORK-KOM",
+      "labelZh": "狡诈而残暴",
+      "summaryZh": "交战计谋（1CP）：拥有隐匿命令且本激活冲锋过的己方特种兵，首次攻击骰为普通出击时改为关键成功。"
+    },
+    "ORK-KOM-T-KE": {
+      "teamId": "ORK-KOM",
+      "labelZh": "碾碎他们！",
+      "summaryZh": "交战计谋（1CP）：交火阶段结束时，选择一名己方特种兵立即免费执行一次近战行动。"
+    },
+    "ORK-KOM-T-SIO": {
+      "teamId": "ORK-KOM",
+      "labelZh": "轻松摆脱",
+      "summaryZh": "交战计谋（1CP）：友军激活或 APL 被修正时发动，直到下个转折点开始前可忽略其 APL 修正。"
+    },
+    "TAU-SB-ABF": {
+      "teamId": "TAU-SB",
+      "labelZh": "先进黑日目镜",
+      "summaryZh": "己方 XV26 特工射击被遮蔽的目标时，无需因遮蔽规则舍弃 1 枚成功；遮蔽的其他效果照常生效。"
+    },
+    "TAU-SB-CNJ": {
+      "teamId": "TAU-SB",
+      "labelZh": "网络反制干扰器",
+      "summaryZh": "战略计划。指定 1 枚目标标记或任务标记；本转折点判定该标记控制权时，若争夺的敌方特工中至少 1 名位于己方 XV26 特工 3″ 内，敌方争夺 APL 总和视作 -1。"
+    },
+    "TAU-SB-DES-FM": {
+      "teamId": "TAU-SB",
+      "labelZh": "标记光聚焦",
+      "summaryZh": "1AP 专属行动。选择 1 名可见敌方特工；本转折点内 1 次，当己方 XV26 特工射击该目标时可令其数据卡远程武器命中属性 +1 直到行动结束。不可在敌方控制范围内执行。"
+    },
+    "TAU-SB-DES-ML": {
+      "teamId": "TAU-SB",
+      "labelZh": "标记光",
+      "summaryZh": "敌方为标记者有效目标，或对标记者可见且位于己方埋伏标识 2″ 内时被标记；己方 XV26 特工射击被标记目标时远程武器获得「严重」。"
+    },
+    "TAU-SB-GD-D": {
+      "teamId": "TAU-SB",
+      "labelZh": "无人机",
+      "summaryZh": "仅可执行冲锋、冲刺、后撤、近战、光子榴弹发射器、转移与射击；控制目标时 APL 视作 -1；不可使用数据卡外武器；顶部圆盘视作头部；不计入敌方歼灭行动与逃生/存活/失能计分。"
+    },
+    "TAU-SB-GD-PGL": {
+      "teamId": "TAU-SB",
+      "labelZh": "光子榴弹发射器",
+      "summaryZh": "1AP 专属行动。选择 1 名可见敌方特工并掷 D6：3+ 则直到其下次激活结束移动属性 -2″。不可在敌方控制范围内执行。"
+    },
+    "TAU-SB-HTL": {
+      "teamId": "TAU-SB",
+      "labelZh": "内置目标锁定系统",
+      "summaryZh": "反应时可选用拥有隐匿命令且距敌超过 3″ 的己方 XV26 特工，但须先改为交战命令，且本次反应期间只能执行射击行动。"
+    },
+    "TAU-SB-INF-CP": {
+      "teamId": "TAU-SB",
+      "labelZh": "隐匿协议",
+      "summaryZh": "该特工无论命令均可进行反应；若反应时处于隐匿命令，只能执行拾取标记、放置标记或任务行动。"
+    },
+    "TAU-SB-LIB-G": {
+      "teamId": "TAU-SB",
+      "labelZh": "投弹手",
+      "summaryZh": "该特工可使用破片、穿甲、烟雾与震荡手雷且不计入有限使用次数；使用破片或穿甲手雷时命中属性 +1。"
+    },
+    "TAU-SB-LOD-EL": {
+      "teamId": "TAU-SB",
+      "labelZh": "电子干扰发射器",
+      "summaryZh": "每转折点 1 次。敌方射击选择非无人机目标且本特工不在敌方控制范围内时使用，令敌方射击本特工 3″ 内且可见、距敌 >2″ 的己方 XV26 特工时忽略「穿刺」并视为被遮蔽。"
+    },
+    "TAU-SB-LOD-HB": {
+      "teamId": "TAU-SB",
+      "labelZh": "定位信标",
+      "summaryZh": "携带定位信标标识；非无人机可拾取，敌方首次拾取时移除。每个战略阶段就绪步骤若信标在场则掷 D6（每位于 1 个目标标记 6″ 内 +1），5+ 获得 1CP。"
+    },
+    "TAU-SB-MD-D": {
+      "teamId": "TAU-SB",
+      "labelZh": "无人机",
+      "summaryZh": "仅可执行冲锋、冲刺、后撤、近战、转移与射击；控制目标时 APL 视作 -1；不可使用数据卡外武器；顶部圆盘视作头部；不计入敌方歼灭行动与逃生/存活/失能计分。"
+    },
+    "TAU-SB-MD-ML": {
+      "teamId": "TAU-SB",
+      "labelZh": "标记光",
+      "summaryZh": "敌方为标记无人机有效目标，或对标记无人机可见且位于己方埋伏标识 2″ 内时被标记；己方 XV26 特工射击被标记目标时远程武器获得「严重」。"
+    },
+    "TAU-SB-NEU-MSP": {
+      "teamId": "TAU-SB",
+      "labelZh": "多光谱传感器系统",
+      "summaryZh": "支援。每转折点 1 次。8″ 内敌人激活时，3″ 内友方 XV26 特工可立即按自选顺序免费冲刺（不可止于敌方 3″ 内）或更改命令。"
+    },
+    "TAU-SB-NEU-SJ": {
+      "teamId": "TAU-SB",
+      "labelZh": "系统干扰",
+      "summaryZh": "1/2AP 专属行动。选择 1 名可见敌方特工，直到其下次激活结束 APL -1；隐蔽命令时额外消耗 1 AP；不可在敌方控制范围内执行。"
+    },
+    "TAU-SB-S-BOU": {
+      "teamId": "TAU-SB",
+      "labelZh": "团结一致",
+      "summaryZh": "1CP 战略计谋。己方非无人机 XV26 特工激活时，若可见且 6″ 内有另一名己方非无人机 XV26 特工，可忽略其 APL 修正，并在本激活内二选一：忽略受创移动惩罚或忽略受创命中惩罚。"
+    },
+    "TAU-SB-S-HC": {
+      "teamId": "TAU-SB",
+      "labelZh": "全息波对抗措施",
+      "summaryZh": "1CP 战略计谋。敌方对 6″ 外己方 XV26 特工射击时，攻击者须舍弃 1 枚未结算普通成功（无普通则舍弃 1 枚关键成功）；不与遮蔽叠加。"
+    },
+    "TAU-SB-S-PA": {
+      "teamId": "TAU-SB",
+      "labelZh": "准备埋伏",
+      "summaryZh": "1CP 战略计谋。在完全位于己方领地且距敌超过 2″ 处放置埋伏标识；射击标识 2″ 内敌人时可移除标识使本次行动远程武器获得「追踪」；下个战略阶段就绪步骤移除标识。"
+    },
+    "TAU-SB-S-PH": {
+      "teamId": "TAU-SB",
+      "labelZh": "耐心猎手",
+      "summaryZh": "1CP 战略计谋。己方 XV26 特工对已耗尽（本转折点已激活）的敌方特工射击或近战时，武器获得「平衡」，远程武器额外获得「饱和」。"
+    },
+    "TAU-SB-SHAS-DC": {
+      "teamId": "TAU-SB",
+      "labelZh": "XV26 无人机控制器",
+      "summaryZh": "战略计划（火氏英雄在场时）。选择 1 名己方无人机，直到其下一次激活结束前忽略「无人机」规则的前两条。"
+    },
+    "TAU-SB-SHAS-FGG": {
+      "teamId": "TAU-SB",
+      "labelZh": "为了上上善道",
+      "summaryZh": "火氏英雄在杀戮区内且 2 名或以上己方非无人机 XV26 特工失能时，考雍精准值 +1（上限精准 3，须至少已有精准 1）。"
+    },
+    "TAU-SB-T-EJP": {
+      "teamId": "TAU-SB",
+      "labelZh": "喷射背包",
+      "summaryZh": "1CP 交战计谋。己方非无人机 XV26 特工激活或反应时使用，直到本次激活/反应结束，可忽略一次攀爬与一次跳落的垂直移动距离。"
+    },
+    "TAU-SB-T-G": {
+      "teamId": "TAU-SB",
+      "labelZh": "幽灵遮罩",
+      "summaryZh": "1CP 交战计谋。己方 XV26 特工激活结束时使用，若为交战命令则改为隐匿命令；每名己方特工每场战斗限一次。"
+    },
+    "TAU-SB-T-SP": {
+      "teamId": "TAU-SB",
+      "labelZh": "救世主协议",
+      "summaryZh": "1CP 交战计谋。己方非无人机 XV26 特工被选为射击有效目标时，可由 3″ 内可见的己方无人机替代成为目标；该无人机仅在原目标有掩护或遮蔽时享有对应增益；对爆炸或洪流武器无效。"
+    },
+    "TAU-SB-T-VRT": {
+      "teamId": "TAU-SB",
+      "labelZh": "矢量反推器",
+      "summaryZh": "1CP 交战计谋。敌方冲锋结束进入己方非无人机 XV26 特工控制范围时打断，令其免费后撤至多 3″（不可被阻止），随后敌方可用剩余冲锋距离免费重整。"
+    },
+    "TAU-SB-TA-K": {
+      "teamId": "TAU-SB",
+      "labelZh": "考雍",
+      "summaryZh": "己方 XV26 隐形战斗服射击时，远程武器按目标位置获得精准：距己方领地 3″ 内为精准 1，己方领地内为精准 2，距己方降落区 3″ 内为精准 3。"
+    },
+    "TAU-SB-TA-SF": {
+      "teamId": "TAU-SB",
+      "labelZh": "隐匿力场",
+      "summaryZh": "隐匿命令下，敌方特工在超过 3″ 外不可见该特工（优先于其他规则）；且该特工执行后撤行动消耗减少 1 AP。"
+    },
+    "TAU-SB-XM": {
+      "teamId": "TAU-SB",
+      "labelZh": "XV26 多目标追踪器",
+      "summaryZh": "每转折点 1 次：己方 XV26 特工使用速射炮（扫射）射击时，可选择直到本次行动结束获得「洪流 2″」，或获得「洪流 3″」但最多选择 1 个次要目标。"
+    },
+    "VOT-HKS-CR": {
+      "teamId": "VOT-HKS",
+      "labelZh": "攀爬工具",
+      "summaryZh": "每次友方激活可选择：向上攀爬垂直距离视为 2″，或跳落时忽略垂直距离。"
+    },
+    "VOT-HKS-DO-A-BR": {
+      "teamId": "VOT-HKS",
+      "labelZh": "格斗家",
+      "summaryZh": "近战或反击时：敌方不能协助；残废前可用一次未结算成功出击；普通伤害 ≥4 时伤害 -1。"
+    },
+    "VOT-HKS-DO-KS": {
+      "teamId": "VOT-HKS",
+      "labelZh": "拳环重击",
+      "summaryZh": "1AP：将控制范围内一名敌军最多移动 3″，造成 D3+1 伤害；若 D3=3 则其 APL -1 至下次激活结束；随后可免费冲锋（移动不超过 3″）。"
+    },
+    "VOT-HKS-ET": {
+      "teamId": "VOT-HKS",
+      "labelZh": "挖掘工具",
+      "summaryZh": "友方执行拾取标记行动少消耗 1AP，且只需争夺标记而无需控制。"
+    },
+    "VOT-HKS-GRN-A-GRN": {
+      "teamId": "VOT-HKS",
+      "labelZh": "掷弹兵",
+      "summaryZh": "可使用破片、穿甲、烟雾与震荡手雷且不计入装备次数限制；使用破片/穿甲手雷时命中属性 +1。"
+    },
+    "VOT-HKS-GRN-SMK": {
+      "teamId": "VOT-HKS",
+      "labelZh": "烟雾手雷",
+      "summaryZh": "1AP：在 6″ 内可见处放置烟雾标记，形成 1″ 烟雾遮蔽区并降低穿刺；下个战略阶段就绪步骤掷 D3 消散。"
+    },
+    "VOT-HKS-GRN-V3UG": {
+      "teamId": "VOT-HKS",
+      "labelZh": "Bayr-3 多用途手雷",
+      "summaryZh": "1AP：在 6″ 内可见处放置多用途手雷标记；3″ 内特工拾取/任务行动 +1AP；下个战略阶段就绪步骤掷 D3 消散。"
+    },
+    "VOT-HKS-JMP-A-JP": {
+      "teamId": "VOT-HKS",
+      "labelZh": "跳跃背包",
+      "summaryZh": "执行移动行动时可飞行：移出后重置于原位置水平移动属性距离内（冲刺 3″，冲锋不增加距离）。"
+    },
+    "VOT-HKS-KL-JAM": {
+      "teamId": "VOT-HKS",
+      "labelZh": "系统干扰",
+      "summaryZh": "1AP：使可见敌军获得系统干扰指示物；带指示物敌军须在无指示物敌军消耗后再激活，激活时移除指示物。"
+    },
+    "VOT-HKS-KL-SIG": {
+      "teamId": "VOT-HKS",
+      "labelZh": "传讯",
+      "summaryZh": "1AP 支援：选择另一名友方炉心打捞者，直至其下次激活结束 APL +1。"
+    },
+    "VOT-HKS-KOG-A-TAC": {
+      "teamId": "VOT-HKS",
+      "labelZh": "战术家",
+      "summaryZh": "战略计划：放置进攻或防御标记；进攻标记 3″ 内敌军让友军武器获平衡；防御标记 3″ 内友军被射击可重掷防御骰；下个战略阶段就绪步骤移除。"
+    },
+    "VOT-HKS-KOG-AA": {
+      "teamId": "VOT-HKS",
+      "labelZh": "加速分析",
+      "summaryZh": "1AP：移除场上进攻/防御标记，并在杀戮区内放置新的进攻或防御标记。"
+    },
+    "VOT-HKS-LOK-PSS": {
+      "teamId": "VOT-HKS",
+      "labelZh": "多光谱扫描",
+      "summaryZh": "1AP：放置扫描标记；友方对其 3″ 内敌军射击时远程武器获精准 1 与集中；下次激活/残废/再次执行时移除。"
+    },
+    "VOT-HKS-LOK-SPT": {
+      "teamId": "VOT-HKS",
+      "labelZh": "标定",
+      "summaryZh": "1AP 支援：标定可见敌军至本轮结束；3″ 内友方对其射击时获追踪轻型且该敌军不可被遮蔽。"
+    },
+    "VOT-HKS-LUG-A-IGI": {
+      "teamId": "VOT-HKS",
+      "labelZh": "我来搞定",
+      "summaryZh": "每次该特工激活限一次：执行任务行动少消耗 1AP。"
+    },
+    "VOT-HKS-LUG-A-WS": {
+      "teamId": "VOT-HKS",
+      "labelZh": "装备齐全",
+      "summaryZh": "可额外选择 1 项装备，并在第一个战略阶段就绪步骤额外获得 1CP。"
+    },
+    "VOT-HKS-MDC-A-MDC": {
+      "teamId": "VOT-HKS",
+      "labelZh": "医疗兵！",
+      "summaryZh": "每转折点首次：3″ 内可见友方将残废时可救下并保留 1W，随后免费冲刺进入控制范围；双方 APL -1 至各自下次激活结束。"
+    },
+    "VOT-HKS-MDC-MDK": {
+      "teamId": "VOT-HKS",
+      "labelZh": "医疗包",
+      "summaryZh": "1AP：控制范围内一名受伤友方回复至多 2D3 耐伤；不能是本周转点已被「医疗兵！」救过者。"
+    },
+    "VOT-HKS-PK": {
+      "teamId": "VOT-HKS",
+      "labelZh": "等离子匕首",
+      "summaryZh": "友方炉心打捞者获得等离子匕首近战武器（医疗兵使用其更佳原生版本）。"
+    },
+    "VOT-HKS-S-NK": {
+      "teamId": "VOT-HKS",
+      "labelZh": "需求尚存",
+      "summaryZh": "1CP 战略计谋：所选标记控制判定时争夺友方 APL 总和视为 +1；位于其 3″ 内友军近战攻击 +1（上限 4，已达 4 获平衡）。"
+    },
+    "VOT-HKS-S-PFP": {
+      "teamId": "VOT-HKS",
+      "labelZh": "近距离火力",
+      "summaryZh": "1CP 战略计谋：射击 6″ 内敌军时友军远程武器命中属性 +1（最多 3+）。"
+    },
+    "VOT-HKS-S-TE": {
+      "teamId": "VOT-HKS",
+      "labelZh": "苦尽甘来",
+      "summaryZh": "1CP 战略计谋：所选目标点/任务标记 3″ 内敌军视为额外拥有 1 枚仇恨指示物。"
+    },
+    "VOT-HKS-S-WD": {
+      "teamId": "VOT-HKS",
+      "labelZh": "锻造防御",
+      "summaryZh": "1CP 战略计谋：被射击的友方炉心打捞者防御仅掷出 ≤1 成功时，可将一枚失败保留为普通成功。"
+    },
+    "VOT-HKS-T-ETA": {
+      "teamId": "VOT-HKS",
+      "labelZh": "为利益而战",
+      "summaryZh": "1CP 交战计谋：攻击控制目标点或己方任务标记的敌军时，可重掷任意攻击骰。"
+    },
+    "VOT-HKS-T-ST": {
+      "teamId": "VOT-HKS",
+      "labelZh": "坚韧",
+      "summaryZh": "1CP 交战计谋：收集防御骰时，将攻击方保留的关键成功转为普通成功（已结算武器规则不受影响）。"
+    },
+    "VOT-HKS-T-TAAW": {
+      "teamId": "VOT-HKS",
+      "labelZh": "先祖在上",
+      "summaryZh": "1CP 交战计谋：激活期间获得一次免费射击或近战行动，并忽略伤损对武器属性的修正。"
+    },
+    "VOT-HKS-T-WI": {
+      "teamId": "VOT-HKS",
+      "labelZh": "值得一搏",
+      "summaryZh": "1CP 交战计谋：友方炉心打捞者残废时，移除前可执行一次免费任务行动。"
+    },
+    "VOT-HKS-TA-GR": {
+      "teamId": "VOT-HKS",
+      "labelZh": "仇恨",
+      "summaryZh": "敌方特工残废友方炉心打捞者时获得一枚己方仇恨指示物；友方对其射击/近战/反击时可按指示物将普通成功保留为关键成功。"
+    },
+    "VOT-HKS-TH-A-EOTA": {
+      "teamId": "VOT-HKS",
+      "labelZh": "先祖之眼",
+      "summaryZh": "战略计划：选择 1 名敌方特工（若有 3 名以上友方炉心打捞者已残废则为至多 2 名），使其获得己方仇恨指示物。"
+    },
+    "VOT-HKS-TH-A-WC": {
+      "teamId": "VOT-HKS",
+      "labelZh": "织盾符冠",
+      "summaryZh": "每场战斗限一次：当一枚攻击骰对该特工造成普通伤害时，可忽略那次伤害。"
+    },
+    "VOT-HKS-WAR-A-SS": {
+      "teamId": "VOT-HKS",
+      "labelZh": "保护打捞物",
+      "summaryZh": "争夺目标点或己方任务标记时，每次序列可将一次成功造成的伤害 -1。"
+    },
+    "VOT-HKS-WOC": {
+      "teamId": "VOT-HKS",
+      "labelZh": "所有权令状",
+      "summaryZh": "每场战斗限一次：争夺两个以上目标点后，在先手拼骰后可重掷己方骰子。"
+    },
+    "WR-CHAOS-PM-POISON": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "毒素",
+      "summaryZh": "导致伤害后目标获得己方毒素标识；带己方毒素标识的敌人在激活时受到 1 点伤害。"
+    },
+    "WR-CHAOS-PM-TOXIC": {
+      "teamId": "CHAOS-PM",
+      "labelZh": "剧毒",
+      "summaryZh": "若目标在行动开始时已有己方毒素标识，该武器两项伤害属性各 +1。"
+    }
+  },
+  "choices": {
+    "aggressive": {
+      "teamId": "IMP-AOD",
+      "labelZh": "猛攻（近战获「撕裂」）",
+      "detailZh": "激进：近战武器获「撕裂」（保留暴击时，1 枚普通成功升级为暴击）"
+    },
+    "assault": {
+      "teamId": "IMP-AOD",
+      "labelZh": "突击条令（近战/反击获「平衡」）",
+      "detailZh": "突击条令：近战或反击时，近战武器获「平衡」（重掷 1 枚攻击骰）"
+    },
+    "bou-hit": {
+      "teamId": "TAU-SB",
+      "labelZh": "忽略受创命中惩罚",
+      "detailZh": "直到本次激活结束，忽略受创状态对武器命中属性的修正。"
+    },
+    "bou-move": {
+      "teamId": "TAU-SB",
+      "labelZh": "忽略受创移动惩罚",
+      "detailZh": "直到本次激活结束，忽略受创状态对移动属性的修正。"
+    },
+    "devastator": {
+      "teamId": "IMP-AOD",
+      "labelZh": "毁灭条令（>6″ 射击获「平衡」）",
+      "detailZh": "毁灭条令：对 >6″ 目标射击时，远程武器获「平衡」（重掷 1 枚攻击骰）"
+    },
+    "dig-in": {
+      "teamId": "IMP-DKK",
+      "labelZh": "坚守阵地！（掩护重掷防御）",
+      "detailZh": "掘壕！：受射击且保留掩护豁免时，防御骰获「无休」"
+    },
+    "dueller": {
+      "teamId": "IMP-AOD",
+      "labelZh": "决斗家（普通可格挡关键）",
+      "detailZh": "决斗者：近战中己方 1 枚普通成功即可格挡敌方 1 枚暴击"
+    },
+    "fix-bayonets": {
+      "teamId": "IMP-DKK",
+      "labelZh": "上刺刀！（近战获「无休」）",
+      "detailZh": "上刺刀！：本轮己方近战武器获「无休」（可重掷全部相同点数的失败骰）"
+    },
+    "hardy": {
+      "teamId": "IMP-AOD",
+      "labelZh": "强健（5+ 关键防御）",
+      "detailZh": "顽强：受射击时防御骰 5+ 即视为暴击防御成功"
+    },
+    "mobile": {
+      "teamId": "IMP-AOD",
+      "labelZh": "机动（后撤 -1AP / 控区可冲锋）",
+      "detailZh": "机动：后撤 -1 AP（降至 1 AP），且可从敌方控制范围中直接冲锋"
+    },
+    "move-move-move": {
+      "teamId": "IMP-DKK",
+      "labelZh": "冲！冲！冲！（转移移动 +1″）",
+      "detailZh": "前进！前进！前进！：本轮执行转移（Reposition）移动力 +1″"
+    },
+    "resolute": {
+      "teamId": "IMP-AOD",
+      "labelZh": "坚决（无视 APL 修正与震荡）",
+      "detailZh": "坚定：无视负向 APL 修正，且无视敌方「震荡」弃骰"
+    },
+    "sharpshooter": {
+      "teamId": "IMP-AOD",
+      "labelZh": "神射手（爆矢获精准 1 与严重）",
+      "detailZh": "神射手：本激活未执行非冲刺移动时，爆弹武器获「精准 1」与「严重」"
+    },
+    "siege-specialist": {
+      "teamId": "IMP-AOD",
+      "labelZh": "攻城战专家（远程集中 / 禁敌协助）",
+      "detailZh": "攻城专家：远程武器获「饱和」（无视掩护保底），近战否定敌方协助"
+    },
+    "soul-harvest-apl": {
+      "teamId": "AEL-MND",
+      "labelZh": "灵魂收割 · APL +1",
+      "detailZh": "花费 1 点灵魂收割点，为当前激活的己方曼德拉增加 1 点 APL 属性直至战斗结束。"
+    },
+    "soul-harvest-heal": {
+      "teamId": "AEL-MND",
+      "labelZh": "灵魂收割 · 回复 2D3 耐伤",
+      "detailZh": "花费 1 点灵魂收割点，为当前激活的己方曼德拉回复 2D3 点失去的耐伤。"
+    },
+    "soulstrike": {
+      "teamId": "AEL-MND",
+      "labelZh": "魂击（Soulstrike）",
+      "detailZh": "防御骰以目标 APL 判定：1 必为暴击，6 必失败，其余小于等于 APL 为普通成功。"
+    },
+    "stealthy": {
+      "teamId": "IMP-AOD",
+      "labelZh": "隐匿（掩护豁免强化）",
+      "detailZh": "隐秘：保留掩护豁免时可改留 1 暴防或 2 普防"
+    },
+    "tactical": {
+      "teamId": "IMP-AOD",
+      "labelZh": "战术条令（≤6″ 射击获「平衡」）",
+      "detailZh": "战术条令：对 ≤6″ 目标射击时，远程武器获「平衡」（重掷 1 枚攻击骰）"
+    },
+    "take-aim": {
+      "teamId": "IMP-DKK",
+      "labelZh": "瞄准！（远程获「无休」）",
+      "detailZh": "瞄准！：本轮己方远程武器获「无休」（可重掷全部相同点数的失败骰）"
+    },
+    "tau-sb-xm-torrent-2": {
+      "teamId": "TAU-SB",
+      "labelZh": "洪流 2″",
+      "detailZh": "直到本次行动结束，速射炮（扫射）获得「洪流 2″」。"
+    },
+    "tau-sb-xm-torrent-3": {
+      "teamId": "TAU-SB",
+      "labelZh": "洪流 3″（至多 1 个次要目标）",
+      "detailZh": "直到本次行动结束，速射炮（扫射）获得「洪流 3″」，但最多选择 1 个次要目标。"
+    }
+  },
+  "battlefieldNames": {
+    "AEL-MND": {
+      "stripPrefixes": [
+        "曼德拉"
+      ],
+      "opShortNames": {
+        "AEL-MND-NF": "暗夜恶魔",
+        "AEL-MND-COTF": "夺肢者",
+        "AEL-MND-ABS": "潜渊者",
+        "AEL-MND-DM": "挽歌之喉",
+        "AEL-MND-SW": "织影者",
+        "AEL-MND-WAR": "战士"
+      }
+    },
+    "CHAOS-PM": {
+      "stripPrefixes": [
+        "瘟疫战士"
+      ],
+      "replacements": {
+        "瘟疫战士勇士": "勇士",
+        "恶瘟投放者": "投放者",
+        "瘟疫战士士兵": "掷弹兵",
+        "瘟疫战士斗士": "斗士",
+        "瘟疫战士重炮手": "重炮手",
+        "瘟疫战士持徽手": "持徽手",
+        "瘟疫战士掷弹兵": "战士"
+      },
+      "opShortNames": {
+        "CHAOS-PM-CHAMP": "勇士",
+        "CHAOS-PM-MAL": "投放者",
+        "CHAOS-PM-BOMB": "掷弹兵",
+        "CHAOS-PM-FTR": "斗士",
+        "CHAOS-PM-HGNR": "重炮手",
+        "CHAOS-PM-IB": "持徽手",
+        "CHAOS-PM-WAR": "战士"
+      }
+    },
+    "IMP-AOD": {
+      "stripPrefixes": [
+        "星际战士"
+      ],
+      "replacements": {
+        "突击仲裁者掷弹兵": "掷弹兵",
+        "仲裁者": ""
+      }
+    },
+    "IMP-DKK": {
+      "stripPrefixes": [
+        "死亡军团"
+      ]
+    },
+    "IMP-KAS": {
+      "stripPrefixes": [
+        "卡舍津"
+      ],
+      "replacements": {
+        "战斗医疗兵": "医疗兵"
+      }
+    },
+    "NEC-HIER": {
+      "stripPrefixes": [
+        "歼灭者"
+      ]
+    },
+    "ORK-KOM": {
+      "stripPrefixes": [
+        "特种兵"
+      ],
+      "replacements": {
+        "特种兵头目强蛮人": "头目",
+        "特种兵炸弹跳跳": "跳跳",
+        "特种兵地精": "地精",
+        "特种兵劈砍小子": "劈砍",
+        "特种兵破防小子": "破防",
+        "特种兵狙击小子": "狙击",
+        "特种兵突突小子": "突突",
+        "特种兵通讯小子": "通讯",
+        "特种兵喷火小子": "喷火",
+        "特种兵火箭小子": "火箭"
+      },
+      "opShortNames": {
+        "ORK-KOM-NOB": "头目",
+        "ORK-KOM-BOY": "小子",
+        "ORK-KOM-GROT": "地精",
+        "ORK-KOM-SLS": "劈砍",
+        "ORK-KOM-BRC": "破防",
+        "ORK-KOM-SNP": "狙击",
+        "ORK-KOM-DAK": "突突",
+        "ORK-KOM-COMMS": "通讯",
+        "ORK-KOM-BRN": "喷火",
+        "ORK-KOM-RKT": "火箭",
+        "ORK-KOM-SQUIG": "跳跳"
+      }
+    },
+    "TAU-SB": {
+      "stripPrefixes": [
+        "XV26 ",
+        "XV26",
+        "MV15 ",
+        "MV75 "
+      ],
+      "replacements": {
+        "火炮无人机": "火炮机",
+        "标记无人机": "标记机"
+      }
+    },
+    "VOT-HKS": {
+      "stripPrefixes": [
+        "炉心"
+      ],
+      "opShortNames": {
+        "VOT-HKS-TH": "头领",
+        "VOT-HKS-DO": "重拳士",
+        "VOT-HKS-MDC": "医疗兵",
+        "VOT-HKS-GRN": "掷弹兵",
+        "VOT-HKS-GNR": "炮手",
+        "VOT-HKS-JMP": "跳跃兵",
+        "VOT-HKS-KL": "通讯兵",
+        "VOT-HKS-KOG": "思考士",
+        "VOT-HKS-LOK": "锁定士",
+        "VOT-HKS-LUG": "搬运士",
+        "VOT-HKS-WAR": "战士"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+Data compilation and Chinese localization in this repository (the `data/` directory)
+are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International License (CC BY-NC-SA 4.0).
+
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Exceptions and clarifications:
+
+- Artwork under `art/` is NOT covered by this license. Copyright in official
+  artwork, names, and rules text belongs to Games Workshop Ltd. and its licensors;
+  it is included here for non-commercial fan use only. AI-generated fan artwork
+  is provided for the same non-commercial fan purpose.
+- Original rules text and official names reproduced in `data/` are the property
+  of their respective rights holders and are not licensed by this repository.
+- This repository is unofficial and is not affiliated with or endorsed by
+  Games Workshop Ltd.
+
+Provided "as is", without warranty of any kind.

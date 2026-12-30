@@ -1,0 +1,659 @@
+{
+  "killteamId": "AEL-MND",
+  "factionId": "AEL",
+  "nameEn": "Mandrakes",
+  "version": "November '26",
+  "season": "BHETA-DECIMA",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Recon"
+  ],
+  "compositionEn": "A MANDRAKE kill team is composed of:\n\n- 1 MANDRAKE Nightfiend\n- 8 MANDRAKE operatives selected from the following list:  \n  - Abyssal\n  - Chooser of the Flesh\n  - Dirgemaw\n  - Shadeweaver\n  - Warrior\n\nOther than Warrior operatives, your kill team can only include each operative once.",
+  "operatives": [
+    {
+      "id": "AEL-MND-NF",
+      "nameEn": "Mandrake Nightfiend",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "LEADER",
+        "NIGHTFIEND"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28,
+        "shortMm": 28,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.1,
+        "silhouetteWidthMm": 33.1,
+        "headHeightMm": 37.48,
+        "torsoRadiusMm": 11.92,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-MND-NF-BB-0",
+          "weaponId": "AEL-MND-NF-BB",
+          "nameEn": "Baleblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-NF-HB-0",
+          "weaponId": "AEL-MND-NF-HB",
+          "nameEn": "Huskblade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-MND-NF-A-HW",
+          "nameEn": "Harrowing Whispers",
+          "textEn": "Whenever your opponent would activate an enemy operative within 6\" of this operative, you can roll one die (you cannot do so if you already interrupted that operative's activation with this rule or the DIRGEMAW operative's Haunting Focus additional rule during this turning point).\r If the result is higher than the enemy operative's APL stat, they cannot activate it during this activation.\r If there are no other enemy operatives eligible to be activated, this rule has no effect.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-MND-NF-A-OUB",
+          "nameEn": "Oubliex",
+          "textEn": "Whenever this operative is readied, or if this operative incapacitates an enemy with its huskblade, its Oubliex becomes active.\nWhenever its oubliex is active and an attack dice would inflict damage on this operative, you can roll one d6, on a 5+ ignore the damage inflicted from that attack dice and the oubliex is no longer active.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ael-mnd-nf.webp?v=c6ede687",
+      "miniUrl": "/art/miniatures/ael-mnd-nf.webp?v=c2ca95b2"
+    },
+    {
+      "id": "AEL-MND-COTF",
+      "nameEn": "Mandrake Chooser Of The Flesh",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "CHOOSER OF THE FLESH"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28,
+        "shortMm": 28,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 41,
+        "silhouetteWidthMm": 43.5,
+        "headHeightMm": 34.85,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-MND-COTF-BB-0",
+          "weaponId": "AEL-MND-COTF-BB",
+          "nameEn": "Baleblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-COTF-BBL-0",
+          "weaponId": "AEL-MND-COTF-BBL",
+          "nameEn": "Baleblade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-MND-COTF-A-PC",
+          "nameEn": "Part Collector",
+          "textEn": "Whenever an enemy operative performs the Fall Back action while within control range of this operative, you can use this rule. If you do, inflict 2D3 damage on that enemy operative before it moves.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-MND-COTF-A-SH",
+          "nameEn": "Soul Harvest",
+          "textEn": "Whenever an enemy operative is incapacitated as a result of this operative's Part Collector rule or Baleblade, you gain 1 Soul Harvest point, or 2 if the enemy operative had an APL stat of 3 or more.\nWhenever a friendly MANDRAKE operative is activated, you can spend 1 of your Soul Harvest points to either add 1 to its APL stat until the end of the battle, or to have it regain 2D3 lost wounds.\nNote you can spend your Soul Harvest points even if this operative is incapacitated.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ael-mnd-cotf.webp?v=8a0dadf1",
+      "miniUrl": "/art/miniatures/ael-mnd-cotf.webp?v=a5268bd0"
+    },
+    {
+      "id": "AEL-MND-ABS",
+      "nameEn": "Mandrake Abyssal",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "ABYSSAL"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28,
+        "shortMm": 28,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.5,
+        "silhouetteWidthMm": 31,
+        "headHeightMm": 32.73,
+        "torsoRadiusMm": 11.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-MND-ABS-BS-0",
+          "weaponId": "AEL-MND-ABS-BS",
+          "nameEn": "Balesurge",
+          "profileNameEn": "Blast",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-ABS-BS-1",
+          "weaponId": "AEL-MND-ABS-BS",
+          "nameEn": "Balesurge",
+          "profileNameEn": "Burn",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-ABS-GSB-0",
+          "weaponId": "AEL-MND-ABS-GSB",
+          "nameEn": "Glimmersteel Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-MND-ABS-A-BF",
+          "nameEn": "Balefire",
+          "textEn": "Whenever a friendly MANDRAKE operative is shooting an enemy operative that has one of your Balefire tokens add 1 to both DMG stats of that friendly operative's ranged weapons and they have the Saturate weapon rule.\nWhenever an operative is shooting a friendly MANDRAKE operative that has one of your Balefire tokens, subtract 1 from both DMG stats of that operative's ranged weapons (to a minimum of 1).",
+          "apCost": null
+        },
+        {
+          "id": "AEL-MND-ABS-WIB",
+          "nameEn": "Wreathe In Balefire",
+          "textEn": "Select one operative visible to this operative that does not have one of your Balefire tokens.\nUntil the start of this operative's next activation, until it is incapacitated, or until it performs this action again (Whichever comes first), that selected operative gains one of your Balefire tokens.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ael-mnd-abs.webp?v=beb19438",
+      "miniUrl": "/art/miniatures/ael-mnd-abs.webp?v=18c6a9b2"
+    },
+    {
+      "id": "AEL-MND-DM",
+      "nameEn": "Mandrake Dirgemaw",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "DIRGEMAW"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28,
+        "shortMm": 28,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.4,
+        "silhouetteWidthMm": 33.5,
+        "headHeightMm": 33.49,
+        "torsoRadiusMm": 12.06,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-MND-DM-BB-0",
+          "weaponId": "AEL-MND-DM-BB",
+          "nameEn": "Baleblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-DM-HS-0",
+          "weaponId": "AEL-MND-DM-HS",
+          "nameEn": "Horrifying Scream",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 2,
+          "normalDmg": 2,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-SEEK",
+              "param": "Light"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            },
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-DM-GSB-0",
+          "weaponId": "AEL-MND-DM-GSB",
+          "nameEn": "Glimmersteel Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-MND-DM-A-HF",
+          "nameEn": "Haunting Focus",
+          "textEn": "Select one enemy operative.\r Until the ready step of the next strategy phase, it gains your Haunting Focus token.\r The next time your opponent would activate an enemy operative that has your Haunting Focus token, if this operative is ready, you can activate this operative first (you cannot do so if you also rolled to prevent that operative's activation with the NIGHTFIEND operative's Harrowing Whispers additional rule during this Turning Point).\r If you do, during that activation, this operative must fight against or shoot against that enemy operative, and cannot do so against any other enemy operatives until it does (if this is not possible, the activation is cancelled).\r After completing this operative's activation, your opponent activates that enemy operative (if possible), or activates a different enemy operative if they can't.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-MND-DM-PP",
+          "nameEn": "Pareidolic Projection",
+          "textEn": "Select one enemy operative that is a valid target for this operative or is WITHIN SHADOW.\nUntil the start of this operative's next activation, until it is incapacitated, or until it performs this action again (whichever comes first),\nworsen the HIT stat of that enemy operative's weapons by 1 and subtract 2\" from its Move stat (these are not cumulative with being injured).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ael-mnd-dm.webp?v=9ddd6823",
+      "miniUrl": "/art/miniatures/ael-mnd-dm.webp?v=c8c40d88"
+    },
+    {
+      "id": "AEL-MND-SW",
+      "nameEn": "Mandrake Shadeweaver",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "SHADEWEAVER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28,
+        "shortMm": 28,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.5,
+        "silhouetteWidthMm": 32.6,
+        "headHeightMm": 32.73,
+        "torsoRadiusMm": 11.74,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-MND-SW-BB-0",
+          "weaponId": "AEL-MND-SW-BB",
+          "nameEn": "Baleblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-SW-GSB-0",
+          "weaponId": "AEL-MND-SW-GSB",
+          "nameEn": "Glimmersteel Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-MND-SW-A-SPRT",
+          "nameEn": "Shadow Portal",
+          "textEn": "Whenever this operative performs the Reposition action using a SHADOW PASSAGE, you can use this rule.\nIf you do so, remove your Shadow Portal markers from the killzone (if any), then place one of your Shadow Portal markers within this operative's control range before it is removed\nand one within its control range after it is set up.  \n\nEach friendly MANDRAKE operative can use a SHADOW PASSAGE each turning point (taking precedence over one operative once per turning point)\nif one of your Shadow Portal markers is within that operative's control range when it is removed, and the other when it is set up.\nNote that friendly operatives can do this even if this operative has been incapacitated, and doing so does not prevent the operative from using a SHADOW PASSAGE in the normal manner.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-MND-SW-WD",
+          "nameEn": "Weave Darkness",
+          "textEn": "Remove your Weave Darkness marker from the killzone (if any).\nThen place your Weave Darkness marker visible to this operative, or on vantage terrain of a feature visible to this operative.\nThat marker creates an area of smoke with the same size and effects of a smoke grenade, except you do not remove it during the following turning point.\nIf this operative is incapacitated, remove your Weave Darkness marker from the killzone.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ael-mnd-sw.webp?v=84e64dde",
+      "miniUrl": "/art/miniatures/ael-mnd-sw.webp?v=8cd15a1c"
+    },
+    {
+      "id": "AEL-MND-WAR",
+      "nameEn": "Mandrake Warrior",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "MANDRAKE",
+        "AELDARI",
+        "DRUKHARI",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28,
+        "shortMm": 28,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.3,
+        "silhouetteWidthMm": 42.5,
+        "headHeightMm": 37.65,
+        "torsoRadiusMm": 15.3,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-MND-WAR-BB-0",
+          "weaponId": "AEL-MND-WAR-BB",
+          "nameEn": "Baleblast",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-AEL-MND-SOULSTRIKE"
+            }
+          ]
+        },
+        {
+          "id": "AEL-MND-WAR-GSB-0",
+          "weaponId": "AEL-MND-WAR-GSB",
+          "nameEn": "Glimmersteel Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-MND-WAR-A-SW",
+          "nameEn": "Shadow Warrior",
+          "textEn": "Whenever this operative is WITHIN SHADOW, add 1 to the critical damage stat of its Glimmersteel Blade.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ael-mnd-war.webp?v=444e4a0d",
+      "miniUrl": "/art/miniatures/ael-mnd-war.webp?v=3d78ffb1"
+    }
+  ],
+  "ploys": [
+    {
+      "id": "AEL-MND-S-BITD",
+      "type": "strategy",
+      "nameEn": "Blade in the Dark",
+      "textEn": "Each friendly MANDRAKE operative can perform the Charge action while it has a Conceal order if it starts or ends that action WITHIN SHADOW.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-S-CH",
+      "type": "strategy",
+      "nameEn": "Creeping Horror",
+      "textEn": "After each enemy operative's activation, before the next operative is activated, you can perform a free Dash action with one friendly MANDRAKE operative that has a Conceal order if it starts and ends that action WITHIN SHADOW.\nYou cannot use this ploy during the first turning point, and each friendly operative can only be selected for this ploy once per turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-S-GS",
+      "type": "strategy",
+      "nameEn": "Gloaming Shroud",
+      "textEn": "Whenever an operative is shooting a friendly MANDRAKE operative that is WITHIN SHADOW, you can retain one of your defence dice as a normal success without rolling it (In addition to a cover save, if any).",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-S-IN",
+      "type": "strategy",
+      "nameEn": "Inescapable Nightmare",
+      "textEn": "Whenever a friendly MANDRAKE operative is shooting, fighting or retaliating, if it is WITHIN SHADOW you can re-roll one of your attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-T-NWTH",
+      "type": "firefight",
+      "nameEn": "Nowhere to Hide",
+      "textEn": "Use this firefight ploy during a friendly MANDRAKE operative's activation, when it performs an action in which it moves.\r Until the end of that activation, that operative can move through parts of terrain features as if they were not there, but it cannot move more than its Move stat if it's the Charge action and must end those moves in a location it can be placed.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-T-SB",
+      "type": "firefight",
+      "nameEn": "Shadow's Bite",
+      "textEn": "Use this firefight ploy when an enemy operative performs the Fight action in an activation in which it has performed the Charge action,\nand selects a friendly MANDRAKE operative WITHIN SHADOW to fight against.\nIn the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e, defender instead of attacker).",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-T-SF",
+      "type": "firefight",
+      "nameEn": "Soul Feast",
+      "textEn": "Use this firefight ploy when a friendly MANDRAKE operative is shooting against, fighting against or retaliating against an enemy operative within 6\" of it, at the end of the Resolve Attack Dice Step.\nThat friendly operative regains a number of lost wounds equal to that enemy operative's APL stat, multiplied by the number of your attack dice that inflicted damage during that sequence.\nExcess attack dice are ignore (i.e, if the enemy operative is incapacitated before remaining attack dice are resolved).  \n\nYou cannot use this ploy if that friendly MANDRAKE operative is incapacitated.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-MND-T-SOOS",
+      "type": "firefight",
+      "nameEn": "Slither Out Of Sight",
+      "textEn": "Use this firefight ploy at the end of any operative's activation.\nSelect one friendly MANDRAKE operative that has an Engage order and is WITHIN SHADOW.\nChange that operative's order to Conceal.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "AEL-MND-BD",
+      "nameEn": "Bone Darts",
+      "textEn": "Once per turning point, a friendly MANDRAKE operative can use the following ranged weapon:"
+    },
+    {
+      "id": "AEL-MND-CS",
+      "nameEn": "Chain Snare",
+      "textEn": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly MANDRAKE operative,\nif no other enemy operatives are within that friendly operative's control range, you can use this rule.\nIf you do, roll 2D6, or 1D6 if that enemy operative has a higher Wounds stat than that friendly operative.\nIf any result is a 4+, that enemy operative cannot perform that action during that activation/counteraction (no AP are spent on it), and you cannot use this rule again during this turning point."
+    },
+    {
+      "id": "AEL-MND-SG",
+      "nameEn": "Shadow Glyph",
+      "textEn": "Once per turning point, when a friendly MANDRAKE operative is activated WITHIN SHADOW, you can use this rule.\r If you do, until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\"."
+    },
+    {
+      "id": "AEL-MND-SGM",
+      "nameEn": "Soul Gem",
+      "textEn": "Once per turning point, when a friendly MANDRAKE operative is performing the Shoot action and you select a Baleblast, you can use this rule.\nIf you do, until the end of that action, that weapon has the Blast 1\" rule."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "AEL-MND-TA-WISH",
+      "nameEn": "Within Shadow",
+      "textEn": "An operative is WITHIN SHADOW if any of the following are true:\n\n- It is within 1\" of Heavy Terrain that is not lower than it.\n- Any part of its base is underneath Vantage terrain.\n- A Shadow Portal marker is within its control range (See SHADEWEAVER operative).\n"
+    },
+    {
+      "id": "AEL-MND-TA-UMEN",
+      "nameEn": "Umbral Entities",
+      "textEn": "Whenever an operative is shooting a friendly MANDRAKE operative, ignore the Piercing weapon rule. Whenever a friendly MANDRAKE operative is WITHIN SHADOW, improve its Save stat by 1."
+    },
+    {
+      "id": "AEL-MND-TA-SHPA",
+      "nameEn": "Shadow Passage",
+      "textEn": "Once per turning point, one friendly MANDRAKE operative WITHIN SHADOW can use a SHADOW PASSAGE when it performs the reposition action.\r If it does, do not move it. Instead, remove it from the killzone and set it back up WITHIN SHADOW.\r When you set it back up it cannot:\r \r - Be within control range of an enemy operative.\r - Be a valid target for an enemy operative.\r - Perform the shoot or fight action until the start of the next turning point.\r "
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-AEL-MND-SOULSTRIKE",
+      "nameEn": "Soulstrike",
+      "textEn": "Successful defence dice are determined differently. Each result that is equal to or less than the target's APL stat is a success and is retained.\nEach result that is higher than the target's APL stat is a fail and is discarded.\nEach result of a 1 is always a critical success. Each other success is a normal success. Each result of 6 is always a fail.\nIf the operative doesn't have an APL stat (e.g. NEMESIS operatives), treat its APL stat as 4 for the purposes of these rules.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "0b78146dbecd22f32676ae65ab3d252f96458847c0dec62dec483639fee72d85"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "22d96d2623ce1e68e07558198264ebcde4ce8dc62c9f3fe14424e73b056a359e",
+    "version": "November '26",
+    "compositionHash": "b0edc6b2f6e6dc88eafe42e37fa17cd7443add9e7ef0bd9f22ad1868aa1fcc19"
+  }
+}

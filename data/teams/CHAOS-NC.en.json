@@ -1,0 +1,1050 @@
+{
+  "killteamId": "CHAOS-NC",
+  "factionId": "CHAOS",
+  "nameEn": "Nemesis Claw",
+  "version": "June '26",
+  "season": "BHETA-DECIMA",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A NEMESIS CLAW kill team is composed of:\n\n- 1 NEMESIS CLAW Visionary with one of the following options:\n  - Bolt pistol, power fist\n  - Bolt pistol, power maul\n  - Bolt pistol, power weapon\n  - Plasma Pistol, Nostraman Chainblade\n- 5 Nemesis Claw operatives selected from the following list:\n  - Fearmonger\n  - Gunner with one of the following options:\n    - Bolt Pistol, Flamer, Fists\n      - Bolt Pistol, Meltagun, Fists\n      - Bolt Pistol, Plasma Gun, Fists   \n  - Heavy Gunner with one of the following options:\n    - Bolt Pistol, Heavy Bolter, Fists\n    - Bolt Pistol, Missile Launcher, Fists    \n  - Screecher\n  - Skinthief\n  - Ventrilokar\n  - Warrior with one of the following options:\n    - Bolt pistol, Chainsword\n    - Boltgun, Fists\n  \n",
+  "operatives": [
+    {
+      "id": "CHAOS-NC-VIS",
+      "nameEn": "Night Lord Visionary",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 15,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "LEADER",
+        "PSYKER",
+        "VISIONARY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 49.4,
+        "silhouetteWidthMm": 53.7,
+        "headHeightMm": 41.99,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-VIS-BP-0",
+          "weaponId": "CHAOS-NC-VIS-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VIS-PP-0",
+          "weaponId": "CHAOS-NC-VIS-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VIS-PP-1",
+          "weaponId": "CHAOS-NC-VIS-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VIS-NCB-0",
+          "weaponId": "CHAOS-NC-VIS-NCB",
+          "nameEn": "Nostraman Chainblade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VIS-PF-0",
+          "weaponId": "CHAOS-NC-VIS-PF",
+          "nameEn": "Power Fist",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VIS-PM-0",
+          "weaponId": "CHAOS-NC-VIS-PM",
+          "nameEn": "Power Maul",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VIS-PW-0",
+          "weaponId": "CHAOS-NC-VIS-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-NC-VIS-A-PRE",
+          "nameEn": "Prescience",
+          "textEn": "*PSYCHIC*  \r \r In the ready step of each Strategy phase, you gain 1D3 Prescience points.\r At the end of each turning point, discard your Prescience points. You can spend your Prescience points in the Firefight phase as follows (you cannot use each of the following rules more than once per turning point).\r \r - Foreboding: *PSYCHIC* Whenever it is your turn to activate a friendly operative, you can spend 1 of your Prescience points to skip that activation.\r - Portent: *PSYCHIC* Whenever an attack dice inflicts normal damage on this operative, you can spend 1 of your Prescience points to ignore that inflicted damage.\r \r You cannot gain or spend your Prescience points if this operative is incapacitated.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-NC-VIS-PREM",
+          "nameEn": "Premonition",
+          "textEn": "*PSYCHIC* Spend 1 of your Prescience points to gain 1CP.\nThis operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge or Fall Back action (or vice-versa).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-FRM",
+      "nameEn": "Night Lord Fearmonger",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "FEARMONGER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.2,
+        "silhouetteWidthMm": 38.0,
+        "headHeightMm": 44.37,
+        "torsoRadiusMm": 13.68,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-FRM-SCP-0",
+          "weaponId": "CHAOS-NC-FRM-SCP",
+          "nameEn": "Scoped Bolt Pistol",
+          "profileNameEn": "Short Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-FRM-SCP-1",
+          "weaponId": "CHAOS-NC-FRM-SCP",
+          "nameEn": "Scoped Bolt Pistol",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-NC-FRM-TCV-0",
+          "weaponId": "CHAOS-NC-FRM-TCV",
+          "nameEn": "Terrorchem Vial",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-CHAOS-NC-TERRORCHEM"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-FRM-TB-0",
+          "weaponId": "CHAOS-NC-FRM-TB",
+          "nameEn": "Tainted Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-CHAOS-NC-TERRORCHEM"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-NC-FRM-A-TCP",
+          "nameEn": "Terrochem Poison",
+          "textEn": "Whenever an operative that has one of your Terrorchem tokens is activated, inflict 1D3 damage on it.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-NC-FRM-PO",
+          "nameEn": "Poison Objective",
+          "textEn": "Select one objective marker this operative controls to gain one of your Terrorchem tokens.\nIt cannot be an objective marker within control range of an enemy operative, or one that already has one of your Terrorchem tokens.\nThe first time an enemy operative that doesn't have one of your Terrorchem tokens contests that objective marker, that operative gains that Terrorchem token, then inflicts 2D3 damage on it\n(if it is during an action, at the end of that action).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-GNR",
+      "nameEn": "Night Lord Gunner",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.3,
+        "silhouetteWidthMm": 33.8,
+        "headHeightMm": 40.2,
+        "torsoRadiusMm": 12.17,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-GNR-BP-0",
+          "weaponId": "CHAOS-NC-GNR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-GNR-FL-0",
+          "weaponId": "CHAOS-NC-GNR-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-GNR-MG-0",
+          "weaponId": "CHAOS-NC-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-GNR-PG-0",
+          "weaponId": "CHAOS-NC-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-GNR-PG-1",
+          "weaponId": "CHAOS-NC-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-GNR-F-0",
+          "weaponId": "CHAOS-NC-GNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-HGNR",
+      "nameEn": "Night Lord Heavy Gunner",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "HEAVY GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.3,
+        "silhouetteWidthMm": 32.0,
+        "headHeightMm": 37.65,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-HGNR-BP-0",
+          "weaponId": "CHAOS-NC-HGNR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-HGNR-HB-0",
+          "weaponId": "CHAOS-NC-HGNR-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-HGNR-HB-1",
+          "weaponId": "CHAOS-NC-HGNR-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-HGNR-ML-0",
+          "weaponId": "CHAOS-NC-HGNR-ML",
+          "nameEn": "Missile Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-HGNR-ML-1",
+          "weaponId": "CHAOS-NC-HGNR-ML",
+          "nameEn": "Missile Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-HGNR-F-0",
+          "weaponId": "CHAOS-NC-HGNR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-SCR",
+      "nameEn": "Night Lord Screecher",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SCREECHER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.2,
+        "silhouetteWidthMm": 40.1,
+        "headHeightMm": 42.67,
+        "torsoRadiusMm": 14.44,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-SCR-LC-0",
+          "weaponId": "CHAOS-NC-SCR-LC",
+          "nameEn": "Lightning Claws",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-NC-SCR-A-AFC",
+          "nameEn": "Appetite For Cruelty",
+          "textEn": "Whenever this operative is fighting against a wounded enemy operative, this operative's lightning claws gain the Lethal 4+ weapon Rule.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-NC-SCR-A-SCR",
+          "nameEn": "Screecher",
+          "textEn": "Whenever an enemy operative within 3\" of this operative is shooting, fighting or retaliating, your opponent cannot re-roll their attack dice.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-SKT",
+      "nameEn": "Night Lord Skinthief",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "SKINTHIEF"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.5,
+        "silhouetteWidthMm": 51.0,
+        "headHeightMm": 39.52,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-SKT-BP-0",
+          "weaponId": "CHAOS-NC-SKT-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-SKT-NCG-0",
+          "weaponId": "CHAOS-NC-SKT-NCG",
+          "nameEn": "Nostraman Chainglaive",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-NC-SKT-A-FTA",
+          "nameEn": "Flay Them Alive",
+          "textEn": "Once per turning point, when this operative incapacitates an enemy operative within its control range, you can select one other enemy operative visible to and within 6\" of either this operative or the incapacitated operative.\nUntil the start of the next turning point, that other enemy operative cannot control markers or perform the Pick Up Marker or mission actions.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-NC-SKT-A-TOTSP",
+          "nameEn": "Tyrant Of The Skinning Pits",
+          "textEn": "Whenever this operative is fighting or retaliating, Normal and Critical damage of 3 or more inflicts 1 less damage on it.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-VEN",
+      "nameEn": "Night Lord Ventrilokar",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "VENTRILOKAR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 73.3,
+        "silhouetteWidthMm": 52.0,
+        "headHeightMm": 62.3,
+        "torsoRadiusMm": 17.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-VEN-BP-0",
+          "weaponId": "CHAOS-NC-VEN-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-VEN-CS-0",
+          "weaponId": "CHAOS-NC-VEN-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-NC-VEN-A-IB",
+          "nameEn": "Icon Bearer",
+          "textEn": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this is not a change to its APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-NC-VEN-DCM",
+          "nameEn": "Disconcerting Mimicry",
+          "textEn": "*PSYCHIC*\nSelect one enemy operative within 6\" of this operative, then select one of the following for that enemy operative (you can only select each option once per battle):\n- Until the end of the next activation, subtract 1 from its APL stat\n- Change its order\n- Perform a free dash with it (specify the location for your opponent to move it to)\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-NC-WAR",
+      "nameEn": "Night Lord Warrior",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 14,
+      "keywords": [
+        "NEMESIS CLAW",
+        "CHAOS",
+        "HERETIC ASTARTES",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.5,
+        "silhouetteWidthMm": 34.8,
+        "headHeightMm": 39.52,
+        "torsoRadiusMm": 12.53,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-NC-WAR-BP-0",
+          "weaponId": "CHAOS-NC-WAR-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-NC-WAR-BG-0",
+          "weaponId": "CHAOS-NC-WAR-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-NC-WAR-CS-0",
+          "weaponId": "CHAOS-NC-WAR-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-NC-WAR-F-0",
+          "weaponId": "CHAOS-NC-WAR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-NC-WAR-A-CT",
+          "nameEn": "Cruel Tormentor",
+          "textEn": "Whenever this operative is shooting against, fighting against, or retaliating against an injured enemy operative, or an enemy operative that has a wounds stat of 7 or less, its weapons have the Lethal 5+ rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-NC-S-PS",
+      "type": "strategy",
+      "nameEn": "Preysight",
+      "textEn": "Whenever a friendly NEMESIS CLAW operative performs the Shoot action, you can use this rule. If you do, until the end of that action, that friendly operative’s ranged weapons have the Range 6” and Seek Light weapon rules.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-S-RTD",
+      "type": "strategy",
+      "nameEn": "Return To Darkness",
+      "textEn": "One friendly NEMESIS CLAW operative can immediately perform a free Fall Back or Reposition action, but it must end that move with Heavy terrain within its Control range, or any part of its base underneath Vantage terrain.\r In addition, it cannot move more than 4\" during that action and it cannot end that move closer to enemy operatives (in a killzone that uses the close quarters rules, e.g. Killzone: Gallowdark, ignore Wall terrain when determining this).",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-S-TBH",
+      "type": "strategy",
+      "nameEn": "The Black Hunt",
+      "textEn": "Whenever a friendly NEMESIS CLAW operative is shooting against, fighting against or retaliating against a wounded enemy operative, you can re-roll one of your attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-S-WHCFY",
+      "type": "strategy",
+      "nameEn": "We Have Come For You",
+      "textEn": "Whenever a friendly NEMESIS CLAW operative is activated, if the first action it performs during that activation is the Charge action, when it ends its move during that action, you can inflict D3 damage on one enemy operative within its control range.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-T-DF",
+      "type": "firefight",
+      "nameEn": "Dirty Fighter",
+      "textEn": "Use this firefight ploy when a friendly NEMESIS CLAW operative is retaliating, at the start of the Resolve Attack Dice step.\nYou can resolve one of your successes before the normal order. If you do you cannot resolve any other successes during that sequence.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-T-DTTFE",
+      "type": "firefight",
+      "nameEn": "Death To The False Emperor",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly NEMESIS CLAW operative, if it's shooting against, fighting against or retaliating against an enemy operative that has the IMPERIUM keyword. That friendly operative's weapons have the Ceaseless weapon rule until the end of the sequence; if that enemy operative also has the Adeptus Astartes keyword, that friendly operative's weapons have the Relentless weapon rule until the end of that sequence instead.  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)  \n**Relentless:** Can re-roll any or all Attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-T-PFM",
+      "type": "firefight",
+      "nameEn": "Proclivity For Murder",
+      "textEn": "Use this firefight ploy after a friendly NEMESIS CLAW operative incapacitates an enemy operative whin its control range.\nThat friendly operative can immediately perform a free Charge or Dash action (for the former, it cannot move more than 3\") even if it has performed an action that prevents it from performing the Charge or Dash action.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-NC-T-VS",
+      "type": "firefight",
+      "nameEn": "Vox Scream",
+      "textEn": "Use this firefight ploy when your opponent would activate an enemy operative that's visible to a friendly NEMESIS CLAW operative. Roll one D6; if the result is higher than that enemy operative's APL stat, your opponent cannot activate it during this activation; if the result is less than or equal to that enemy operative's APL stat, this ploy isn't used, the CP spent on it is refunded and you cannot use this ploy again during this turning point. If there are no other enemy operatives eligible to be activated, this ploy has no effect.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-NC-CS",
+      "nameEn": "Chain Snare",
+      "textEn": "Whenever an enemy operative would perform the Fall Back action while within control range of a friendly NEMESIS CLAW operative, if no other enemy operatives are within that friendly operative's control range, you can use this rule.\nIf you do, roll 2D6, or 1D6 if that enemy operative has a higher Wounds stat than that friendly operative.\nIf any result is a 4+, that enemy operative cannot perform that action during that activation or counteraction (No AP are spent on it), and you cannot use this rule again during this turning point."
+    },
+    {
+      "id": "CHAOS-NC-CJ",
+      "nameEn": "Comms Jammer",
+      "textEn": "Whenever an enemy operative is within 3\" of a friendly NEMESIS CLAW operative, that enemy operative's APL stat cannot be added to. Note that this does not affect APL stats that have already been changed."
+    },
+    {
+      "id": "CHAOS-NC-FS",
+      "nameEn": "Flayed Skin",
+      "textEn": "Whenever an enemy operative is shooting against, fighting against or retaliating against a friendly NEMESIS CLAW operative within 2\" of it, your opponent cannot re-roll their attack dice results of 1."
+    },
+    {
+      "id": "CHAOS-NC-GT",
+      "nameEn": "Grisly Trophy",
+      "textEn": "Once per Battle, when a friendly NEMESIS CLAW operative incapacitates an enemy operative within 2\" of it, you can use this rule.\nIf you do, that friendly operative gains one of your Grisly Trophy tokens (if it does not already have one).\nWhenever a friendly NEMESIS CLAW operative that has one of your Grisly Trophy tokens is visible to and within 2\" of an enemy operative, subtract 1 from the ATK stat of that enemy operative's weapons."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-NC-TA-AS",
+      "nameEn": "Astartes",
+      "textEn": "During each friendly NEMESIS CLAW operative's activation, it can perform either 2 Shoot actions or 2 Fight actions.\nIf it is 2 shoot actions, a bolt pistol, boltgun or scoped bolt pistol must be selected for at least one of them.\nEach friendly NEMESIS CLAW operative can counteract regardless of its order."
+    },
+    {
+      "id": "CHAOS-NC-TA-INMICL",
+      "nameEn": "In Midnight Clad",
+      "textEn": "Whenever an enemy operative is shooting a friendly NEMESIS CLAW operative, that friendly operative is obscured if both of the following are true:\r \r - It is more than 8\" from enemy operatives it is visible to.\r - It’s within 1\" of Heavy terrain that’s not lower than it, or any part of its base is underneath Vantage terrain.\r "
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-CHAOS-NC-TERRORCHEM",
+      "nameEn": "Terrorchem",
+      "textEn": "In the Resolve Attack Dice step, if you inflict damage with any Critical successes (including as a result of the Devastating weapon rule), the operative this weapon is being used against gains one of your Terrorchem tokens (if it does not already have one).",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "6f771c443c9b10ce7e28705ef2b7110a7f5af1a83165830512660bec19fd4718"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "a32636af6a042b673612db4dc01fc42f184191cfccc164b245bc323e222892cb",
+    "version": "June '26",
+    "compositionHash": "48f0464757c053afc049f853c546d3fbc46ef79f407b70b89cfa7ce678e7ce17"
+  }
+}

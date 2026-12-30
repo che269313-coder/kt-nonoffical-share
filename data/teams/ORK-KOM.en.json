@@ -1,0 +1,1102 @@
+{
+  "killteamId": "ORK-KOM",
+  "factionId": "ORK",
+  "nameEn": "Kommandos",
+  "version": "June '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Seek & Destroy",
+    "Infiltration"
+  ],
+  "compositionEn": "A KOMMANDOS kill team is composed of:\n\n- 1 KOMMANDO Boss Nob operative with one of the following options:\n  - Slugga; Big Choppa\n  - Slugga; Power Klaw\n- 9 KOMMANDO operatives selected from the following list:\n  - Bomb Squig (X)\n  - Boy\n  - Breacha Boy\n  - Burna Boy\n  - Comms Boy\n  - Dakka Boy\n  - Grot (X)\n  - Rokkit Boy\n  - Slasha Boy\n  - Snipa Boy\n\nOther than BOY operatives, your kill team can only include each operative on this list once.  \n\n(X) These operatives count as half a selection each, meaning you can select both of them and it's treated as one selection in total.",
+  "operatives": [
+    {
+      "id": "ORK-KOM-NOB",
+      "nameEn": "Kommando Boss Nob",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 5,
+      "wounds": 14,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "BOSS NOB"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.9,
+        "silhouetteWidthMm": 38.9,
+        "headHeightMm": 47.52,
+        "torsoRadiusMm": 14,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-NOB-SLG-0",
+          "weaponId": "ORK-KOM-NOB-SLG",
+          "nameEn": "Slugga",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-NOB-BC-0",
+          "weaponId": "ORK-KOM-NOB-BC",
+          "nameEn": "Big Choppa",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": []
+        },
+        {
+          "id": "ORK-KOM-NOB-PC-0",
+          "weaponId": "ORK-KOM-NOB-PC",
+          "nameEn": "Power Klaw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-NOB-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-NOB-KT",
+          "nameEn": "Krumpin' Time",
+          "textEn": "This operative can perform two Fight actions during its activation",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-NOB-GID",
+          "nameEn": "Get it Dun",
+          "textEn": "**SUPPORT** Select one other friendly KOMMANDO operative (excluding BOMB SQUIG) visible to and within 6\" of this operative.\nUntil the end of that operative's next activation add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-nob.webp?v=3c0db5ec",
+      "miniUrl": "/art/miniatures/ork-kom-nob.webp?v=0ad7aaf5"
+    },
+    {
+      "id": "ORK-KOM-BOY",
+      "nameEn": "Kommando Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.3,
+        "silhouetteWidthMm": 39.3,
+        "headHeightMm": 33.4,
+        "torsoRadiusMm": 14.15,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-BOY-SLG-0",
+          "weaponId": "ORK-KOM-BOY-SLG",
+          "nameEn": "Slugga",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-BOY-CHP-0",
+          "weaponId": "ORK-KOM-BOY-CHP",
+          "nameEn": "Choppa",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-BOY-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-BOY-A-TWN",
+          "nameEn": "Tactical Wot-Notz",
+          "textEn": "You can do one of each of the following once per turning point:\r \r - One friendly KOMMANDO BOY can perform the Smoke Grenade action\r - One friendly KOMMANDO BOY can perform the Stun Grenade action\r \r The rules for these actions are found in universal equipment.  \n\r Performing these actions using this rule does not count towards their action limits (i.e, if you select those grenades from equipment).",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-boy.webp?v=d6c7bf44",
+      "miniUrl": "/art/miniatures/ork-kom-boy.webp?v=18889e87"
+    },
+    {
+      "id": "ORK-KOM-GROT",
+      "nameEn": "Kommando Grot",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "GROT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25,
+        "shortMm": 25,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 28.1,
+        "silhouetteWidthMm": 25.6,
+        "headHeightMm": 23.89,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-GROT-GC-0",
+          "weaponId": "ORK-KOM-GROT-GC",
+          "nameEn": "Grot Choppa",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-GROT-A-SZ",
+          "nameEn": "Sneaky Zogger",
+          "textEn": "This operative cannot have an Engage order. Whenever this operative is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-GROT-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-GROT-GH",
+          "nameEn": "Grappling Hook",
+          "textEn": "Select a visible point on a terrain feature for this operative.\nRemove this operative from the killzone and set it back up within 1\" horizontally of that point in a location it can be placed, not within control range of enemy operatives, and with that point visible to it.\nThis operative cannot perform the Operate Hatch action during this action.\nThis action is treated as a Reposition action. This operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge or Fall Back action (or vice-versa).",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-grot.webp?v=84466a34",
+      "miniUrl": "/art/miniatures/ork-kom-grot.webp?v=6db93262"
+    },
+    {
+      "id": "ORK-KOM-SLS",
+      "nameEn": "Kommando Slasha Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "SLASHA BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.6,
+        "silhouetteWidthMm": 43,
+        "headHeightMm": 37.91,
+        "torsoRadiusMm": 15.48,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-SLS-TK-0",
+          "weaponId": "ORK-KOM-SLS-TK",
+          "nameEn": "Throwing Knives",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-SLS-TC-0",
+          "weaponId": "ORK-KOM-SLS-TC",
+          "nameEn": "Twin Choppas",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-SLS-A-DAYG",
+          "nameEn": "Dat All You Got?",
+          "textEn": "After this operative fights or rretaliates, if it was not incapacitated, you can inflict 1D3 damage on the enemy operative in that sequence.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-SLS-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-sls.webp?v=36da05de",
+      "miniUrl": "/art/miniatures/ork-kom-sls.webp?v=0a86f555"
+    },
+    {
+      "id": "ORK-KOM-BRC",
+      "nameEn": "Kommando Breacha Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "BREACHA BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 41.1,
+        "silhouetteWidthMm": 35,
+        "headHeightMm": 34.94,
+        "torsoRadiusMm": 12.6,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-BRC-SLG-0",
+          "weaponId": "ORK-KOM-BRC-SLG",
+          "nameEn": "Slugga",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-BRC-RAM-0",
+          "weaponId": "ORK-KOM-BRC-RAM",
+          "nameEn": "Breacha Ram",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-BRC-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-BRC-BRC",
+          "nameEn": "Breach",
+          "textEn": "Place one of your Breach markers within this operative's control range as close as possible to a terrain feature within control range of it.\nWhenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible Terrain.\nThis operative can perform this action during the Charge or Reposition action, and it can do so for 1 less AP during those actions.\nAny remaining move distance can be used after it does so.\nThis operative cannot perform this action while within control range of an enemy operative or if a terrain feature is not within its control range.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-brc.webp?v=605d0c6f",
+      "miniUrl": "/art/miniatures/ork-kom-brc.webp?v=9ad024bb"
+    },
+    {
+      "id": "ORK-KOM-SNP",
+      "nameEn": "Kommando Snipa Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "SNIPA BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.2,
+        "silhouetteWidthMm": 32,
+        "headHeightMm": 33.32,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-SNP-SBS-0",
+          "weaponId": "ORK-KOM-SNP-SBS",
+          "nameEn": "Scoped Big Shoota",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-SNP-SBS-1",
+          "weaponId": "ORK-KOM-SNP-SBS",
+          "nameEn": "Scoped Big Shoota",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-SNP-SBS-2",
+          "weaponId": "ORK-KOM-SNP-SBS",
+          "nameEn": "Scoped Big Shoota",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-SNP-F -0",
+          "weaponId": "ORK-KOM-SNP-F ",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-SNP-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-snp.webp?v=bb10728b",
+      "miniUrl": "/art/miniatures/ork-kom-snp.webp?v=75056f79"
+    },
+    {
+      "id": "ORK-KOM-DAK",
+      "nameEn": "Kommando Dakka Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "DAKKA BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.3,
+        "silhouetteWidthMm": 32.7,
+        "headHeightMm": 34.25,
+        "torsoRadiusMm": 12.16,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-DAK-DS-0",
+          "weaponId": "ORK-KOM-DAK-DS",
+          "nameEn": "Dakka Shoota",
+          "profileNameEn": "Short Range",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 9
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-DAK-DS-1",
+          "weaponId": "ORK-KOM-DAK-DS",
+          "nameEn": "Dakka Shoota",
+          "profileNameEn": "Long Range",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "ORK-KOM-DAK-F-0",
+          "weaponId": "ORK-KOM-DAK-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-DAK-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-DAK-DD",
+          "nameEn": "Dakka Dash",
+          "textEn": "Perform a free Dash action and a free shoot action with this operative in any order. You can only select a Dakka Shoota for that shoot action.\nThis operative cannot perform this action while within control range of an enemy operative or while it has a Conceal order.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-dak.webp?v=a37b3c6c",
+      "miniUrl": "/art/miniatures/ork-kom-dak.webp?v=99ab308f"
+    },
+    {
+      "id": "ORK-KOM-COMMS",
+      "nameEn": "Kommando Comms Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "COMMS BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.7,
+        "silhouetteWidthMm": 35.4,
+        "headHeightMm": 36.3,
+        "torsoRadiusMm": 12.74,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-COMMS-SHO-0",
+          "weaponId": "ORK-KOM-COMMS-SHO",
+          "nameEn": "Shokka",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 1,
+          "critDmg": 0,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-COMMS-F-0",
+          "weaponId": "ORK-KOM-COMMS-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-COMMS-A-IGAPL",
+          "nameEn": "I Got A Plan Ladz",
+          "textEn": "Once during each of this operative's activations, it can perform the Place Marker, Pick Up Marker, or a mission action for 1 less AP.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-COMMS-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-COMMS-LI",
+          "nameEn": "Listen In",
+          "textEn": "**SUPPORT**\nSelect one other friendly KOMMANDO operative (excluding BOMB SQUIG) visible to and within 6\" of this operative.\nUntil the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-comms.webp?v=b98b25da",
+      "miniUrl": "/art/miniatures/ork-kom-comms.webp?v=57fe1e17"
+    },
+    {
+      "id": "ORK-KOM-BRN",
+      "nameEn": "Kommando Burna Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "BURNA BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.5,
+        "silhouetteWidthMm": 48.8,
+        "headHeightMm": 34.42,
+        "torsoRadiusMm": 17.57,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-BRN-BRN-0",
+          "weaponId": "ORK-KOM-BRN-BRN",
+          "nameEn": "Burna",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-BRN-BRN-1",
+          "weaponId": "ORK-KOM-BRN-BRN",
+          "nameEn": "Burna",
+          "profileNameEn": "Deluge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-SEEK"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-BRN-F-0",
+          "weaponId": "ORK-KOM-BRN-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-BRN-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-brn.webp?v=cd13df0a",
+      "miniUrl": "/art/miniatures/ork-kom-brn.webp?v=b1fe2ced"
+    },
+    {
+      "id": "ORK-KOM-RKT",
+      "nameEn": "Kommando Rokkit Boy",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "ROKKIT BOY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32,
+        "shortMm": 32,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.3,
+        "silhouetteWidthMm": 44.4,
+        "headHeightMm": 32.55,
+        "torsoRadiusMm": 15.98,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-RKT-RL-0",
+          "weaponId": "ORK-KOM-RKT-RL",
+          "nameEn": "Rokkit Launcha",
+          "profileNameEn": "Aimed",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-RKT-RL-1",
+          "weaponId": "ORK-KOM-RKT-RL",
+          "nameEn": "Rokkit Launcha",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-RKT-F-0",
+          "weaponId": "ORK-KOM-RKT-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-RKT-A-TS",
+          "nameEn": "Throat Slittas",
+          "textEn": "Each friendly KOMMANDO operative (excluding BOMB SQUIG) can perform the Charge action while it has a conceal order.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-rkt.webp?v=8c49431e",
+      "miniUrl": "/art/miniatures/ork-kom-rkt.webp?v=1bf14903"
+    },
+    {
+      "id": "ORK-KOM-SQUIG",
+      "nameEn": "Kommando Bomb Squig",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "KOMMANDO",
+        "ORK",
+        "BOMB SQUIG"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25,
+        "shortMm": 25,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 32.2,
+        "silhouetteWidthMm": 25,
+        "headHeightMm": 27.37,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "ORK-KOM-SQUIG-EXPL-0",
+          "weaponId": "ORK-KOM-SQUIG-EXPL",
+          "nameEn": "Explosives",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 6,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-ORK-KOM-EXPLOSIVE"
+            }
+          ]
+        },
+        {
+          "id": "ORK-KOM-SQUIG-BIT-0",
+          "weaponId": "ORK-KOM-SQUIG-BIT",
+          "nameEn": "Bite",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "ORK-KOM-SQUIG-A-BOOM",
+          "nameEn": "Boom!",
+          "textEn": "Whenever this operative is incapacitated during a battle in which it has not used its explosives, roll 1D6, or 2D6 if you wish.\nIf any result is a 4+, this operative performs a free Shoot action with its explosives before it is removed from the Killzone.",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-SQUIG-A-EXP",
+          "nameEn": "Expendable",
+          "textEn": "This operative is ignored for your opponent's kill/elimination op (when it is incapacitated, and when determining your starting number of operatives).\r It is also ignored for victory conditions and scoring VPs if either require operatives to \"escape\", \"survive\" or be incapacitated by enemy operatives (if it escapes/survives/is incapacitated, determining how many operatives must escape/survive/be incapacitated, etc.).",
+          "apCost": null
+        },
+        {
+          "id": "ORK-KOM-SQUIG-A-STP",
+          "nameEn": "Stoopid",
+          "textEn": "In the Firefight Phase, whenever you determine this operative's order, you cannot select Conceal.\nThis operative cannot perform any actions other than Charge, Dash, Fight, Reposition and Shoot, or use any weapons that are not on its data card.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/ork-kom-squig.webp?v=7039d410",
+      "miniUrl": "/art/miniatures/ork-kom-squig.webp?v=ce74d9b8"
+    }
+  ],
+  "ploys": [
+    {
+      "id": "ORK-KOM-S-DD",
+      "type": "strategy",
+      "nameEn": "DAKKA! DAKKA! DAKKA!",
+      "textEn": "Friendly KOMMANDO operatives' ranged weapons have the Punishing weapon Rule.  \n**Punishing:** If you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-S-SA",
+      "type": "strategy",
+      "nameEn": "Skulk About",
+      "textEn": "Whenever an enemy operative is shooting a friendly KOMMANDO operative that has a Conceal order, you can retain one of your defence dice as a normal success without rolling it (in addition to a cover save, if any).",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-S-SHHH",
+      "type": "strategy",
+      "nameEn": "SSSSHHHH!",
+      "textEn": "Each friendly KOMMANDO operative that is not a valid target for enemy operatives, or has a conceal order and is more than 6\" from enemy operatives, can immediately perform a free Dash action. You cannot use this ploy during the first turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-S-WAAGH",
+      "type": "strategy",
+      "nameEn": "WAAAGH!",
+      "textEn": "Friendly KOMMANDO operatives' melee weapons have the Balanced weapon rule.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-T-JAS",
+      "type": "firefight",
+      "nameEn": "Just A Scratch",
+      "textEn": "Use this firefight ploy when an attack dice inflicts Normal Damage on a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT). Ignore that inflicted damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-T-KBB",
+      "type": "firefight",
+      "nameEn": "Kunnin' But Brutal",
+      "textEn": "Use this firefight ploy when a friendly KOMMANDO operative that has a Conceal order is fighting during an activation in which it has performed the Charge action, you're resolving the first attack die and it is a strike with a normal success.\nTreat that normal success as a critical success instead.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-T-KE",
+      "type": "firefight",
+      "nameEn": "Krump 'Em",
+      "textEn": "Use this firefight ploy at the end of the Firefight phase. Select one friendly KOMMANDO operative. It can immediately perform a free Fight action.",
+      "cpCost": 1
+    },
+    {
+      "id": "ORK-KOM-T-SIO",
+      "type": "firefight",
+      "nameEn": "Shake It Off",
+      "textEn": "Use this firefight ploy when a friendly Kommando operative is activated, or when its APL stat is changed. Until the start of the next turning point, you can ignore any changes to its APL stat.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "ORK-KOM-CHP",
+      "nameEn": "Choppas",
+      "textEn": "Friendly KOMMANDO operatives (excluding BOMB SQUIG and GROT) have the following melee weapon. Note that some operatives already have this weapon but with better stats, in that instance, use the better version."
+    },
+    {
+      "id": "ORK-KOM-CS",
+      "nameEn": "Collapsible Stocks",
+      "textEn": "Remove the Range weapon rule from the following ranged weapons that friendly KOMMANDO operatives have:\r \r- Shokka Pistol\r - Slugga\r "
+    },
+    {
+      "id": "ORK-KOM-DYN",
+      "nameEn": "Dynamite",
+      "textEn": "Once per battle, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following Ranged Weapon:"
+    },
+    {
+      "id": "ORK-KOM-HRP",
+      "nameEn": "Harpoon",
+      "textEn": "Once per turning point, a friendly KOMMANDO operative (excluding BOMB SQUIG and GROT) can use the following Ranged Weapon:"
+    }
+  ],
+  "teamAbilities": [],
+  "weaponRules": [
+    {
+      "id": "WR-ORK-KOM-EXPLOSIVE",
+      "nameEn": "Explosive",
+      "textEn": "This operative can perform the shoot action with this weapon while within control range of an enemy operative.\nDo not select a valid target, instead this operative is always the primary target and cannot be in cover or obscured.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "553011cb66a20283d6d3989d892c5efefe0de49fb94ea22b1d6672ade12a4afd"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [
+    {
+      "sourceId": "ORK-KOM-NOB-A-TS",
+      "sourcePath": "operatives[*].abilities",
+      "reason": "Throat Slittas shared faction rule resides on 10 Kommando operative datacards"
+    }
+  ],
+  "sourceFingerprints": {
+    "rawFileSha256": "254af93e3658529512e6eae018735340b63be635fa7837350b3f618ee9a8b28a",
+    "version": "June '26",
+    "compositionHash": "7da601c1d14d0521bcc2623e865433d2b0a2e1a7129b2a99984ba41c3fd16667"
+  }
+}

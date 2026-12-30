@@ -1,0 +1,757 @@
+{
+  "killteamId": "IMP-BC",
+  "factionId": "IMP",
+  "nameEn": "Battleclade",
+  "version": "August '26",
+  "season": "Volkus",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Recon"
+  ],
+  "compositionEn": "A BATTLECLADE kill team is composed of:\n\n- 1 BATTLECLADE TECHNOARCHEOLOGIST\n- 1 BATTLECLADE SERVITOR UNDERSEER\n- 8 BATTLECLADE operatives selected from the following list:\n  - AUTO-PROXY SERVITOR\n  - BREACHER SERVITOR\n  - COMBAT SERVITOR with one of the following options:\n    - Servo-claw; incendine igniter\n    - Servo-claw; meltagun\n    - Servo-claw; phosphor blaster\n  - GUN SERVITOR with heavy arc rifle and augmetic claw\n  - GUN SERVITOR with heavy bolter and augmetic claw\n  - TECHNOMEDIC SERVITOR\n\nOther than COMBAT SERVITOR operatives, your kill team can only include each operative on this list once.\nYour kill team can only include up to one COMBAT SERVITOR operative with meltagun, and it can only include up to three COMBAT SERVITOR operatives with incendine igniter.",
+  "operatives": [
+    {
+      "id": "IMP-BC-TA",
+      "nameEn": "Battleclade Technoarcheologist",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "TECH-PRIEST",
+        "LEADER",
+        "TECHNOARCHEOLOGIST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 53.9,
+        "silhouetteWidthMm": 39.7,
+        "headHeightMm": 45.81,
+        "torsoRadiusMm": 14.29,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-TA-EP-1",
+          "weaponId": "IMP-BC-TA-EP",
+          "nameEn": "Eradication Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 2,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-TA-SAC-1",
+          "weaponId": "IMP-BC-TA-SAC",
+          "nameEn": "Servo-Arc Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-BC-TA-SOA",
+          "nameEn": "Seeker of Divine Arcana",
+          "textEn": "STRATEGIC GAMBIT. You can immediately change this operative’s order and/or it can immediately perform a free Omniscanner, Fall Back, Place Marker, Pick Up Marker, Reposition or mission action. If it’s the Fall Back or Reposition action and this operative isn’t carrying a marker, it must end that move either within your drop zone (if this isn’t possible, then as close as possible to it), or with an objective marker or one of your mission markers within its control range.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-BC-TA-OS",
+          "nameEn": "Omniscanner",
+          "textEn": "Select one enemy operative visible to or within 8\" of this operative to gain one of your Omniscanner tokens. Whenever a friendly BATTLECLADE operative is shooting against, fighting against or retaliating against an enemy operative that has one of your Omniscanner tokens, that friendly operative's weapons have the Ceaseless weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-BC-APS",
+      "nameEn": "Battleclade Auto-proxy Servitor",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "AUTO-PROXY",
+        "SERVITOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 52.5,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 44.62,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-APS-TG-1",
+          "weaponId": "IMP-BC-APS-TG",
+          "nameEn": "Taser Goad",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-BC-APS-A-AE",
+          "nameEn": "Achillan Eye",
+          "textEn": "Whenever a friendly BATTLECLADE operative is shooting an enemy operative visible to this operative, that friendly operative's ranged weapons have the Saturate weapon rule. This rule has no effect if this operative is within control range of an enemy operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-BC-APS-GOTO",
+          "nameEn": "Gaze Of The Omnissiah",
+          "textEn": "Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly BATTLECLADE operative is shooting that enemy operative, you can use this effect. If you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-BC-BBS",
+      "nameEn": "Battleclade Breacher Servitor",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "BREACHER",
+        "SERVITOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.5,
+        "silhouetteWidthMm": 27.8,
+        "headHeightMm": 40.38,
+        "torsoRadiusMm": 10.01,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-BBS-LC-1",
+          "weaponId": "IMP-BC-BBS-LC",
+          "nameEn": "Lascutter",
+          "profileNameEn": "Close Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BBS-LC-2",
+          "weaponId": "IMP-BC-BBS-LC",
+          "nameEn": "Lascutter",
+          "profileNameEn": "Short Range",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BBS-HPLC-1",
+          "weaponId": "IMP-BC-BBS-HPLC",
+          "nameEn": "Hydraulic Pincer & Lascutter",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-BC-BBS-BR",
+          "nameEn": "Breach",
+          "textEn": "Place one of your Breach markers within this operative's control range as close as possible to a terrain feature within control range of it. Whenever an operative is within 1\" of that marker, it treats parts of that terrain feature that are no more than 1\" thick as Accessible terrain.\nThis operative cannot perform this action while within control range of an enemy operative, or if a terrain feature isn't within its control range.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-BC-BCS",
+      "nameEn": "Battleclade Combat Servitor",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "COMBAT",
+        "SERVITOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.0,
+        "silhouetteWidthMm": 27.9,
+        "headHeightMm": 32.3,
+        "torsoRadiusMm": 10.04,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-BCS-II-1",
+          "weaponId": "IMP-BC-BCS-II",
+          "nameEn": "Incendine Igniter",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BCS-MG-1",
+          "weaponId": "IMP-BC-BCS-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BCS-PB-1",
+          "weaponId": "IMP-BC-BCS-PB",
+          "nameEn": "Phosphor Blaster",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SEVERE"
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BCS-SC-1",
+          "weaponId": "IMP-BC-BCS-SC",
+          "nameEn": "Servo-Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-BC-BGS",
+      "nameEn": "Battleclade Gun Servitor",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 4,
+      "wounds": 11,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "GUN",
+        "SERVITOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.7,
+        "silhouetteWidthMm": 35.3,
+        "headHeightMm": 38.84,
+        "torsoRadiusMm": 12.71,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-BGS-HAR-1",
+          "weaponId": "IMP-BC-BGS-HAR",
+          "nameEn": "Heavy Arc Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-STUN"
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BGS-HB-1",
+          "weaponId": "IMP-BC-BGS-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BGS-HB-2",
+          "weaponId": "IMP-BC-BGS-HB",
+          "nameEn": "Heavy Bolter",
+          "profileNameEn": "Sweeping",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1,
+              "param": "Crits"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BGS-AC-1",
+          "weaponId": "IMP-BC-BGS-AC",
+          "nameEn": "Augmetic Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-BC-BSU",
+      "nameEn": "Battleclade Servitor Underseer",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "TECH-PRIEST",
+        "SERVITOR UNDERSEER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 60.3,
+        "silhouetteWidthMm": 34.0,
+        "headHeightMm": 51.25,
+        "torsoRadiusMm": 12.24,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-BSU-MCRP-1",
+          "weaponId": "IMP-BC-BSU-MCRP",
+          "nameEn": "Master-Crafted Radium Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-BALANCED"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "IMP-BC-BSU-DS-1",
+          "weaponId": "IMP-BC-BSU-DS",
+          "nameEn": "Dataspikes",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-BC-BSU-NOR",
+          "nameEn": "Network Override",
+          "textEn": "SUPPORT. Select one friendly BATTLECLADE SERVITOR operative within 6\" of either this operative or a friendly BATTLECLADE AUTO-PROXY operative to immediately NETWORK COUNTERACT (you don't have to TRANSFER POWER to do so) or perform a free Dash action.\nContinue this operative's activation after doing so.\nThis operative can perform this action twice during its activation, but it must select a different friendly operative each time and it cannot perform this action while within control range of an enemy operative.\nFor the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control that marker",
+          "apCost": 1
+        },
+        {
+          "id": "IMP-BC-BSU-NSS",
+          "nameEn": "Datacoronal Accumulator",
+          "textEn": "SUPPORT. Determine the friendly BATTLECLADE operatives within 6\" of this operative and/or a friendly BATTLECLADE AUTO-PROXY operative, then roll one D3. If the result is equal to or less than the number of objective markers those friendly operatives contest, you gain 1CP. For the purposes of the Comms Device universal equipment, the operative the distance is being determined from must control your Comms Device marker to add 3\" to its distance requirement for this rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-BC-BTS",
+      "nameEn": "Battleclade Technomedic Servitor",
+      "moveIn": 5,
+      "apl": 2,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "BATTLECLADE",
+        "IMPERIUM",
+        "ADEPTUS MECHANICUS",
+        "MEDIC",
+        "TECHNOMEDIC",
+        "SERVITOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.8,
+        "silhouetteWidthMm": 28.9,
+        "headHeightMm": 38.93,
+        "torsoRadiusMm": 10.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-BC-BTS-SCC-1",
+          "weaponId": "IMP-BC-BTS-SCC",
+          "nameEn": "Servo-Chirurgic Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-BC-BTS-A-MSA",
+          "nameEn": "Mechanosuture Array",
+          "textEn": "Once per turning point, when another friendly BATTLECLADE operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn't incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action.\nAfter that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's control range.\nIf this rule was used during that friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it's a Shoot action and this operative would be a primary or secondary target.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-BC-BTS-ER",
+          "nameEn": "Expedient Repair",
+          "textEn": "Select one friendly BATTLECLADE operative within this operative's control range to regain up to D3+3 lost wounds. It cannot be an operative that the Mechanosuture Array rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-BC-S-DOR",
+      "type": "strategy",
+      "nameEn": "Duty Of Reclamation",
+      "textEn": "Once per action, you can use the Command Re-roll firefight ploy for 0CP if the attack or defence dice was rolled for a friendly BATTLECLADE operative that contests an objective marker or one of your mission markers.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-S-IOTIS",
+      "type": "strategy",
+      "nameEn": "Incantation Of The Iron Soul",
+      "textEn": "Whenever an attack dice inflicts damage of 3 or more on a friendly BATTLECLADE operative, roll one D6: on a 4+, subtract 1 from that inflicted damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-S-NSP",
+      "type": "strategy",
+      "nameEn": "Noospheric Possession",
+      "textEn": "SUPPORT. Whenever a friendly BATTLECLADE SERVITOR operative is within 6\" of a friendly BATTLECLADE AUTO-PROXY or BATTLECLADE SERVITOR UNDERSEER operative, that friendly SERVITOR operative's weapons have the Accurate 1 weapon rule.  \n\nFor the purposes of this SUPPORT rule and the Comms Device equipment, the AUTO-PROXY or SERVITOR UNDERSEER operative must control your Comms Device marker to add 3\" to its distance requirement for this rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-S-PA",
+      "type": "strategy",
+      "nameEn": "Prioritised Acquisition",
+      "textEn": "Select one objective marker or one of your mission markers.\n\n- Whenever determining control of that marker, treat the total APL stat of friendly BATTLECLADE operatives that contest it as 1 higher if at least one friendly BATTLECLADE operative contests that marker. Note this isn't a change to the APL stat, so any changes are cumulative with this.\n- Whenever a friendly BATTLECLADE operative is within 3\" of that marker, add 1 to the Atk stat of its melee weapons (to a maximum of 4).\n",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-T-AFS",
+      "type": "firefight",
+      "nameEn": "Auto-ferric Supplication",
+      "textEn": "Use this firefight ploy when an operative is shooting a friendly BATTLECLADE TECH-PRIEST operative, at the start of the Roll Attack Dice step. Until the end of the sequence, ignore the Piercing weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-T-RA",
+      "type": "firefight",
+      "nameEn": "Remote Access",
+      "textEn": "Use this firefight ploy during a friendly BATTLECLADE TECH-PRIEST operative's activation. Once during that activation, you can use one of the following rules:\n\n- That operative doesn't require a marker to be within its control range to perform a mission action that usually requires this (this takes precedence over that action's conditions).\nInstead, the marker must be within 4\" of it and no enemy operatives can contest that marker. However, you can ignore enemy operatives within control range of other friendly BATTLECLADE operatives when determining this.\n- That operative doesn't require a hatchway's access point to be within its control range to perform an Operate Hatch action. Instead, that access point must be within 4\" of it.\n",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-T-SE",
+      "type": "firefight",
+      "nameEn": "System Exorcism",
+      "textEn": "Use this firefight ploy when you would activate a friendly BATTLECLADE operative. Remove one rules effect or stat change your opponent has applied to it (e.g. Poison token, -1APL, cannot be activated or perform actions, etc), then activate it. This ploy cannot allow it to regain lost wounds, ignore the effects of being injured, or remove mission pack rules or remove -1APL that you've applied to it (i.e. from TRANSFER POWER).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-BC-T-SS",
+      "type": "firefight",
+      "nameEn": "Servile Surrogacy",
+      "textEn": "Use this firefight ploy when a friendly BATTLECLADE TECH-PRIEST operative is selected as the valid target of a Shoot action or to fight against during the Fight action.\nSelect one friendly BATTLECLADE SERVITOR operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead (even if it wouldn't normally be valid for this).\nIf it's the Fight action, treat that SERVITOR operative as being within the fighting operative's control range for the duration of that action.\nIf it's the Shoot action, that SERVITOR operative is only in cover or obscured if the original target was.  \n\nThis ploy has no effect if it's the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-BC-CG",
+      "nameEn": "Covert Guises",
+      "textEn": "After revealing this equipment option, roll one D3. As a STRATEGIC GAMBIT in the first turning point, a number of friendly BATTLECLADE operatives equal to the result that are wholly within your drop zone can immediately perform a free Reposition action, but must end that move wholly within 3\" of your drop zone.\nYour TECHNOARCHEOLOGIST operative cannot perform more than one Reposition action in the Strategy phase of the first turning point (i.e. as a result of the Seeker of Divine Arcana rule as well)."
+    },
+    {
+      "id": "IMP-BC-EC",
+      "nameEn": "Electromantic Capacitors",
+      "textEn": "Friendly BATTLECLADE operatives' melee weapons have the Shock weapon rule. Whenever a friendly BATTLECLADE operative is retaliating, its melee weapons also have the Severe weapon rule."
+    },
+    {
+      "id": "IMP-BC-CA",
+      "nameEn": "Concealed Apparatus",
+      "textEn": "Once per battle, one COMBAT SERVITOR or GUN SERVITOR operative can use another weapon option on its datacard it didn't select for the battle."
+    },
+    {
+      "id": "IMP-BC-NCRC",
+      "nameEn": "Neurocyclic Reserve Cells",
+      "textEn": "Once per turning point, whenever you TRANSFER POWER, you can use this rule. If you do, you can TRANSFER POWER for 0AP (this takes precedence over the normal Noospheric Network rules)."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-BC-TA-NONE",
+      "nameEn": "Noospheric Network",
+      "textEn": "Once during each friendly BATTLECLADE SERVITOR operative's activation, before or after it performs an action, you can spend 1AP to TRANSFER POWER.\nIf you do, subtract 1 from its APL stat until the end of that activation.  \n\nAfter that activation, you can NETWORK COUNTERACT with one other friendly BATTLECLADE SERVITOR operative before your opponent activates. Whenever you NETWORK COUNTERACT with a friendly operative, first select its order.\nIt can then perform a 1AP action for free, but cannot move more than 2\" during that activation. Once it's done so, your opponent then activates as normal.  \n\nAn operative cannot TRANSFER POWER or NETWORK COUNTERACT if it has an APL stat of less than 2 (e.g. if the stat has been changed to less than 2 by a rule).\nNETWORK COUNTERACT is a counteraction, but the operative doesn't need to be expended with an Engage order to do it.\nThat means if they're ready when they NETWORK COUNTERACT, they can still be activated as normal later in the turning point. An operative that does NETWORK COUNTERACT cannot do so again, or counteract, during the same turning point."
+    }
+  ],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "ef94d5885692bf159fd2fdfb73e6920c2a37cde5bc3e10fb22f59c8c2d8d9727",
+    "version": "August '26",
+    "compositionHash": "867f7b3ac6764c6d557955b6a0d83b589ea0f6529eec980a73d5b739a2248aa0"
+  }
+}

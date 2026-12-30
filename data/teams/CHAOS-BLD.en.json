@@ -1,0 +1,1375 @@
+{
+  "killteamId": "CHAOS-BLD",
+  "factionId": "CHAOS",
+  "nameEn": "Blooded",
+  "version": "April '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A BLOODED kill team is composed of:\n- 1 Blooded Chieftan operative with one of the following options:\n  - Autopistol or laspistol, chainsword or power weapon\n  - Bolt Pistol, chainsword\n  - Boltgun, bayonet\n  - Plasma pistol, improvised Blade *(2)*\n- 9 Blooded operatives selected from the following list:\n  - Brimstone Grenadier\n  - Butcher\n  - Commsman\n  - Corpseman\n  - Flenser\n  - Gunner with bayonet and Flamer *(1)*\n  - Gunner with bayonet and Grenade Launcher *(1)*\n  - Gunner with bayonet and Meltagun *(1)*\n  - Gunner with bayonet and plasma gun *(1,2)*\n  - Sharpshooter *(1)*\n  - Thug\n  - Trench Sweeper\n  - Trooper\n- 4 Blooded operatives selected from the following list:\n - Enforcer (counts as two selections)\n - Ogryn (counts as two selections)\n - Trooper\n\nOther than Trooper operatives your kill team can only include each operative on this list once.  \n\n**(1):** You cannot select more than three of these operatives combined  \n\n**(2):** You cannot select this option and this operative. In other words you can only have one operative with a plasma weapon.",
+  "operatives": [
+    {
+      "id": "CHAOS-BLD-CHF",
+      "nameEn": "Traitor Chieftain",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "CHIEFTAIN",
+        "LEADER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.1,
+        "silhouetteWidthMm": 26.5,
+        "headHeightMm": 42.59,
+        "torsoRadiusMm": 9.54,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-CHF-AP-0",
+          "weaponId": "CHAOS-BLD-CHF-AP",
+          "nameEn": "Autopistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-CHF-BP-0",
+          "weaponId": "CHAOS-BLD-CHF-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-CHF-BG-0",
+          "weaponId": "CHAOS-BLD-CHF-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-CHF-LP-0",
+          "weaponId": "CHAOS-BLD-CHF-LP",
+          "nameEn": "Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-CHF-PP-0",
+          "weaponId": "CHAOS-BLD-CHF-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-CHF-PP-1",
+          "weaponId": "CHAOS-BLD-CHF-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-CHF-BAY-0",
+          "weaponId": "CHAOS-BLD-CHF-BAY",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-CHF-CS-0",
+          "weaponId": "CHAOS-BLD-CHF-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-CHF-IB-0",
+          "weaponId": "CHAOS-BLD-CHF-IB",
+          "nameEn": "Improvised Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-CHF-PW-0",
+          "weaponId": "CHAOS-BLD-CHF-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-CHF-A-BIC",
+          "nameEn": "Blooded Icon",
+          "textEn": "Once per turning point, when a friendly\nBLOODED operative that has one of your Blooded tokens is\nincapacitated, if this operative is within 6\" of it, you can regain\nthat token.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-CHF-A-LWS",
+          "nameEn": "Lead With Strength",
+          "textEn": "Whenever this operative has one of your\nBlooded tokens or is wholly within your opponent's territory\ntreat it as if it is under the GAZE OF THE GODS.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-GRN",
+      "nameEn": "Traitor Brimstone Grenadier",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "BRIMSTONE GRENADIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 43.9,
+        "silhouetteWidthMm": 29.3,
+        "headHeightMm": 37.31,
+        "torsoRadiusMm": 10.55,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-GRN-DB-0",
+          "weaponId": "CHAOS-BLD-GRN-DB",
+          "nameEn": "Diabolyk Bomb",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GRN-LG-0",
+          "weaponId": "CHAOS-BLD-GRN-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-GRN-BAY-0",
+          "weaponId": "CHAOS-BLD-GRN-BAY",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-GRN-FG-0",
+          "weaponId": "CHAOS-BLD-GRN-FG",
+          "nameEn": "Frag Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GRN-KG-0",
+          "weaponId": "CHAOS-BLD-GRN-KG",
+          "nameEn": "Krak Grenade",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-GRN-A-EXD",
+          "nameEn": "Explosive Demise",
+          "textEn": "If this operative is incapacitated, before it is removed from the killzone, you can use this rule. If you do, roll two D6, or one D6 if this operative is within control range of an enemy operative. If any result is a 4+, inflict D3+2 damage on each operative visible to and within 2\" of this operative (roll separately for each). If this operative has not used its Diabolyk Bomb during the battle, inflict D6+2 damage instead.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-GRN-A-GRN",
+          "nameEn": "Grenadier",
+          "textEn": "This operative can use frag and krak grenades (See\nuniversal equipment). Doing so does not count towards any limited\nuses you have (i.e, if you also select those grenades from equipment\nfor other operatives. Whenever it is doing so, improve the Hit stat of\nthat weapon by 1.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-BUT",
+      "nameEn": "Traitor Butcher",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "BUTCHER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 48.0,
+        "silhouetteWidthMm": 27.2,
+        "headHeightMm": 40.8,
+        "torsoRadiusMm": 9.79,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-BUT-PWAC-0",
+          "weaponId": "CHAOS-BLD-BUT-PWAC",
+          "nameEn": "Power Weapon and Cleaver",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-CHAOS-BLD-BLOOD"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-BUT-A-US",
+          "nameEn": "Unholy Sustenance",
+          "textEn": "Whenever this operative is fighting or retaliating,\nif it incapacitates the enemy operative in that sequence, it regains d3\nlost wounds. This is cumulative with the Symbols of Bloody Worship\nEquipment.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-COM",
+      "nameEn": "Traitor Commsman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "COMMSMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.6,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 33.66,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-COM-LG-0",
+          "weaponId": "CHAOS-BLD-COM-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-COM-BAY-0",
+          "weaponId": "CHAOS-BLD-COM-BAY",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-COM-SACT",
+          "nameEn": "Sacrilegeous Actuation",
+          "textEn": "You gain one Blooded token.\nThis operative cannot perform this action while within control range of an enemy operative, or if it does not have one of your Blooded tokens.",
+          "apCost": 1
+        },
+        {
+          "id": "CHAOS-BLD-COM-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT:** Select one other friendly BLOODED operative (excluding OGRYN) visible to and within 6\" of this operative. Until the end of that operative's next activation add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-CRPS",
+      "nameEn": "Traitor Corpseman",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "CORPSEMAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.3,
+        "silhouetteWidthMm": 26.3,
+        "headHeightMm": 37.65,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-CRPS-LG-0",
+          "weaponId": "CHAOS-BLD-CRPS-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-CRPS-BAY-0",
+          "weaponId": "CHAOS-BLD-CRPS-BAY",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-CRPS-SN-0",
+          "weaponId": "CHAOS-BLD-CRPS-SN",
+          "nameEn": "Stimm Needle",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-CRPS-A-RD",
+          "nameEn": "Regular Dosage",
+          "textEn": "At the end of the select operative step, if this operative is selected for deployment, you can select one other friendly BLOODED operative to gain a STIMM rule for the battle (Excluding rejuvenated).  \n\n**Stimm Rules**\n\n- Rejuvenated: The operative regains 2d3 lost wounds.\n- Enraged: The operative's melee weapons have the relentless weapon rule\n- Fortified: Whenever an attack die inflicts damage of 3 or more on the operative, roll one d6; on a 5+ subtract 1 from the inflicted damage.\n",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-CRPS-STM",
+          "nameEn": "Stimms",
+          "textEn": "Select one friendly BLOODED operative within this operative' control range, then select the Rejuvenated STIMM RULE or one other STIMM RULE for that operative to have for that battle.\nYou cannot select each STIMM rule for each operative more than once per battle.\nThis operative cannot perform this action while within control range of an enemy operative",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-ENF",
+      "nameEn": "Traitor Enforcer",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 9,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "ENFORCER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.6,
+        "silhouetteWidthMm": 36.3,
+        "headHeightMm": 43.01,
+        "torsoRadiusMm": 13.07,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-ENF-BP-0",
+          "weaponId": "CHAOS-BLD-ENF-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-ENF-PF-0",
+          "weaponId": "CHAOS-BLD-ENF-PF",
+          "nameEn": "Power Fist",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-ENF-A-GD",
+          "nameEn": "Grueling Disciplinarian",
+          "textEn": "Whenever a friendly BLOODED operative is within 6\" of this operative, you can ignore any changes to that operative's stats from being injured (Including its weapons' stats). Whenever a friendly BLOODED operative is activated within 6\" of this operative, you can ignore any changes to that operative's stats from being injured until the end of its activation (including its weapons' stats).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-ENF-ENF",
+          "nameEn": "Enforce",
+          "textEn": "Select one other friendly BLOODED operative visible to and within 3\" of this operative.\nThat operative can immediately perform a 1AP action for free, but it cannot move more than 2\" during that action.\nIf the selected operative is a COMMSMAN, it cannot perform the SACRILIGEOUS ACTUATION or SIGNAL action.\nThis operative cannot perform this action while within control range of an enemy operative",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-FLN",
+      "nameEn": "Traitor Flenser",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "FLENSER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 44.6,
+        "silhouetteWidthMm": 25.2,
+        "headHeightMm": 37.91,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-FLN-SKB-0",
+          "weaponId": "CHAOS-BLD-FLN-SKB",
+          "nameEn": "Skinning Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-CHAOS-BLD-STALK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-FLN-A-WR",
+          "nameEn": "Wretched",
+          "textEn": "This operative can perform the charge action while it has a Conceal order. If this operative is incapacitated during the Fight action, you can strike with one of your unresolved successes before it is removed from the killzone.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-GNR",
+      "nameEn": "Traitor Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.1,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 32.38,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-GNR-FL-0",
+          "weaponId": "CHAOS-BLD-GNR-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GNR-GL-0",
+          "weaponId": "CHAOS-BLD-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GNR-GL-1",
+          "weaponId": "CHAOS-BLD-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GNR-MG-0",
+          "weaponId": "CHAOS-BLD-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GNR-PG-0",
+          "weaponId": "CHAOS-BLD-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GNR-PG-1",
+          "weaponId": "CHAOS-BLD-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-GNR-BAY-0",
+          "weaponId": "CHAOS-BLD-GNR-BAY",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-OGR",
+      "nameEn": "Traitor Ogryn",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 16,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "OGRYN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 40.0,
+        "shortMm": 40.0,
+        "rimHeightMm": 3.5,
+        "raw": "40"
+      },
+      "modelBox": {
+        "totalHeightMm": 62.6,
+        "silhouetteWidthMm": 61.3,
+        "headHeightMm": 53.21,
+        "torsoRadiusMm": 22.0,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-OGR-PMAMC-0",
+          "weaponId": "CHAOS-BLD-OGR-PMAMC",
+          "nameEn": "Power Maul and Mutant Claw",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-OGR-A-AOM",
+          "nameEn": "Avalanche Of Muscle",
+          "textEn": "Whenever this operative endts its move during the Charge action, you can inflict 1D3 damage on one enemy operative within its control range.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-OGR-A-BRU",
+          "nameEn": "Brute",
+          "textEn": "Whenever an opponent is selecting a valid target, if this operative has a conceal order, it cannot use Light Terrain for cover. While this can allow this operative to be targeted (assuming it is visible) it does not remove its cover save (if any).",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-OGR-A-CE",
+          "nameEn": "Chem Enhanced",
+          "textEn": "You can ignore any changes to this operatives APL stat and it is not affected by enemy operatives' Shock and Stun rules.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-SS",
+      "nameEn": "Traitor Sharpshooter",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "SHARPSHOOTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.5,
+        "silhouetteWidthMm": 29.4,
+        "headHeightMm": 31.88,
+        "torsoRadiusMm": 10.58,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-SS-LL-0",
+          "weaponId": "CHAOS-BLD-SS-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-SS-LL-1",
+          "weaponId": "CHAOS-BLD-SS-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-SS-BAY-0",
+          "weaponId": "CHAOS-BLD-SS-BAY",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-SS-A-ANWIB",
+          "nameEn": "A Name Whispered In Blood",
+          "textEn": "**STRATEGIC GAMBIT** in the first turning point.  \n\nSelect one enemy operative. Whenever this operative is shooting that enemy operative treat this operative as if it has one of your Blooded tokens and is under the GAZE OF THE GODS.",
+          "apCost": null
+        },
+        {
+          "id": "CHAOS-BLD-SS-A-CAM",
+          "nameEn": "Camo Cloak",
+          "textEn": "Whenever an operative is shooting this operative, if you can retain any cover saves, you can retain one additional cover save. This is not cumulative with improved cover saves from vantage terrain.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-THUG",
+      "nameEn": "Traitor Thug",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "THUG"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.5,
+        "silhouetteWidthMm": 28.7,
+        "headHeightMm": 33.57,
+        "torsoRadiusMm": 10.33,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-THUG-HC-0",
+          "weaponId": "CHAOS-BLD-THUG-HC",
+          "nameEn": "Heavy Club",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-THUG-A-TGH",
+          "nameEn": "Tough",
+          "textEn": "Whenever this operative is fighting or retaliating, or an operative is shooting it, normal damage of 3 or more inflicts 1 less damage on it.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-TRS",
+      "nameEn": "Traitor Trench Sweeper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 9,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "TRENCH SWEEPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.1,
+        "silhouetteWidthMm": 25.7,
+        "headHeightMm": 31.54,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-TRS-LG-0",
+          "weaponId": "CHAOS-BLD-TRS-LG",
+          "nameEn": "Shotgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "CHAOS-BLD-TRS-BAS-0",
+          "weaponId": "CHAOS-BLD-TRS-BAS",
+          "nameEn": "Bayonet and Shield",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-CHAOS-BLD-SHIELD"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-TRS-A-SHLDg",
+          "nameEn": "Shielding",
+          "textEn": "Whenever this operative is activated, you can use this rule.\nIf you do, until the start of this operative's next activation:\n\n- Subtract 2\" from its Move stat\n- Whenever an operative is shooting this operative, you can re-roll any of your defence dice\n",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "CHAOS-BLD-TRP",
+      "nameEn": "Traitor Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "BLOODED",
+        "CHAOS",
+        "TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.5,
+        "silhouetteWidthMm": 29.1,
+        "headHeightMm": 31.88,
+        "torsoRadiusMm": 10.48,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "CHAOS-BLD-TRP-LG-0",
+          "weaponId": "CHAOS-BLD-TRP-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "CHAOS-BLD-TRP-BAY -0",
+          "weaponId": "CHAOS-BLD-TRP-BAY ",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "CHAOS-BLD-TRP-A-GA",
+          "nameEn": "Group Activation",
+          "textEn": "Whenever this operative is expended, you must then activate any other ready friendly BLOODED TROOPPER operative (if able) before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives as specified with this rule).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "CHAOS-BLD-S-BD",
+      "type": "strategy",
+      "nameEn": "Bitter Demise",
+      "textEn": "Whenever a friendly BLOODED operative is incapacitated, before it is removed from the killzone, roll 1D3;\r on a 3 (or 2+ if that friendly operative has one of your Blooded tokens), inflict damage equal to the result on one enemy operative visible to and within 2\" of that friendly operative.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-S-GK",
+      "type": "strategy",
+      "nameEn": "Glory Kill",
+      "textEn": "Select one enemey operative. Until the end of the turning point, whenever a friendly BLOODED operative is shooting against, fighting against, or retaliating against that enemy operative, its weapons have the Ceaseless weapon rule, or Relentless if that shooting, fighting, or retaliating operative has one of your Blooded tokens.  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)  \n**Relentless:** Can re-roll any or all Attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-S-MG",
+      "type": "strategy",
+      "nameEn": "Malevolent Grit",
+      "textEn": "Whenever an operative is shooting a friendly BLOODED operative that has one of your Blooded tokens or is wholly within your opponent's territory, you can re-roll one of your defence dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-S-RA",
+      "type": "strategy",
+      "nameEn": "Reckless Aspirant",
+      "textEn": "Whenever a friendly BLOODED operative that is wholly within your opponent's territory and does not have one of your Blooded tokens is shooting or fighting, its weapons have the Accurate 1 weapon rule.  \n\nWhenever a friendly BLOODED operative that has one of your blooded tokens is wholly within your opponent's territory, its weapons have the Punishing weapon rule.  \n**Punishing:** If you retain any critical successes, you can retain one of your fails as a normal success instead of discarding it.  \n**Accurate 1:** You can retain 1 Attack Die as a normal success without rolling it.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-T-CD",
+      "type": "firefight",
+      "nameEn": "Callous Disregard",
+      "textEn": "Use this firefight ploy when a friendly BLOODED operative performs the Shoot action and you are selecting a valid target.\nHaving other friendly BLOODED operatives within an enemy operative's control range does not prevent that enemy operative from being selected.\nUntil the end of that action, whenever you discard an attack die as a fail, inflict damage equal to the die result on one friendly operative of your choice within control range of the target.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-T-DF",
+      "type": "firefight",
+      "nameEn": "Dark Favour",
+      "textEn": "Use this firefight ploy when a friendly BLOODED operative that has one of your Blooded tokens is selected as the valid target of a shoot action or to fight against during the Fight action.\r Select one other friendly BLOODED operative visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate) instead, even if it normally would not be valid for this.\r If it is the Fight action, treat that other operative as being within the fighting operative's control range for the duration of that action. If it is the Shoot action, that other operative is only in cover or obscured if the original target was.  \n\r This ploy has no effect if it is the shoot action and the ranged weapon has the Blast or Torrent special rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-T-MOR",
+      "type": "firefight",
+      "nameEn": "Moment Of Repute",
+      "textEn": "Use this firefight ploy during the activation fo a friendly BLOODED operative that is under the GAZE OF THE GODS before or after it performs an action.  \n\nUntil the end of that operative's activation, add 1 to its APL stat.",
+      "cpCost": 1
+    },
+    {
+      "id": "CHAOS-BLD-T-RE",
+      "type": "firefight",
+      "nameEn": "Reward Earned",
+      "textEn": "Use this firefight ploy when an enemy operative is incapacitated by a friendly BLOODED operative within 2\" of it that has one of your Blooded tokens.  \n\nYou gain one Blooded token.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "CHAOS-BLD-CS",
+      "nameEn": "Chaos Sigil",
+      "textEn": "The Reward Earned firefight ploy costs you 0 CP."
+    },
+    {
+      "id": "CHAOS-BLD-ST",
+      "nameEn": "Sinister Trophies",
+      "textEn": "Whenever an enemy operative is shooting against, fighting against, or retaliating against a friendly BLOODED operative that has one of your Blooded tokens and is within 2\" of it,\nyour opponent cannot re-roll their attack dice results of 1."
+    },
+    {
+      "id": "CHAOS-BLD-SOBW",
+      "nameEn": "Symbols of Bloody Worship",
+      "textEn": "Whenever a friendly BLOODED operative ends an action, if it was not incapacitated but inflicted damage on any enemy operatives during that action, it regains 1 lost wound."
+    },
+    {
+      "id": "CHAOS-BLD-WB",
+      "nameEn": "Wicked Blades",
+      "textEn": "Add 1 to both Dmg stats of each friendly BLOODED operative's bayonet, bayonet and shield, and improvised blade for the battle."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "CHAOS-BLD-TA-BL",
+      "nameEn": "Blooded",
+      "textEn": "You gain one Blooded token:\n\n- In the ready step of each strategy phase.\n- The first time an enemy operative is incapacitated during each turning point.\n- The first time a friendly operative is incapacitated within 6\" of an enemy operative during each turning point.\n\nAs a strategic gambit, you can assign any of your unassigned blooded tokens to friendly\nblooded operatives. Each operative cannot have more than one of your blooded tokens.  \n\nThen, if four or more friendly operatives in the killzone have one of your Blooded tokens,\nyou can select one of them to be under the GAZE OF THE GODS until the end of the\nturning point.  \n\nWhenever a friendly BLOODED operative has one of your Blooded tokens, its weapons\nhave the accurate 1 weapon rule. If that friendly BLOODED operative is under the GAZE\nOF THE GODS, you can retain one of your normal successes as a result of the Accurate\n1 weapon rule as a critical success instead."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-CHAOS-BLD-BLOOD",
+      "nameEn": "Blood Offering",
+      "textEn": "Whenever this operative is fighting or retaliating with\nthis weapon, the first time you strike with a critical success during\nthat sequence, you gain one Blooded token.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "f503d01f059a8b57e289a9bfee16e0bab85e078a89e3db2825e4a3462e80cb31"
+    },
+    {
+      "id": "WR-CHAOS-BLD-SHIELD",
+      "nameEn": "Shield",
+      "textEn": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (Instead of one).",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "d0afb4c1ec8ccc0461a26f216723b36adb7f88aab615d54cf6600f43550d1fd2"
+    },
+    {
+      "id": "WR-CHAOS-BLD-STALK",
+      "nameEn": "Stalk",
+      "textEn": "Whenever this operative is fighting or retaliating with this weapon, if light or heavy terrain is within its control range, this weapon has the Lethal 5+ rule.",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "29d47fcdfdd6ed1218231f95888b2b3eda95fe9dda3644a58d5fe228e8653661"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "1b570199275d92e46d2eca9d572a57d7ed5a099d0732d156cb41ec3786e789f2",
+    "version": "April '26",
+    "compositionHash": "cf3802608aa5e932b7d6ed7519e08a9bb13ff98efcbeeb1bd81f16d3f067edcd"
+  }
+}

@@ -1,0 +1,1051 @@
+{
+  "killteamId": "TAU-FSKB",
+  "factionId": "TAU",
+  "nameEn": "Farstalker Kinband",
+  "version": "July '26",
+  "season": "Gallowdark",
+  "classified": false,
+  "playable": false,
+  "archetypes": [
+    "Infiltration",
+    "Recon"
+  ],
+  "compositionEn": "A FARSTALKER KINBAND kill team is composed of:\n\n- 1 FARSTALKER KINBAND KILL-BROKER operative with one of the following options:\n  - Kroot rifle; ritual blade\n  - Pulse weapon; ritual blade\n- 11 FARSTALKER KINBAND operatives selected from the following list:\n  - BOW-HUNTER\n  - COLD-BLOOD\n  - CUT-SKIN\n  - HOUND\n  - LONG-SIGHT\n  - PISTOLIER\n  - STALKER\n  - TRACKER\n  - HEAVY GUNNER with one of the following options:\n    - Dvorgite skinner; blade\n    - Londaxi tribalest; blade    \n  - WARRIOR with one of the following options:\n    - Kroot rifle; blade\n    - Kroot scattergun; blade\n        \nOther than HOUND and WARRIOR operatives, your kill team can only include each operative on this list once. Your kill team can only include up to two HOUND operatives.",
+  "operatives": [
+    {
+      "id": "TAU-FSKB-KB",
+      "nameEn": "Kroot Kill-Broker",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "LEADER",
+        "KROOT",
+        "KILL-BROKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.6,
+        "silhouetteWidthMm": 40.0,
+        "headHeightMm": 43.86,
+        "torsoRadiusMm": 14.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-KB-KR-0",
+          "weaponId": "TAU-FSKB-KB-KR",
+          "nameEn": "Kroot Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "TAU-FSKB-KB-PC-0",
+          "weaponId": "TAU-FSKB-KB-PC",
+          "nameEn": "Pulse Weapon",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "TAU-FSKB-KB-RB-0",
+          "weaponId": "TAU-FSKB-KB-RB",
+          "nameEn": "Ritual Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-KB-A-CTK",
+          "nameEn": "Call The Kill",
+          "textEn": "**STRATEGIC GAMBIT** if this operative is in the killzone.\r Select one enemy operative to be your mark for the turning point.\r Whenever a friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against your mark, that friendly operative's weapons have the Balanced weapon rule.\r Whenever your mark is incapacitated, you can select a new enemy operative to be your mark for the turning point (and can continue to do so during this turning point).",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-KB-A-VS",
+          "nameEn": "Victory Shriek",
+          "textEn": "Whenever your mark is incapacitated, you can select one friendly FARSTALKER KINBAND operative within 6\" of this operative.\r Until the end of the battle, that operative's weapons have the Balanced weapon rule. Each friendly operative can only be selected for this rule once per battle.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-BH",
+      "nameEn": "Kroot Bow-Hunter",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "BOW-HUNTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 56.5,
+        "silhouetteWidthMm": 32.8,
+        "headHeightMm": 48.02,
+        "torsoRadiusMm": 11.81,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-BH-AB-0",
+          "weaponId": "TAU-FSKB-BH-AB",
+          "nameEn": "Accelerator Bow",
+          "profileNameEn": "Fused Arrow",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-BH-AB-1",
+          "weaponId": "TAU-FSKB-BH-AB",
+          "nameEn": "Accelerator Bow",
+          "profileNameEn": "Glide Arrow",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-BH-AB-2",
+          "weaponId": "TAU-FSKB-BH-AB",
+          "nameEn": "Accelerator Bow",
+          "profileNameEn": "Voltaic Arrow",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-BH-BL-0",
+          "weaponId": "TAU-FSKB-BH-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-BH-NRG",
+          "nameEn": "Energise",
+          "textEn": "Until the end of the turning point or until this operative has shot with its accelerator bow (whichever comes first), all profiles of its accelerator bow have the Lethal 5+ weapon rule.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-CB",
+      "nameEn": "Kroot Cold-Blood",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 9,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "COLD-BLOOD"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.0,
+        "silhouetteWidthMm": 40.8,
+        "headHeightMm": 43.35,
+        "torsoRadiusMm": 14.69,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-CB-KR-0",
+          "weaponId": "TAU-FSKB-CB-KR",
+          "nameEn": "Kroot Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "TAU-FSKB-CB-BL-0",
+          "weaponId": "TAU-FSKB-CB-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-CB-A-CB",
+          "nameEn": "Cold-Blooded",
+          "textEn": "Whenever this operative is shooting against, fighting against or retaliating against a wounded enemy operative, this operative's weapons have the Lethal 5+ weapon rule;\nif that enemy operative is also injured, this operative's weapons also have the Rending weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-CB-A-HRD",
+          "nameEn": "Hardy",
+          "textEn": "Whenever an attack dice would inflict Critical Dmg on this operative, you can choose for that attack dice to inflict Normal Dmg instead.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-CS",
+      "nameEn": "Kroot Cut-Skin",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "CUT-SKIN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.3,
+        "silhouetteWidthMm": 38.1,
+        "headHeightMm": 40.2,
+        "torsoRadiusMm": 13.72,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-CS-CSB-0",
+          "weaponId": "TAU-FSKB-CS-CSB",
+          "nameEn": "Cut-Skin's Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-CS-A-SA",
+          "nameEn": "Savage Assault",
+          "textEn": "The first time this operative performs the Fight action during each of its activations, if neither it nor the enemy operative in that sequence is incapacitated,\nthis operative can immediately perform a free Fight action afterwards, but it can only fight against that enemy operative (and only if it's still valid to fight against).\nThis takes precedence over action restrictions.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-CS-A-VD",
+          "nameEn": "Vicious Duellist",
+          "textEn": "Whenever this operative is fighting or retaliating, for each attack dice your opponent discards as a fail, inflict 1 damage on the enemy operative in that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-HGNR",
+      "nameEn": "Kroot Heavy Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "HEAVY GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.8,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 36.38,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-HGNR-DV-0",
+          "weaponId": "TAU-FSKB-HGNR-DV",
+          "nameEn": "Dvorgite Skinner",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-HGNR-LT-0",
+          "weaponId": "TAU-FSKB-HGNR-LT",
+          "nameEn": "Londaxi Tribalest",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 5,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Reposition"
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-HGNR-BL-0",
+          "weaponId": "TAU-FSKB-HGNR-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-HND",
+      "nameEn": "Kroot Hound",
+      "moveIn": 8,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "HOUND"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 34.5,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 29.32,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-HND-RF-0",
+          "weaponId": "TAU-FSKB-HND-RF",
+          "nameEn": "Ripping Fangs",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-HND-A-BST",
+          "nameEn": "Beast",
+          "textEn": "This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Gather, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren't on its datacard.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-HND-A-BT",
+          "nameEn": "Bad-Tempered",
+          "textEn": "Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force them to select this operative to fight against instead.\nWhenever an enemy operative ends the Charge action within control range of another friendly FARSTALKER KINBAND operative within 3\" of this operative, if this operative isn't within control range of enemy operatives,\nthis operative can immediately perform a free Charge action (you can change its order to Engage to do so), but must end that move within control range of that enemy operative.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-HND-GAT",
+          "nameEn": "Gather",
+          "textEn": "Perform a free Dash or Reposition action with this operative. During that move, you can perform a free Pick Up Marker or Place Marker action with this operative (you can determine control during that action to do so),\nand any remaining move distance it had from the Dash or Reposition action can be used after it does so.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-LS",
+      "nameEn": "Kroot Long-Sight",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "LONG-SIGHT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.2,
+        "silhouetteWidthMm": 56.1,
+        "headHeightMm": 29.92,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-LS-KHR-0",
+          "weaponId": "TAU-FSKB-LS-KHR",
+          "nameEn": "Kroot Hunting Rifle",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-LS-KHR-1",
+          "weaponId": "TAU-FSKB-LS-KHR",
+          "nameEn": "Kroot Hunting Rifle",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "TAU-FSKB-LS-KHR-2",
+          "weaponId": "TAU-FSKB-LS-KHR",
+          "nameEn": "Kroot Hunting Rifle",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-LS-BL-0",
+          "weaponId": "TAU-FSKB-LS-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-LS-LS",
+          "nameEn": "Long-Sight",
+          "textEn": "Until the start of this operative's next activation:\n- The concealed and stationary profiles of its Kroot hunting rifle have the Lethal 5+ weapon rule.\n- Whenever it's shooting with its Kroot hunting rifle, enemy operatives cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-PST",
+      "nameEn": "Kroot Pistolier",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "PISTOLIER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 50.7,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 43.09,
+        "torsoRadiusMm": 10.64,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-PST-DKP-0",
+          "weaponId": "TAU-FSKB-PST-DKP",
+          "nameEn": "Dual Kroot Pistols",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-PST-DKP-1",
+          "weaponId": "TAU-FSKB-PST-DKP",
+          "nameEn": "Dual Kroot Pistols",
+          "profileNameEn": "Salvo",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-TAU-FSKB-SALVO"
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-PST-BL-0",
+          "weaponId": "TAU-FSKB-PST-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-PST-A-QD",
+          "nameEn": "Quick Draw",
+          "textEn": "Once per turning point, when an enemy operative is performing the Shoot action and this operative is selected as the valid target (or if it will be a secondary target from the Blast weapon rule),\nif this operative is ready, you can interrupt that action to use this rule.\nIf you do, this operative can immediately perform a free Shoot action with its dual Kroot pistols (focused) against that enemy operative (you can change its order to Engage to do so),\nbut that enemy operative must be a valid target.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-PST-A-SLV",
+          "nameEn": "*Salvo",
+          "textEn": "Select up to two valid targets. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-STK",
+      "nameEn": "Kroot Stalker",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "STALKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 42.0,
+        "silhouetteWidthMm": 30.0,
+        "headHeightMm": 35.7,
+        "torsoRadiusMm": 10.8,
+        "sizeSource": "base-tier-fallback"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-STK-KSG-0",
+          "weaponId": "TAU-FSKB-STK-KSG",
+          "nameEn": "Kroot Scattergun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-STK-SB-0",
+          "weaponId": "TAU-FSKB-STK-SB",
+          "nameEn": "Stalker's Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BALANCED"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-STK-A-STK",
+          "nameEn": "Stalker",
+          "textEn": "This operative can perform the Charge action while it has a Conceal order.",
+          "apCost": null
+        },
+        {
+          "id": "TAU-FSKB-STK-SA",
+          "nameEn": "Stealth Attack",
+          "textEn": "Perform a free Charge action with this operative, but don't exceed its Move stat (i.e. don't add 2\"). Then immediately perform a free Fight action with this operative.\nThe first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent).\nThis operative cannot perform this action while it has an Engage order, while within control range of an enemy operative, or if it isn't within 1\" of Light or Heavy terrain.",
+          "apCost": 2
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-TRK",
+      "nameEn": "Kroot Tracker",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "TRACKER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 60.5,
+        "silhouetteWidthMm": 31.6,
+        "headHeightMm": 51.42,
+        "torsoRadiusMm": 11.38,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-TRK-KR-0",
+          "weaponId": "TAU-FSKB-TRK-KR",
+          "nameEn": "Kroot Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "TAU-FSKB-TRK-BL-0",
+          "weaponId": "TAU-FSKB-TRK-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-TRK-FTEA",
+          "nameEn": "From The Eye Above",
+          "textEn": "**SUPPORT** Select one other friendly FARSTALKER KINBAND operative visible to and within 6\" of this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        },
+        {
+          "id": "TAU-FSKB-TRK-MFTH",
+          "nameEn": "Marked For The Hunt",
+          "textEn": "Remove your Pech'ra marker from the killzone (if any). Then place your Pech'ra marker visible to this operative, or on Vantage terrain of a terrain feature that's visible to this operative.\nWhenever a friendly FARSTALKER KINBAND operative is shooting an enemy operative that has that marker within its control range, that friendly operative's ranged weapons have the Seek Light weapon rule.\nAt the start of this operative's next activation or if it's removed from the killzone (whichever comes first), remove your Pech'ra marker from the killzone.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "TAU-FSKB-WAR",
+      "nameEn": "Kroot Warrior",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "FARSTALKER KINBAND",
+        "T'AU EMPIRE",
+        "KROOT",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.5,
+        "silhouetteWidthMm": 31.6,
+        "headHeightMm": 43.77,
+        "torsoRadiusMm": 11.38,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "TAU-FSKB-WAR-KR-0",
+          "weaponId": "TAU-FSKB-WAR-KR",
+          "nameEn": "Kroot Rifle",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "TAU-FSKB-WAR-KSG-0",
+          "weaponId": "TAU-FSKB-WAR-KSG",
+          "nameEn": "Kroot Scattergun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "TAU-FSKB-WAR-BL-0",
+          "weaponId": "TAU-FSKB-WAR-BL",
+          "nameEn": "Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "TAU-FSKB-WAR-A-RFA",
+          "nameEn": "Ready For Anything",
+          "textEn": "Once per turning point, during a friendly WARRIOR operative's activation, you can use the Meat, Piercing Shot or Toxin Shot rule (see faction equipment) for that operative. Doing so doesn't count for its once per turning point limit.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "TAU-FSKB-S-BND",
+      "type": "strategy",
+      "nameEn": "Bound",
+      "textEn": "During each friendly FARSTALKER KINBAND operative's activation, you can ignore the first vertical distance of 2\" they move during one climb up.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-S-CT",
+      "type": "strategy",
+      "nameEn": "Cut-Throats",
+      "textEn": "Add 1 to the Atk stat of friendly FARSTALKER KINBAND operatives' melee weapons (to a maximum of 5).",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-S-PR",
+      "type": "strategy",
+      "nameEn": "Prey",
+      "textEn": "Whenever a friendly FARSTALKER KINBAND operative is shooting during an activation in which it hasn't performed the Charge, Fall Back or Reposition action, its ranged weapons have the Balanced and Severe weapon rules; if the weapon already has the Balanced weapon rule, it has the Ceaseless and Severe weapon rules instead.\r Note that operative isn't restricted from performing those actions after shooting.  \n**Severe:** If you do not retain any critical successes, you can change one of your normal successes to a critical success. Any rules that take effect as a result of retaining a critical success (e.g. Devastating, Piercing Crits, etc.) still do.  \n**Balanced:** Can re-roll one Attack die.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-S-RG",
+      "type": "strategy",
+      "nameEn": "Rogue",
+      "textEn": "Whenever an operative is shooting a friendly FARSTALKER KINBAND operative:\n\n- Ignore the Saturate weapon rule.\n- If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with improved cover saves from Vantage terrain.\n  \n**Saturate:** The defender cannot retain Cover saves.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-T-PCH",
+      "type": "firefight",
+      "nameEn": "Poach",
+      "textEn": "Use this firefight ploy during a friendly FARSTALKER KINBAND operative's activation. Until the end of that activation, that operative doesn't have to control a marker to perform the Pick Up Marker or mission actions that usually require this (taking precedence over that action's conditions - it only needs to contest the marker).",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-T-SA",
+      "type": "firefight",
+      "nameEn": "Slip Away",
+      "textEn": "Use this firefight ploy during a friendly FARSTALKER KINBAND operative's activation, before or after it performs an action. During that activation, that operative can perform the Fall Back action for 1 less AP.",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-T-SAMB",
+      "type": "firefight",
+      "nameEn": "Savage Ambush",
+      "textEn": "Use this firefight ploy during the Fight action when a ready friendly FARSTALKER KINBAND operative that has Light or Heavy terrain within its control range is selected to fight against.\nIn the Resolve Attack Dice step of that sequence, you resolve the first attack dice (i.e. defender instead of attacker).",
+      "cpCost": 1
+    },
+    {
+      "id": "TAU-FSKB-T-VFTKB",
+      "type": "firefight",
+      "nameEn": "Vengeance For The Kinband",
+      "textEn": "Use this firefight ploy when a friendly FARSTALKER KINBAND operative is incapacitated by an enemy operative.\nUntil the end of the battle, whenever another friendly FARSTALKER KINBAND operative is shooting against, fighting against or retaliating against that enemy operative, that other friendly operative's weapons have the Relentless weapon rule.\nYou cannot use this ploy again during the battle until that enemy operative is incapacitated.  \n**Relentless:** Can re-roll any or all Attack dice.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "TAU-FSKB-PS",
+      "nameEn": "Piercing Shot",
+      "textEn": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule.\r If you do, until the end of that action, that weapon has the Piercing 1 weapon rule.  \nYou cannot use the Piercing Shot and Toxin Shot rules during the same action."
+    },
+    {
+      "id": "TAU-FSKB-TS",
+      "nameEn": "Toxin Shot",
+      "textEn": "Once per turning point, when a friendly FARSTALKER KINBAND operative is performing the Shoot action and you select a Kroot rifle, Kroot scattergun or dual Kroot pistols (focused), you can use this rule.\r If you do, until the end of that action, that weapon has the Lethal 5+ and Stun weapon rules.  \nYou cannot use the Piercing Shot and Toxin Shot rules during the same action."
+    },
+    {
+      "id": "TAU-FSKB-MEAT",
+      "nameEn": "Meat",
+      "textEn": "Once per turning point, when a friendly FARSTALKER KINBAND operative (excluding HOUND) is activated, if it's not within control range of enemy operatives, you can use this rule. If you do, that friendly operative regains D3+1 lost wounds."
+    },
+    {
+      "id": "TAU-FSKB-TRP",
+      "nameEn": "Trophy",
+      "textEn": "Once per battle, during a friendly FARSTALKER KINBAND operative's activation (excluding HOUND), before or after it performs an action, if it's not within control range of enemy operatives, you can use this rule.\r If you do, add 1 to that friendly operative's APL stat until the end of its activation."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "TAU-FSKB-TA-FA",
+      "nameEn": "Farstalkers",
+      "textEn": "In the Ready step of each Strategy phase, you can change the order of up to three friendly FARSTALKER KINBAND operatives that are not within control range of enemy operatives.  \n\nWhenever it's your turn to counteract, you can change the order of one friendly FARSTALKER KINBAND operative that's not within control range of enemy operatives instead.\nThis still counts as you counteracting (so activation alternates back to your opponent afterwards), but doesn't count as that friendly operative's counteraction for this turning point."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-TAU-FSKB-SALVO",
+      "nameEn": "Salvo",
+      "textEn": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "c10fb2a98f1acc9aaff99d23d5bbef7bf60f6f6a3d787aa9102eaa760b679e59"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "870391a963f68e979f77d292cf92cd4fa0126c81f343ae2a006b18d4a54969d0",
+    "version": "July '26",
+    "compositionHash": "37f3fdb9e1a9384b151e6dd8d71016f998d559678575df6dd529547ee55a3d9f"
+  }
+}

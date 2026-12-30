@@ -1,0 +1,388 @@
+{
+  "killteamId": "IMP-INQ",
+  "nameZh": "审判庭特勤",
+  "operatives": {
+    "IMP-INQ-INQ24-INT": {
+      "nameZh": "审讯者特工"
+    },
+    "IMP-INQ-INQ24-TS": {
+      "nameZh": "被征用枪炮奴工"
+    },
+    "IMP-INQ-INQ24-AS": {
+      "nameZh": "自动学者特勤"
+    },
+    "IMP-INQ-INQ24-QK": {
+      "nameZh": "任务使特勤"
+    },
+    "IMP-INQ-INQ24-VET": {
+      "nameZh": "死亡世界老兵特勤"
+    },
+    "IMP-INQ-INQ24-ENL": {
+      "nameZh": "教化者特勤"
+    },
+    "IMP-INQ-INQ24-GUNS": {
+      "nameZh": "风暴忠嗣军炮手"
+    },
+    "IMP-INQ-INQ24-HEX": {
+      "nameZh": "驱巫师特勤"
+    },
+    "IMP-INQ-INQ24-MYS": {
+      "nameZh": "奥术师特勤"
+    },
+    "IMP-INQ-INQ24-PEN": {
+      "nameZh": "刑罚兵团士兵特勤"
+    },
+    "IMP-INQ-INQ24-PST": {
+      "nameZh": "手枪兵特勤"
+    },
+    "IMP-INQ-SOS24-SOSPRO": {
+      "nameZh": "寂静修女判官"
+    },
+    "IMP-INQ-SOS24-SOSVIG": {
+      "nameZh": "寂静修女警戒者"
+    },
+    "IMP-INQ-SOS24-SOSWSK": {
+      "nameZh": "寂静修女猎巫者"
+    },
+    "IMP-INQ-DKK24-BRU": {
+      "nameZh": "风暴忠嗣军医疗兵"
+    },
+    "IMP-INQ-DKK24-CON": {
+      "nameZh": "风暴忠嗣军士兵"
+    },
+    "IMP-INQ-DKK24-GNR": {
+      "nameZh": "风暴忠嗣军通讯兵"
+    },
+    "IMP-INQ-DKK24-MDC": {
+      "nameZh": "风暴忠嗣军通讯兵"
+    },
+    "IMP-INQ-DKK24-SAP": {
+      "nameZh": "Death Korps Sapper"
+    },
+    "IMP-INQ-DKK24-SNP": {
+      "nameZh": "Death Korps Sniper"
+    },
+    "IMP-INQ-DKK24-TRP": {
+      "nameZh": "Death Korps Trooper"
+    },
+    "IMP-INQ-DKK24-VET": {
+      "nameZh": "Death Korps Veteran"
+    },
+    "IMP-INQ-DKK24-VOX": {
+      "nameZh": "Death Korps Vox-Operator"
+    },
+    "IMP-INQ-DKK24-ZLT": {
+      "nameZh": "Death Korps Zealot"
+    },
+    "IMP-INQ-TS24-TSVOX": {
+      "nameZh": "Tempestus Scion Vox-Operator"
+    },
+    "IMP-INQ-TS24-TSGUN": {
+      "nameZh": "Tempestus Scion Gunner"
+    },
+    "IMP-INQ-TS24-TSMED": {
+      "nameZh": "Tempestus Scion Medic"
+    },
+    "IMP-INQ-TS24-TSTRP": {
+      "nameZh": "Tempestus Scion Trooper"
+    },
+    "IMP-INQ-AES24-CAST": {
+      "nameZh": "Arbites Castigator"
+    },
+    "IMP-INQ-AES24-CHI": {
+      "nameZh": "Arbites Chirurgant"
+    },
+    "IMP-INQ-AES24-GNR": {
+      "nameZh": "Arbites Gunner"
+    },
+    "IMP-INQ-AES24-LSH": {
+      "nameZh": "Arbites Leashmaster"
+    },
+    "IMP-INQ-AES24-RVR": {
+      "nameZh": "R-VR Cyber-Mastiff"
+    },
+    "IMP-INQ-AES24-MAL": {
+      "nameZh": "Arbites Malocator"
+    },
+    "IMP-INQ-AES24-MRK": {
+      "nameZh": "Arbites Marksman"
+    },
+    "IMP-INQ-AES24-REV": {
+      "nameZh": "Arbites Revelatum"
+    },
+    "IMP-INQ-AES24-SUB": {
+      "nameZh": "Arbites Subductor"
+    },
+    "IMP-INQ-AES24-VIG": {
+      "nameZh": "Arbites Vigilant"
+    },
+    "IMP-INQ-AES24-VOX": {
+      "nameZh": "Arbites Vox-Signifier"
+    },
+    "IMP-INQ-INB24-ARM": {
+      "nameZh": "Navis Armsman"
+    },
+    "IMP-INQ-INB24-AXE": {
+      "nameZh": "Navis Axejack"
+    },
+    "IMP-INQ-INB24-CAT": {
+      "nameZh": "Navis C.A.T. Unit"
+    },
+    "IMP-INQ-INB24-END": {
+      "nameZh": "Navis Endurant"
+    },
+    "IMP-INQ-INB24-GS": {
+      "nameZh": "Navis Gheistskull"
+    },
+    "IMP-INQ-INB24-GRN": {
+      "nameZh": "Navis Grenadier"
+    },
+    "IMP-INQ-INB24-GNR": {
+      "nameZh": "Navis Gunner"
+    },
+    "IMP-INQ-INB24-HC": {
+      "nameZh": "Navis Hatchcutter"
+    },
+    "IMP-INQ-INB24-SRV": {
+      "nameZh": "Navis Surveyor"
+    },
+    "IMP-INQ-INB24-VJ": {
+      "nameZh": "Navis Void-Jammer"
+    },
+    "IMP-INQ-KAS24-MDC": {
+      "nameZh": "Kasrkin Combat Medic"
+    },
+    "IMP-INQ-KAS24-DT": {
+      "nameZh": "Kasrkin Demo Trooper"
+    },
+    "IMP-INQ-KAS24-GNR": {
+      "nameZh": "Kasrkin Gunner"
+    },
+    "IMP-INQ-KAS24-RT": {
+      "nameZh": "Kasrkin Recon-Trooper"
+    },
+    "IMP-INQ-KAS24-SS": {
+      "nameZh": "Kasrkin Sharpshooter"
+    },
+    "IMP-INQ-KAS24-TRP": {
+      "nameZh": "Kasrkin Trooper"
+    },
+    "IMP-INQ-KAS24-VOX": {
+      "nameZh": "Kasrkin Vox-Trooper"
+    }
+  },
+  "weapons": {
+    "Extended Stock AutoPistol": "加长枪托圣物自动手枪",
+    "Fists": "双拳",
+    "Mechanical Appendages": "机械附肢",
+    "AutoPistol": "自动手枪",
+    "Eviscerator": "开膛剑",
+    "Knifer": "匕首",
+    "Polearm": "长柄武器",
+    "Paired Blades": "双刀",
+    "Heavy Bolter": "火焰喷射器",
+    "Multi-Melta": "榴弹发射器",
+    "Plasma Cannon": "榴弹发射器",
+    "Servo-Claw": "高能齐射枪",
+    "Shotgun": "霰弹枪",
+    "Hand Flamer": "手持火焰喷射器",
+    "Chainsword": "链锯剑",
+    "Scoped Plasma Pistol": "瞄准镜等离子手枪",
+    "Suppressed AutoPistol": "消音自动手枪",
+    "Boltgun": "爆矢枪",
+    "Gun Butt": "枪托",
+    "Executor Greatblade": "行刑者巨剑",
+    "Flamer": "火焰喷射器",
+    "Lasgun": "高能激光枪",
+    "Trench Club": "枪托",
+    "Bayonet": "刺刀",
+    "Bolt Pistol": "高能激光枪",
+    "Grenade Launcher": "高能激光枪",
+    "Frag Grenade": "破片手雷",
+    "Krak Grenade": "穿甲手雷"
+  },
+  "abilities": {
+    "IMP-INQ-INQ24-INT-A-IT": {
+      "nameZh": "审判书典",
+      "textZh": "如果该特工位于战场，那么作为战略计划，为该特工选择以下一个审判书典规则的效果，并为己方审判庭特勤 典籍之颅特工选择一个效果（您不能为这两名特工选择相同的规则，并忽视特工没有选择的规则)：\n• | 谴责：每当一名己方审判庭特勤 特工对位于该特工 2\" 内的或反击时，那名己方特工武器的攻击属性提升 1 点。\n• | 圣化：每当一名敌方特工对位于该特工 2\" 内的己方审判庭特击时，那名敌方特工武器的攻击属性降低 1 点（最低降至 2 点）。"
+    },
+    "IMP-INQ-INQ24-TS-A-MAC": {
+      "nameZh": "迟钝",
+      "textZh": "每当该特工被激活时，如果该特工对其 3\" 内的另一名己方审判庭特勤 特工（枪炮奴工除外）可见，或者是对应情况，那么直到那次激活结束前，该特工的 APL 属性增加 1 点。"
+    },
+    "IMP-INQ-INQ24-AS-A-IR": {
+      "nameZh": "权威报告",
+      "textZh": "每当该特工争夺一个目标标识或者己方任务标识时，该特工将总是被视作为控制了那枚标识。本规则的优先度高于其他任何规则。"
+    },
+    "IMP-INQ-INQ24-AS-A-LA": {
+      "nameZh": "轻装上阵",
+      "textZh": "该特工不能使用任何不在其数据卡上的武器，也不能执行独特行动。"
+    },
+    "IMP-INQ-INQ24-AS-A-SC": {
+      "nameZh": "书记员",
+      "textZh": "在战斗中，每当您的对手在第一次使用每个计谋之后再次使用那些计谋时（指挥重掷除外)，如果该特工位于杀戮区内，那么您获得 1CP（每个转折点最多获得 2CP）。"
+    },
+    "IMP-INQ-INQ24-QK-A-IP": {
+      "nameZh": "难抑使命",
+      "textZh": "如果该特工在近战行动中被残废，您可以在将其移出杀戮区前使用一次未结算的成功对流程中的敌方特工进行出击。"
+    },
+    "IMP-INQ-INQ24-QK-A-ZLT": {
+      "nameZh": "狂热者",
+      "textZh": "每当一枚攻击骰对该特工造成大于等于 3"
+    },
+    "IMP-INQ-INQ24-VET-A-HNT": {
+      "nameZh": "猎人",
+      "textZh": "该特工可以在拥有隐匿命令时执行冲锋行动。硬捱：每个转折点限一次，当该特工进行近战或反击时，在结算攻击骰步骤中，您可以忽略一次普通成功对其造成的伤害。"
+    },
+    "IMP-INQ-INQ24-ENL-A-EI": {
+      "nameZh": "获取情报",
+      "textZh": "每当一名敌方特工在该特工的控制范围内被残废，您获得 1CP。"
+    },
+    "IMP-INQ-INQ24-ENL-A-NE": {
+      "nameZh": "无处可逃",
+      "textZh": "当位于该特工控制范围内的敌方特工执行后撤行动时，您可以使用本规则。若使用，掷一枚 D6，如果那名敌方特工的耐伤属性大于本特工，那么掷骰结果减少 1 点，如果那名敌方特工受创，"
+    },
+    "IMP-INQ-INQ24-HEX-A-HEX": {
+      "nameZh": "驱巫",
+      "textZh": "若一名敌方特工位于该特工 6\" 内且对其可见，您的对手不能为其重掷攻击骰或防御骰。"
+    },
+    "IMP-INQ-INQ24-HEX-CHA": {
+      "nameZh": "惩戒",
+      "textZh": "选择一名位于该特工 6\" 内且可以作为有效目标的可见敌方特工，随后选择那名敌方特工数据卡上一个不是武器规则或者忽视击杀/ 灭敌行动规则的额外规则（包括独特行动）。直到那名敌方特工的下一次激活结束前，将其视作为数据卡上没有那个被选择的额外规则。该特工不能在敌方特工的控制范围内执行此行动。"
+    },
+    "IMP-INQ-INQ24-MYS-A-IB": {
+      "nameZh": "持徽手",
+      "textZh": "在判断一个标识的控制权时，将该特工的APL 属性视为比原本要高 1 点。请注意，这并非对APL 属性的修改，因此任何额外的修改效果会与本规则叠加。"
+    },
+    "IMP-INQ-INQ24-MYS-A-LA": {
+      "nameZh": "轻装上阵",
+      "textZh": "该特工不能使用任何不在其数据卡上的武器。"
+    },
+    "IMP-INQ-INQ24-MYS-SCRY": {
+      "nameZh": "预知",
+      "textZh": "灵能。选择一名位于该特工 6\" 内的己方审判庭特勤 特工，随后选择以下一种效果，它将持续至该特工的下一次激活开始，该特工被残废或该特工再次执行该行动为止（以先满足的条件为准)：该特工不能在敌方特工的控制范围内执行此行动。\n• | 指引：灵能。每当被选择的特工进行射击、近战或反击时，在掷攻击骰步骤中，您可以将一次失败作为普通成功进行保留，而不是将其舍弃，或者您可以将一次普通成功作为关键成功进行保留。\n• | 守护：灵能。当一名特工对被选择的特工进行射击时，在掷防御骰步骤中，您可以将一次失败作为普通成功进行保留，而不是将其舍弃，或者您可以将一次普通成功作为关键成功进行保留。"
+    },
+    "IMP-INQ-INQ24-PEN-A-CM": {
+      "nameZh": "化学面具",
+      "textZh": "您可以忽略任何对该特工 APL 属性的修正，以及因为受创而对其属性的修正，并且该特工不受敌方特工的“震荡”和“眩晕”武器规则的影响。"
+    },
+    "IMP-INQ-INQ24-PEN-A-CR": {
+      "nameZh": "心狠手辣",
+      "textZh": "每当该特工对一名受创的敌方特工进行射击、近战或反击时，该特工的武器拥有“毫不留情”武器规则。"
+    },
+    "IMP-INQ-INQ24-PST-A-PST": {
+      "nameZh": "手枪兵",
+      "textZh": "您可以忽略任何对该特工远程武器命中属性的修正。"
+    },
+    "IMP-INQ-INQ24-PST-PB": {
+      "nameZh": "双枪齐射",
+      "textZh": "使用本特工执行两次无消耗的射击行动（本规则的优先度高于行动限制规则）。其中一次行动必须使用瞄准镜等离子手枪的一个武器资料，另一次行动则必须使用消音自动手枪（任意顺序）。本特工不能在拥有隐匿命令时执行此行动。"
+    },
+    "IMP-INQ-INQ-SOS24-SOSPRO-A-PN": {
+      "nameZh": "灵能无效化",
+      "textZh": "灵能远程武器无法对该特工造成伤害。在结算灵能行动时，该特工不能被选择成为目标，并且永远被视作为不位于这类行动的指定范围内。每当一名特工位于该特工的 6\" 内时：\n• | 那名特工不能执行灵能行动或使用灵能额外规则。\n• | 那么特工不能使用灵能远程武器。\n• | 灵能近战武器没有武器规则，并且伤害属性不能高于 3/4。"
+    },
+    "IMP-INQ-INQ-SOS24-SOSVIG-A-PN": {
+      "nameZh": "灵能无效化",
+      "textZh": "灵能远程武器无法对该特工造成伤害。在结算灵能行动时，该特工不能被选择成为目标，并且永远被视作为不位于这类行动的指定范围内。每当一名特工位于该特工的 6\" 内时：\n• | 那名特工不能执行灵能行动或使用灵能额外规则。\n• | 那么特工不能使用灵能远程武器。\n• | 灵能近战武器没有武器规则，并且伤害属性不能高于 3/4。"
+    },
+    "IMP-INQ-INQ-SOS24-SOSWSK-A-PN": {
+      "nameZh": "灵能无效化",
+      "textZh": "灵能远程武器无法对该特工造成伤害。在结算灵能行动时，该特工不能被选择成为目标，并且永远被视作为不位于这类行动的指定范围内。每当一名特工位于该特工的 6\" 内时：\n• | 那名特工不能执行灵能行动或使用灵能额外规则。\n• | 那么特工不能使用灵能远程武器。\n• | 灵能近战武器没有武器规则，并且伤害属性不能高于 3/4。"
+    },
+    "IMP-INQ-INQ-DKK24-BRU-A-BRU": {
+      "nameZh": "医疗兵!",
+      "textZh": "在每个转折点中，首次有另一名位于该特工 3\" 内且可见的己方审判庭特勤 特工将被残废时，如果该特工或者那名特工不位于敌方特工的控制范围内，那么您可以使用此规则。若使用，那么那名己方特工不会被残废，并且剩余 1 点耐伤并且直到行动结束前不能被残废。在那次行动结束后，那名己方特工可以立即执行一次无消耗的冲刺行动，但是必须在该特工的控制范围内结束这次移动。直到该特工和那名特工的下一次激活结束前，他们的 APL 属性各减少 1 点。如果您在那名特工的激活期间使用了本规则，那么那次激活结束。您不能在该特工残废时，或者在该特工被选择成为一次射击行动的主要或次要目标时使用此规则。"
+    },
+    "IMP-INQ-INQ-DKK24-CON-A-DIR": {
+      "nameZh": "多功能装备",
+      "textZh": "每个转折点中以下每项各限一次：\n• | 一名己方审判庭特勤 风暴忠嗣军士兵特工可以执行烟雾手雷行动。\n• | 一名己方审判庭特勤 风暴忠嗣军士兵特工可以执行震荡手雷行动。这些行动的规则可以在通用装备中找到。使用本规则所执行的上述行动不会算入装备的行动次数限制（也就是说，您依旧可以选择这些手雷装备)。"
+    },
+    "IMP-INQ-INQ-DKK24-MDC-MDK": {
+      "nameZh": "传讯",
+      "textZh": "支援。选择位于杀戮区中的另一名己方审判庭特勤 特工。直到那名特工的下一次激活结束前，其 APL 属性提升 1 点。该特工可以在激活期间执行本行动两次，但不能在敌方特工的控制范围内执行此行动。"
+    }
+  },
+  "teamAbilities": {},
+  "keywords": {
+    "INTERROGATOR": "审讯者特工",
+    "INQUISITORIAL AGENT": "审判庭特勤",
+    "IMPERIUM": "帝国",
+    "INQUISITION": "审判庭",
+    "TOME-SKULL": "枪炮奴工",
+    "AUTOSAVANT": "自动学者",
+    "QUESTKEEPER": "任务使",
+    "DEATH WORLD VETERAN": "死亡世界老兵",
+    "DEATHWORLD VETERAN": "死亡世界老兵特勤",
+    "ENLIGHTENER": "教化者",
+    "GUN SERVITOR": "风暴忠嗣军炮手",
+    "HEXORCIST": "驱巫师",
+    "MYSTIC": "奥术师特勤",
+    "PENAL LEGIONNAIRE": "刑罚兵团士兵",
+    "PISTOLIER": "手枪兵",
+    "ANATHEMA PSYKANA": "巫咒",
+    "SISTER OF SILENCE": "寂静修女",
+    "PROSECUTOR": "判官",
+    "SISTER OF SILENCE PROSECUTOR": "寂静修女判官",
+    "VIGILATOR": "警戒者",
+    "SISTER OF SILENCE VIGILATOR": "寂静修女警戒者",
+    "WITCHSEEKER": "猎巫者",
+    "SISTER OF SILENCE WITCHSEEKER": "寂静修女猎巫者",
+    "DEATH KORPS BRUISER": "风暴忠嗣军医疗兵",
+    "DEATH KORPS CONFIDANT": "风暴忠嗣军士兵",
+    "DEATH KORPS GUNNER": "风暴忠嗣军通讯兵",
+    "DEATH KORPS MEDIC": "风暴忠嗣军通讯兵"
+  },
+  "ploys": {
+    "IMP-INQ-S-DEN": {
+      "nameZh": "定罪没有什么能够逃离审判",
+      "summaryZh": "定罪没有什么能够逃离审判庭的铁拳。那些遭受谴责并定为有罪的目标将在残酷的特勤们面前颤抖。选择一名敌方特工并掷一枚 D3。在当前转折点的交战阶段中，除非这名特工是最后被激活的敌方特工，或者您的对手完成了相当于掷骰结果数量的其他敌方特工的激活（以先满足的条件为准)，否则这名特工不能被激活或者执行行动。如果您在战斗中已经使用过了本计谋，那么您在之后每次使用本计谋时需比之前多消耗 1CP（第一次使用时为 1CP，第二次使用时为 2CP，以此类推)。"
+    },
+    "IMP-INQ-S-IJ": {
+      "nameZh": "绝对审判审判庭的",
+      "summaryZh": "绝对审判审判庭的特工们在几乎无尽的权威之下变得英勇无畏，他们在叛徒和异形面前绝不会屈服。每当一名特工对位于目标标识 3\" 内的己方审判庭特勤 特工进行射击时，您可以重掷一枚自己的防御骰。如果那名己方特工正在争夺那个标识，那么您可以重掷任意指定结果的防御骰（例如结果为 2 的防御骰)。"
+    },
+    "IMP-INQ-S-IS": {
+      "nameZh": "严密检查没有什么能够躲过",
+      "summaryZh": "严密检查没有什么能够躲过审判庭的全视之眼。在您为一名己方审判庭特勤 特工选择有效目标时，位于其 4\" 内的敌方特工不能拥有掩护（而不是 2\")。虽然这样能够让敌方特工成为目标（假设它们可见)，但不会移除这些敌方特工的掩护豁免（若有)，除非己方审判庭特勤 特工位于目标的 2\" 内。"
+    },
+    "IMP-INQ-S-QUA": {
+      "nameZh": "猎物那些被定为罪人的存在",
+      "summaryZh": "猎物那些被定为罪人的存在是无处可逃的。一旦被标记处决，审判庭的目标就必将遭到毁灭。选择一名敌方特工来作为本次转折点中的猎物。每当一名己方审判庭特勤 特工对己方猎物进行射击、近战或反击时，它的武器拥有“无休”武器规则。在己方的猎物被残废后，您可以选择新的敌方特工来作为猎物（并且在转折点期间可以重复这个过程)。"
+    },
+    "IMP-INQ-T-AA": {
+      "nameZh": "绝对权威",
+      "summaryZh": "那些知道审判庭存在的人畏惧着他们的无尽影响力。那些不幸触怒审判庭特勤的人通常都会陷入恐惧。在战斗期间，在一名对手使用战略或交战计谋时(指挥重掷或花费 0CP 的计谋除外）使用本交战计谋。对手不能使用那次计谋，返还消耗的CP，并且对手不能在本次转折点中再次使用那个计谋。若对手的计谋为一个战略计谋，则这个计谋会额外消耗 1 点 CP。在每场战斗中，本计谋不能被多次用于阻止同一个计谋的使用。"
+    },
+    "IMP-INQ-T-IP": {
+      "nameZh": "可怕存在",
+      "summaryZh": "那些拥有审判庭徽记和权力的人深受他人的畏惧，就算是最为强大的敌人也会变得谨慎。在一名位于己方审判庭特勤 特工 3\" 内，或者位于己方奥术师特工 6\" 内且可见的敌方特工执行拾取标识行动或一次任务行动时（操作舱门和破拆除外）使用本交战计谋。您的对手在执行那次行动时必须消耗额外 1AP（如果对手不能这么做或者选择不这么做，那么返还被消耗的 AP)。"
+    },
+    "IMP-INQ-T-RPI": {
+      "nameZh": "不懈追击",
+      "summaryZh": "审判庭的特勤们以坚持不懈与毫不停息的决心追击着他们的敌人。在一名就绪的己方审判庭特勤 特工 2\" 内的一名敌方特工执行需要移动的行动时使用本交战计谋。在那名特工完成移动后，那名己方审判庭特勤 特工可以执行一次无消耗的转移行动，但是必须在结束移动时位于那名敌方特工的 2\" 内，或者执行一次冲锋行动，但是在结束移动时必须位于那名敌方特工的控制范围内。如果无法满足上述的任何一个条件，那么那名己方特工不能执行上述的行动，并且本计谋不能被使用，返还被消耗的 CP。"
+    },
+    "IMP-INQ-T-TEW": {
+      "nameZh": "帝皇的意志",
+      "summaryZh": "审判庭的特勤战士们执行着帝皇的意志。这样的权威使他们在执行任务时变得更加勇猛。在一名己方审判庭特勤 特工被激活时使用本交战计谋。直到那名特工的激活结束前，您可以忽略任何对其属性的修正（包括武器属性)。"
+    }
+  },
+  "equipments": {
+    "IMP-INQ-IR": {
+      "nameZh": "审判圣徽审判官的徽记拥有",
+      "summaryZh": "审判圣徽审判官的徽记拥有着几乎无穷的权威，一切都将在这枚圣徽面前颤抖。每场战斗限一次，当一名己方审判庭特勤 特工被激活时，如果您在转折点中使用了“猎物”战略计谋，那么您可以使用本规则。若使用，那么直到转折点结束前，您可以将一名新的敌方特工选作为猎物。"
+    },
+    "IMP-INQ-AB": {
+      "nameZh": "装甲紧身衣",
+      "summaryZh": "装甲紧身衣这种贴身的连体服轻便但坚固，能够为穿着者提供一层额外的保护。当一名特工对豁免属性为 5+ 的己方审判庭特勤特工（典籍之颅除外）进行射击时，您可以将一枚结果为 4 的防御骰作为普通成功进行保留。"
+    },
+    "IMP-INQ-CD": {
+      "nameZh": "格斗匕首",
+      "summaryZh": "格斗匕首在被迫进行近战肉搏时，一把简单的匕首将决定特工的生死。己方审判庭特勤 特工装备有以下近战武器。在一名己方寂静修女特工使用本武器时，其攻击属性提升 1 点。名称 | 攻击 | 命中 | 伤害 格斗匕首 | 3 | 4+ | 3/4"
+    },
+    "IMP-INQ-SS": {
+      "nameZh": "伺服颅骨伺服颅骨是漂浮在",
+      "summaryZh": "伺服颅骨伺服颅骨是漂浮在空中的小型奴工，他们可以通过改造和设定来协助特工执行各种类型的任务。每场战斗限一次，一名己方审判庭特勤 特工在执行一次任务行动时可以少消耗 1AP。"
+    }
+  }
+}

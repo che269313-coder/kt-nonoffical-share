@@ -1,0 +1,1337 @@
+{
+  "killteamId": "IMP-DKK",
+  "factionId": "IMP",
+  "nameEn": "Death Korps",
+  "version": "April '26",
+  "season": "Octarius",
+  "classified": false,
+  "playable": true,
+  "archetypes": [
+    "Security",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A DEATH KORPS kill team is composed of:\n\n- 1 DEATH KORPS WATCHMASTER operative with the following:\n  - Boltgun; bayonet  \n  Or one option from each of the following:\n  - Bolt pistol, plasma pistol or relic laspistol\n  - Chainsword or power weapon\n- 4 TROOPER operatives*\n- 9 DEATH KORPS operatives selected from the following list:\n  - BRUISER\n  - CONFIDANT with one of the following options:\n    - Boltgun or lasgun; bayonet\n    - Bolt pistol or relic laspistol; chainsword    \n  - GUNNER with bayonet and flamer\n  - GUNNER with bayonet and grenade launcher\n  - GUNNER with bayonet and meltagun\n  - GUNNER with bayonet and plasma gun\n  - MEDIC\n  - SAPPER\n  - SNIPER\n  - SPOTTER\n  - TROOPER\n  - VETERAN\n  - VOX-OPERATOR\n  - ZEALOT\n\nOther than TROOPER operatives, your kill team can only include each operative on this list once.  \n\n*Up to four times, instead of taking one of these TROOPER operatives, you can select one DEATH KORPS ploy to cost you 0CP for the battle.",
+  "operatives": [
+    {
+      "id": "IMP-DKK-WM",
+      "nameEn": "Death Korps Watchmaster",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "LEADER",
+        "WATCHMASTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 46.7,
+        "silhouetteWidthMm": 34.6,
+        "headHeightMm": 39.7,
+        "torsoRadiusMm": 12.46,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-WM-BP-0",
+          "weaponId": "IMP-DKK-WM-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-WM-BG-0",
+          "weaponId": "IMP-DKK-WM-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-WM-PP-0",
+          "weaponId": "IMP-DKK-WM-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-WM-PP-1",
+          "weaponId": "IMP-DKK-WM-PP",
+          "nameEn": "Plasma Pistol",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-WM-RLP-0",
+          "weaponId": "IMP-DKK-WM-RLP",
+          "nameEn": "Relic Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-WM-B-0",
+          "weaponId": "IMP-DKK-WM-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-WM-CS-0",
+          "weaponId": "IMP-DKK-WM-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-WM-PW-0",
+          "weaponId": "IMP-DKK-WM-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-WM-A-AO",
+          "nameEn": "Adaptive Orders",
+          "textEn": "If this operative doesn't issue a GUARDSMAN ORDER as a STRATEGIC GAMBIT, you can use the Inspirational Leadership firefight ploy for 0CP during this operative's activation.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-WM-A-GO",
+          "nameEn": "Guardsmen Orders",
+          "textEn": "**STRATEGIC GAMBIT** and **SUPPORT**\n A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER.\n Whenever it does, select one GUARDSMAN ORDER for all friendly DEATH KORPS operatives within 6\" of it to receive.\n Whenever a friendly operative receives a GUARDSMAN ORDER, apply its rules until the end of the turning point.\n Operatives cannot benefit from more than one GUARDSMAN ORDER at once; they only benefit from the most recent order they received during the turning point.\n \n - **Take Aim!**  \n\n Ranged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule.\n - **Fix Bayonets!**  \n\n Melee weapons of operatives that received this order have the Ceaseless weapon rule.\n - **Dig In!**  \n\n Whenever an operative is shooting a friendly operative that has received this order, if you can retain any cover saves, you can re-roll any of your defence dice results of one result (e.g. results of 2).\n - **Move! Move! Move!**  \n\n Whenever an operative that's received this order is performing the Reposition action, add 1\" to its Move stat.\n ",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-WM-A-BR",
+          "nameEn": "Bring it Down!",
+          "textEn": "**STRATEGIC GAMBIT** if this operative is in the killzone. Select one enemy operative. Whenever a friendly DEATH KORPS operative is shooting against, fighting against or retaliating against that enemy operative, that friendly operative’s weapons have the Punishing weapon rule",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-wm.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-wm.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-BRU",
+      "nameEn": "Death Korps Bruiser",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "BRUISER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.7,
+        "silhouetteWidthMm": 31.5,
+        "headHeightMm": 33.75,
+        "torsoRadiusMm": 11.34,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-BRU-LG-0",
+          "weaponId": "IMP-DKK-BRU-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-BRU-TC-0",
+          "weaponId": "IMP-DKK-BRU-TC",
+          "nameEn": "Trench Club",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-BRU-A-BRU",
+          "nameEn": "Bruiser",
+          "textEn": "Once per turning point, when this operative is fighting or retaliating, in the Resolve Attack Dice step, you can ignore the damage inflicted on it from one normal success. If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-bru.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-bru.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-CON",
+      "nameEn": "Death Korps Confidant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "CONFIDANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.6,
+        "silhouetteWidthMm": 29.0,
+        "headHeightMm": 38.76,
+        "torsoRadiusMm": 10.44,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-CON-BP-0",
+          "weaponId": "IMP-DKK-CON-BP",
+          "nameEn": "Bolt Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-CON-BG-0",
+          "weaponId": "IMP-DKK-CON-BG",
+          "nameEn": "Boltgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-CON-LG-0",
+          "weaponId": "IMP-DKK-CON-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-CON-RLP-0",
+          "weaponId": "IMP-DKK-CON-RLP",
+          "nameEn": "Relic Laspistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-CON-B-0",
+          "weaponId": "IMP-DKK-CON-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-CON-CS-0",
+          "weaponId": "IMP-DKK-CON-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-CON-A-DIR",
+          "nameEn": "Directive",
+          "textEn": "Whenever this operative is activated, if you have not used the Second in Command rule during the battle, you can select one other ready friendly DEATH KORPS operative visible to and within 6\" of it.\nWhen this operative is expended, activate that other friendly operative before your opponent activates (if that operative is a TROOPER, ignore its Group Activation rule).",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-CON-A-GO",
+          "nameEn": "Guardsmen Orders",
+          "textEn": "**STRATEGIC GAMBIT** and **SUPPORT**\n A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER.\n Whenever it does, select one GUARDSMAN ORDER for all friendly DEATH KORPS operatives within 6\" of it to receive.\n Whenever a friendly operative receives a GUARDSMAN ORDER, apply its rules until the end of the turning point.\n Operatives cannot benefit from more than one GUARDSMAN ORDER at once; they only benefit from the most recent order they received during the turning point.\n \n - **Take Aim!**  \n\n Ranged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule.\n - **Fix Bayonets!**  \n\n Melee weapons of operatives that received this order have the Ceaseless weapon rule.\n - **Dig In!**  \n\n Whenever an operative is shooting a friendly operative that has received this order, if you can retain any cover saves, you can re-roll any of your defence dice results of one result (e.g. results of 2).\n - **Move! Move! Move!**  \n\n Whenever an operative that's received this order is performing the Reposition action, add 1\" to its Move stat.\n ",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-CON-A-SIC",
+          "nameEn": "Second In Command",
+          "textEn": "If a friendly WATCHMASTER operative is incapacitated and removed from the killzone, you can use this rule.\nIf you do, until the end of the battle, this operative can issue a GUARDSMAN ORDER as a STRATEGIC GAMBIT (even though it is not a WATCHMASTER operative).",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-con.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-con.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-GNR",
+      "nameEn": "Death Korps Gunner",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "GUNNER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.2,
+        "silhouetteWidthMm": 25.5,
+        "headHeightMm": 30.77,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-GNR-FL-0",
+          "weaponId": "IMP-DKK-GNR-FL",
+          "nameEn": "Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-GNR-GL-0",
+          "weaponId": "IMP-DKK-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Frag",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-GNR-GL-1",
+          "weaponId": "IMP-DKK-GNR-GL",
+          "nameEn": "Grenade Launcher",
+          "profileNameEn": "Krak",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-GNR-MG-0",
+          "weaponId": "IMP-DKK-GNR-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-GNR-PG-0",
+          "weaponId": "IMP-DKK-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-GNR-PG-1",
+          "weaponId": "IMP-DKK-GNR-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-GNR-B-0",
+          "weaponId": "IMP-DKK-GNR-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": "/art/portraits/imp-dkk-gnr.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-gnr.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-MDC",
+      "nameEn": "Death Korps Medic",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "MEDIC"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.4,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 30.94,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-MDC-LG-0",
+          "weaponId": "IMP-DKK-MDC-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-MDC-B-0",
+          "weaponId": "IMP-DKK-MDC-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-MDC-A-MDC",
+          "nameEn": "Medic!",
+          "textEn": "The first time during each turning point that another friendly DEATH KORPS operative would be incapacitated while visible to and within 3\" of this operative, you can use this rule,\r providing neither this nor that operative is within control range of an enemy operative.\r If you do, that friendly operative isn't incapacitated, has 1 wound remaining, and cannot be incapacitated for the remainder of that action.\rAfter that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's control range.\r Subtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends.  \n\r You cannot use this rule if this operative is incapacitated, or if it is a Shoot action and this operative would be a primary or secondary target.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-MDC-MDK",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly DEATH KORPS operative within this operative's control range to regain up to 2D3 lost wounds.\nIt cannot be an operative that the Medic! rule was used on during this turning point.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-mdc.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-mdc.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-SAP",
+      "nameEn": "Death Korps Sapper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SAPPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.4,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 30.09,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-SAP-LG-0",
+          "weaponId": "IMP-DKK-SAP-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-SAP-RD-0",
+          "weaponId": "IMP-DKK-SAP-RD",
+          "nameEn": "Remote Detonator",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-IMP-DKK-DETONATE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-SAP-B-0",
+          "weaponId": "IMP-DKK-SAP-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-SAP-A-ML",
+          "nameEn": "Mine Layer",
+          "textEn": "This operative is carrying your Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action on that marker, it can immediately perform a free Dash action.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-sap.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-sap.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-SNP",
+      "nameEn": "Death Korps Sniper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SNIPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 31.8,
+        "silhouetteWidthMm": 32.6,
+        "headHeightMm": 24.8,
+        "torsoRadiusMm": 11.74,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-SNP-LL-0",
+          "weaponId": "IMP-DKK-SNP-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Concealed",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            },
+            {
+              "id": "WR-SHARED-CONCEALED"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-SNP-LL-1",
+          "weaponId": "IMP-DKK-SNP-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Mobile",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-SNP-LL-2",
+          "weaponId": "IMP-DKK-SNP-LL",
+          "nameEn": "Long-Las",
+          "profileNameEn": "Stationary",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-HEAVY"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-SNP-B-0",
+          "weaponId": "IMP-DKK-SNP-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [],
+      "artUrl": "/art/portraits/imp-dkk-snp.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-snp.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-SPT",
+      "nameEn": "Death Korps Spotter",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "SPOTTER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.4,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 30.09,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-SPT-LG-0",
+          "weaponId": "IMP-DKK-SPT-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-SPT-MB-0",
+          "weaponId": "IMP-DKK-SPT-MB",
+          "nameEn": "Mortar Barrage",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-HEAVY",
+              "param": "Dash"
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-DKK-SPT-B-0",
+          "weaponId": "IMP-DKK-SPT-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-SPT-SPT",
+          "nameEn": "Spot",
+          "textEn": "**SUPPORT**\nSelect one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly DEATH KORPS operative within 3\" of this operative is shooting that enemy operative, you can use this effect. If you do:\n- That friendly operative's ranged weapons have the Seek Light weapon rule.\n- That enemy operative cannot be obscured.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-spt.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-spt.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-TRP",
+      "nameEn": "Death Korps Trooper",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "TROOPER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.4,
+        "silhouetteWidthMm": 25.0,
+        "headHeightMm": 30.94,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-TRP-LG-0",
+          "weaponId": "IMP-DKK-TRP-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-TRP-B-0",
+          "weaponId": "IMP-DKK-TRP-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-TRP-A-GA",
+          "nameEn": "Group Activation",
+          "textEn": "Whenever this operative is expended, you must then activate one other ready friendly DEATH KORPS TROOPER operative (if able) before your opponent activates.\nWhen that other operative is expended, your opponent then activates as normal (in other words, you cannot activate more than two operatives in succession with this rule).",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-trp.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-trp.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-VET",
+      "nameEn": "Death Korps Veteran",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VETERAN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 49.8,
+        "silhouetteWidthMm": 27.0,
+        "headHeightMm": 42.33,
+        "torsoRadiusMm": 9.72,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-VET-LG-0",
+          "weaponId": "IMP-DKK-VET-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-VET-BA-0",
+          "weaponId": "IMP-DKK-VET-BA",
+          "nameEn": "Bionic Arm",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-VET-A-BIO",
+          "nameEn": "Bionics",
+          "textEn": "Normal Dmg of 3 or more inflicts 1 less damage on this operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-VET-A-VG",
+          "nameEn": "Veteran Guardsman",
+          "textEn": "Whenever this operative is activated, it can receive one GUARDSMAN ORDER.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-vet.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-vet.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-VOX",
+      "nameEn": "Death Korps Vox-Operator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "VOX-OPERATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.9,
+        "silhouetteWidthMm": 27.2,
+        "headHeightMm": 34.77,
+        "torsoRadiusMm": 9.79,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-VOX-LG-0",
+          "weaponId": "IMP-DKK-VOX-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-VOX-B-0",
+          "weaponId": "IMP-DKK-VOX-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-VOX-A-RO",
+          "nameEn": "Relay Orders",
+          "textEn": "Once per turning point, when this operative receives a GUARDSMAN ORDER, if it's not within control range of enemy operatives, it can relay that order.\nWhenever an order is relayed, all friendly DEATH KORPS operatives in the killzone receive that order, then subtract 1 from this operative's APL stat until the end of its next activation.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-VOX-SIG",
+          "nameEn": "Signal",
+          "textEn": "**SUPPORT**\nSelect one other friendly DEATH KORPS operative visible to and within 6\" of this operative. Until the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-vox.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-vox.webp?v=25d3"
+    },
+    {
+      "id": "IMP-DKK-ZLT",
+      "nameEn": "Death Korps Zealot",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "DEATH KORPS",
+        "IMPERIUM",
+        "ASTRA MILITARUM",
+        "ZEALOT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.8,
+        "silhouetteWidthMm": 30.9,
+        "headHeightMm": 31.28,
+        "torsoRadiusMm": 11.12,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-DKK-ZLT-LG-0",
+          "weaponId": "IMP-DKK-ZLT-LG",
+          "nameEn": "Lasgun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "IMP-DKK-ZLT-B-0",
+          "weaponId": "IMP-DKK-ZLT-B",
+          "nameEn": "Bayonet",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-DKK-ZLT-A-TEP",
+          "nameEn": "The Emperor Protects",
+          "textEn": "Whenever an operative is shooting this operative, you can re-roll any of your defence dice.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-DKK-ZLT-A-UP",
+          "nameEn": "Uplifting Primer",
+          "textEn": "**SUPPORT**\nWhenever a friendly DEATH KORPS operative is within 3\" of this operative, that friendly operative's weapons have the Severe weapon rule.\n\n**Severe:** If you do not retain any critical successes, you can change one of your normal successes to a critical success. Any rules that take effect as a result of retaining a critical success (e.g. Devastating, Piercing Crits, etc.) still do.",
+          "apCost": null
+        }
+      ],
+      "artUrl": "/art/portraits/imp-dkk-zlt.webp?v=25d4",
+      "miniUrl": "/art/miniatures/imp-dkk-zlt.webp?v=25d3"
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-DKK-S-CTL",
+      "type": "strategy",
+      "nameEn": "Clear The Line",
+      "textEn": "Friendly DEATH KORPS operatives' melee weapons have the Accurate 1 weapon rule. Whenever a friendly DEATH KORPS operative is fighting wholly within your territory, or whenever it's retaliating, its melee weapons also have the Severe weapon rule.  \n **Accurate 1:** You can retain 1 Attack Die as a normal success without rolling it.  \n **Severe:** If you do not retain any critical successes, you can change one of your normal successes to a critical success. The Devastating and Piercing Crits weapon rules still take effect, but Punishing and Rending don't.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-S-RG",
+      "type": "strategy",
+      "nameEn": "Regroup",
+      "textEn": "**SUPPORT**\nSelect one friendly DEATH KORPS operative that is more than 3\" from enemy operatives.\nEach other friendly DEATH KORPS operative within 5\" of that operative and not within control range of enemy operatives can immediately perform a free Dash action in an order of your choice,\nbut each that does so must end that move closer to that operative.\nNote that a Comms Device from universal equipment only affects the second distance of this rule.  \n\nYou cannot use this ploy and the Chronometer faction equipment STRATEGIC GAMBIT in the same turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-S-SWF",
+      "type": "strategy",
+      "nameEn": "Siege Warfare",
+      "textEn": "Friendly DEATH KORPS operatives' ranged weapons have the Saturate and Accurate 1 weapon rules.  \n**Saturate:** The defender cannot retain Cover saves.  \n**Accurate x:** You can retain up to x Attack Dice as normal successes without rolling them.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-S-TC",
+      "type": "strategy",
+      "nameEn": "Take Cover",
+      "textEn": "Whenever an operative is shooting a friendly DEATH KORPS operative, if you can retain any cover saves, improve that friendly operative's Save stat by 1.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-T-CA",
+      "type": "firefight",
+      "nameEn": "Combined Arms",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly DEATH KORPS operative, if it is shooting an enemy operative that has been shot by another friendly DEATH KORPS operative during this turning point.\r You can re-roll any of your attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-T-IDA",
+      "type": "firefight",
+      "nameEn": "In Death, Atonement",
+      "textEn": "Use this firefight ploy when a ready friendly DEATH KORPS operative is incapacitated, if it is not within control range of enemy operatives.\r Before it is removed from the killzone, it can immediately perform one free action and you can change its order to do so.\r Unless otherwise specified, the operative would be injured for this. Note that that friendly operative is injured for the duration of that action.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-T-IL",
+      "type": "firefight",
+      "nameEn": "Inspirational Leadership",
+      "textEn": "**SUPPORT**\nUse this firefight ploy during a friendly DEATH KORPS WATCHMASTER or DEATH KORPS CONFIDANT operative's activation, before or after it performs an action.\nIt issues a GUARDSMAN ORDER.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-DKK-T-ILS",
+      "type": "firefight",
+      "nameEn": "In Life, Shame",
+      "textEn": "Use this firefight ploy when a friendly DEATH KORPS operative is activated and given an Engage order.\nIt receives every GUARDSMAN ORDER. This takes precedence over the normal rule that operatives cannot benefit from more than one GUARDSMAN ORDER at once.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-DKK-CM",
+      "nameEn": "Chronometer",
+      "textEn": "Once per battle STRATEGIC GAMBIT in the first or second turning point.\nEach friendly DEATH KORPS operative wholly within your territory can immediately perform a free Dash action in an order of your choice, but each that does so must end that move closer to an opponent's drop zone or killzone edge.  \n\nYou cannot use this STRATEGIC GAMBIT and the Regroup strategy ploy during the same turning point."
+    },
+    {
+      "id": "IMP-DKK-CB",
+      "nameEn": "Comm-Beads",
+      "textEn": "Whenever a friendly DEATH KORPS WATCHMASTER or friendly DEATH KORPS CONFIDANT operative issues a GUARDSMAN ORDER, you can use this rule.\nIf you do, instead of each friendly DEATH KORPS operative within 6\" of it receiving that order, you can select one friendly DEATH KORPS operative to receive that order."
+    },
+    {
+      "id": "IMP-DKK-HA",
+      "nameEn": "Hand Axes",
+      "textEn": "Friendly DEATH KORPS operatives have the following melee weapon:"
+    },
+    {
+      "id": "IMP-DKK-GB",
+      "nameEn": "Gas Bombardment",
+      "textEn": "Once per battle STRATEGIC GAMBIT. Place your Gas marker in the killzone; it cannot be placed underneath Vantage terrain.\nWhenever an operative is within 3\" of that marker, subtract 1 from its APL stat. In the Ready step of the next Strategy phase, remove that marker.\nNote that an operative's APL stat is only changed while it is within 3\" of that marker. If it moves more than 3\" from that marker, its APL stat is no longer changed by this rule."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-DKK-TA-GO",
+      "nameEn": "Guardsman Orders",
+      "textEn": "STRATEGIC GAMBIT and SUPPORT. A friendly DEATH KORPS WATCHMASTER operative can issue a GUARDSMAN ORDER to all friendly DEATH KORPS operatives within 6\" until the end of the turning point. Operatives only benefit from the most recent order received."
+    },
+    {
+      "id": "IMP-DKK-TA-GO-TA",
+      "nameEn": "[Order] Take Aim!",
+      "textEn": "Ranged weapons of operatives that received this order (excluding mortar barrage and remote detonator) have the Ceaseless weapon rule."
+    },
+    {
+      "id": "IMP-DKK-TA-GO-FB",
+      "nameEn": "[Order] Fix Bayonets!",
+      "textEn": "Melee weapons of operatives that received this order have the Ceaseless weapon rule."
+    },
+    {
+      "id": "IMP-DKK-TA-GO-DI",
+      "nameEn": "[Order] Dig In!",
+      "textEn": "Whenever an operative is shooting a friendly operative that has received this order, if you can retain any cover saves, you can re-roll any of your defence dice of one result."
+    },
+    {
+      "id": "IMP-DKK-TA-GO-MMM",
+      "nameEn": "[Order] Move! Move! Move!",
+      "textEn": "Whenever an operative that received this order is performing the Reposition action, add 1\" to its Move stat."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-IMP-DKK-DETONATE",
+      "nameEn": "Detonate",
+      "textEn": "Do not select a valid target. Instead, shoot against each operative within 2\" of your Mine marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Mine marker isn't in the killzone. At the end of the action, remove your Mine marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "2e754c9960f86d5ce5d86324502173475933d3c3d8b7679468dca9532c20702d"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "76bbbd0c8d90a914c3998ed4d0c2a6fac7604836a17fbf8c50ef0e54ef4fd937",
+    "version": "April '26",
+    "compositionHash": "2cb5e3192d6046979d7cf45603afe43d351dea44475e4df45bfdc2de1d919af4"
+  }
+}

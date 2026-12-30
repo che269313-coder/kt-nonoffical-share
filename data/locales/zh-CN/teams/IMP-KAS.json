@@ -1,0 +1,176 @@
+{
+  "killteamId": "IMP-KAS",
+  "nameZh": "卡舍津",
+  "operatives": {
+    "IMP-KAS-SGT": {
+      "nameZh": "卡舍津军士"
+    },
+    "IMP-KAS-MDC": {
+      "nameZh": "卡舍津战斗医疗兵"
+    },
+    "IMP-KAS-DT": {
+      "nameZh": "卡舍津爆破兵"
+    },
+    "IMP-KAS-GNR": {
+      "nameZh": "卡舍津炮手"
+    },
+    "IMP-KAS-RT": {
+      "nameZh": "卡舍津侦察兵"
+    },
+    "IMP-KAS-SS": {
+      "nameZh": "卡舍津神射手"
+    },
+    "IMP-KAS-TRP": {
+      "nameZh": "卡舍津士兵"
+    },
+    "IMP-KAS-VOX": {
+      "nameZh": "卡舍津通讯兵"
+    }
+  },
+  "weapons": {
+    "Bolt Pistol": "爆矢手枪",
+    "Hot-Shot Lasgun": "高能激光枪",
+    "Hot-Shot Laspistol": "高能激光手枪",
+    "Plasma Pistol": "等离子手枪",
+    "Chainsword": "链锯剑",
+    "Gun Butt": "枪托",
+    "Power Weapon": "动力武器",
+    "Flamer": "火焰喷射器",
+    "Grenade Launcher": "榴弹发射器",
+    "Hot-Shot Volley Gun": "高能齐射枪",
+    "Meltagun": "热熔枪",
+    "Plasma Gun": "等离子枪",
+    "Hot-Shot Marksman Rifle": "高能精确射手步枪"
+  },
+  "abilities": {
+    "IMP-KAS-SGT-AB-VL": {
+      "nameZh": "精锐领袖",
+      "textZh": "军士在杀戮区时，军事技艺可以额外选择另一项不同的技艺。"
+    },
+    "IMP-KAS-SGT-TC": {
+      "nameZh": "战术指挥",
+      "textZh": "0AP，指定一名友军获得一项未拥有的军事技艺至下次准备，或重新放置已有的扫荡标记。敌方控制范围内不可用。"
+    },
+    "IMP-KAS-MDC-A-MDC": {
+      "nameZh": "医疗兵！",
+      "textZh": "每转折点首次有另一名可见且在3″内的友军将失能时，双方均不受敌人控制且医疗兵存活、未被本次射击列为主次目标时可救援。保留1W且本行动内不会失能，行动后可免费冲刺到医疗兵控制范围内。双方APL各减1至各自下次激活结束，若被救者正在激活则结束激活。"
+    },
+    "IMP-KAS-MDC-MDK": {
+      "nameZh": "医疗包",
+      "textZh": "0AP，治疗控制范围内一名本转折点未被抢救的友军，恢复至多2D3点耐伤。敌方控制范围内不可用。"
+    },
+    "IMP-KAS-DT-A-MM": {
+      "nameZh": "热熔地雷",
+      "textZh": "携带地雷，可拾取，放置后可免费冲刺。不可放在敌方控制范围内，携带时失能且无法放置则移除。"
+    },
+    "IMP-KAS-DT-A-PM": {
+      "nameZh": "感应式地雷",
+      "textZh": "首次进入其他特工控制范围时移除并造成2D6+3伤害，幸存者中断行动。忽略携带该雷的爆破兵。"
+    },
+    "IMP-KAS-RT-A-RKZ": {
+      "nameZh": "侦察杀戮区",
+      "textZh": "以侦察兵为转移位置的中心时费用为0CP。"
+    },
+    "IMP-KAS-RT-AUS": {
+      "nameZh": "扫描",
+      "textZh": "1AP，至下次激活开始或失能为止，8″内敌人受到扫描，友军射击这些目标时忽略遮蔽。敌方控制范围内不可用。"
+    },
+    "IMP-KAS-SS-A-CAM": {
+      "nameZh": "迷彩披风",
+      "textZh": "受射击时忽略饱和，若可保留掩体豁免，可多保留一个或改为一个暴击成功。不能与高地强化掩体叠加。"
+    },
+    "IMP-KAS-TRP-A-AE": {
+      "nameZh": "多功能装备",
+      "textZh": "每转折点全队士兵共享一次烟雾弹和一次震荡弹，独立于通用装备次数。"
+    },
+    "IMP-KAS-VOX-BC": {
+      "nameZh": "战斗通讯",
+      "textZh": "1AP，指定另一名友军APL加1至其下次激活结束，修正后最多3。每次激活可用两次，敌方控制范围内不可用。"
+    }
+  },
+  "teamAbilities": {
+    "IMP-KAS-TA-SKATAR": {
+      "nameZh": "军事技艺",
+      "textZh": "战略计划，选择一项直到下次准备。全员开火使远程武器获得严重。迅捷突击使转移移动属性加1″。冷静如冰使每次射击、近战或反击序列中首次至少3点普通伤害减1。为了卡迪亚使近战攻击骰加1（最多4），主动近战首次出击伤害加1。"
+    },
+    "IMP-KAS-TA-RAP": {
+      "nameZh": "迅速开火",
+      "textZh": "整次激活不移动时可射击两次，警戒除外。两枪都须使用爆矢手枪、高能激光枪或高能激光手枪。"
+    }
+  },
+  "keywords": {
+    "KASRKIN": "卡舍津",
+    "IMPERIUM": "帝国",
+    "ASTRA MILITARUM": "星界军",
+    "LEADER": "领袖",
+    "SERGEANT": "军士",
+    "KASRKIN SERGEANT": "卡舍津军士",
+    "MEDIC": "医疗",
+    "COMBAT MEDIC": "战斗医疗兵",
+    "KASRKIN COMBAT MEDIC": "卡舍津战斗医疗兵",
+    "DEMO-TROOPER": "爆破兵",
+    "KASRKIN DEMO TROOPER": "卡舍津爆破兵",
+    "GUNNER": "炮手",
+    "KASRKIN GUNNER": "卡舍津炮手",
+    "RECON-TROOPER": "侦察兵",
+    "KASRKIN RECON-TROOPER": "卡舍津侦察兵",
+    "SHARPSHOOTER": "神射手",
+    "KASRKIN SHARPSHOOTER": "卡舍津神射手",
+    "TROOPER": "士兵",
+    "KASRKIN TROOPER": "卡舍津士兵",
+    "VOX-TROOPER": "通讯兵",
+    "KASRKIN VOX-TROOPER": "卡舍津通讯兵"
+  },
+  "ploys": {
+    "IMP-KAS-S-CS": {
+      "nameZh": "肃清扫荡",
+      "summaryZh": "放置标记，射手与目标都在标记水平5″内时获得不懈，下次准备移除。"
+    },
+    "IMP-KAS-S-EFC": {
+      "nameZh": "利用掩体",
+      "summaryZh": "友军在掩体中受到射击时可重投一颗防御骰。"
+    },
+    "IMP-KAS-S-EP": {
+      "nameZh": "灭敌弹幕",
+      "summaryZh": "对无法保留掩体豁免或受到扫描的敌人，高能武器获得暴击穿刺1，高能齐射枪改为穿刺1。"
+    },
+    "IMP-KAS-S-REL": {
+      "nameZh": "转移位置",
+      "summaryZh": "第一转折点后，选择距离敌人超过3″的友军。该特工与其3″内同样远离敌人的友军可按任意顺序免费冲刺。"
+    },
+    "IMP-KAS-T-CR": {
+      "nameZh": "掩护撤退",
+      "summaryZh": "友军后撤时，另一名可见且在6″内、未受敌人控制的友军可在移动后立即免费射击，可改为交战。"
+    },
+    "IMP-KAS-T-GNG": {
+      "nameZh": "寸土不让",
+      "summaryZh": "友军激活中或交火结束时指定一个己方任务标记或目标标记，双方争夺APL总和均为2时己方控制，至激活结束或下转折点开始。"
+    },
+    "IMP-KAS-T-NT": {
+      "nameZh": "消灭目标",
+      "summaryZh": "对无法保留掩体豁免或受到扫描的目标射击时，掷攻击骰后可重投任意攻击骰。"
+    },
+    "IMP-KAS-T-STI": {
+      "nameZh": "把握先机",
+      "summaryZh": "无先手时在交火阶段开始指定一名友军免费执行一个1AP行动，不可移动。"
+    }
+  },
+  "equipments": {
+    "IMP-KAS-FG": {
+      "nameZh": "前握把",
+      "summaryZh": "3″内数据卡上的非手枪远程武器获得精准1。"
+    },
+    "IMP-KAS-LRS": {
+      "nameZh": "长距离瞄具",
+      "summaryZh": "对超过6″的目标，高能武器获得饱和。"
+    },
+    "IMP-KAS-ROC": {
+      "nameZh": "卡迪亚圣物",
+      "summaryZh": "每转折点一次，射击、近战或反击有至少两枚失败骰时，可舍弃一枚并将另一枚保留为普通成功。"
+    },
+    "IMP-KAS-CD": {
+      "nameZh": "格斗匕首",
+      "summaryZh": "友军获得近战武器格斗匕首，3骰，4+命中，普通伤害3，暴击伤害4。"
+    }
+  }
+}

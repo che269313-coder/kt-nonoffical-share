@@ -1,0 +1,835 @@
+{
+  "killteamId": "AEL-BOK",
+  "factionId": "AEL",
+  "nameEn": "Blades Of Khaine",
+  "version": "April '26",
+  "season": "BHETA-DECIMA",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Seek & Destroy",
+    "Security",
+    "Recon",
+    "Infiltration"
+  ],
+  "compositionEn": "A BLADES OF KHAINE kill team is composed of:\n\n- 1 BLADES OF KHAINE operative selected from the following list:\n  - **DIRE AVENGER EXARCH** with one of the following options:\n    - Shuriken catapult; fists\n    - Twin shuriken catapult; gun butts\n    Or one option from each of the following:\n    - Diresword or power weapon\n    - Shuriken pistol or shimmershield\n  - **HOWLING BANSHEE EXARCH** with one of the following options:\n    - Mirrorswords\n    - Shuriken pistol; executioner\n    - Shuriken pistol; power weapon\n    - Shuriken pistol; triskele\n    - Triskele; power weapon\n  - **STRIKING SCORPION EXARCH** with one of the following options:\n    - Shuriken pistol; biting blade\n    - Shuriken pistol; scorpion's claw & chainsword\n    - Twin shuriken pistols; twin chainswords\n- 7 BLADES OF KHAINE operatives selected from the following list:\n  - **DIRE AVENGER WARRIOR**\n  - **HOWLING BANSHEE WARRIOR**\n  - **STRIKING SCORPION WARRIOR**",
+  "operatives": [
+    {
+      "id": "AEL-BOK-DAX",
+      "nameEn": "Dire Avenger Exarch",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "DIRE AVENGER",
+        "EXARCH"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 56.0,
+        "silhouetteWidthMm": 52.8,
+        "headHeightMm": 47.6,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-BOK-DAX-SC-0",
+          "weaponId": "AEL-BOK-DAX-SC",
+          "nameEn": "Shuriken Catapult",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-DAX-SP-0",
+          "weaponId": "AEL-BOK-DAX-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-DAX-TSC-0",
+          "weaponId": "AEL-BOK-DAX-TSC",
+          "nameEn": "Twin Shuriken Catapult",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-DAX-DS-0",
+          "weaponId": "AEL-BOK-DAX-DS",
+          "nameEn": "Diresword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-DAX-F-0",
+          "weaponId": "AEL-BOK-DAX-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": []
+        },
+        {
+          "id": "AEL-BOK-DAX-GB-0",
+          "weaponId": "AEL-BOK-DAX-GB",
+          "nameEn": "Gun Butts",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        },
+        {
+          "id": "AEL-BOK-DAX-PW-0",
+          "weaponId": "AEL-BOK-DAX-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-BOK-DAX-A-DT",
+          "nameEn": "Defence Tactics",
+          "textEn": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it's shooting an enemy operative that does, this operative's weapons have the Balanced weapon rule.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-BOK-DAX-A-EX",
+          "nameEn": "Exarch",
+          "textEn": "This operative can perform two Fight or two Shoot actions during its activation.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-BOK-DAX-A-SS",
+          "nameEn": "Shimmershield",
+          "textEn": "Whenever an operative is shooting a friendly BLADES OF KHAINE operative that's visible to and within 2\" of this operative, ignore the Piercing weapon rule. This operative only has this rule if you select the shimmershield weapon option.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-BOK-HBX",
+      "nameEn": "Howling Banshee Exarch",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "HOWLING BANSHEE",
+        "EXARCH"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 55.6,
+        "silhouetteWidthMm": 68.9,
+        "headHeightMm": 47.26,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-BOK-HBX-SP-0",
+          "weaponId": "AEL-BOK-HBX-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-HBX-TSK-0",
+          "weaponId": "AEL-BOK-HBX-TSK",
+          "nameEn": "Triskele (throw)",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-HBX-EXE-0",
+          "weaponId": "AEL-BOK-HBX-EXE",
+          "nameEn": "Executioner",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 7,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-HBX-MS-0",
+          "weaponId": "AEL-BOK-HBX-MS",
+          "nameEn": "Mirrorswords",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-HBX-PW-0",
+          "weaponId": "AEL-BOK-HBX-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-HBX-TSKM-0",
+          "weaponId": "AEL-BOK-HBX-TSKM",
+          "nameEn": "Triskele (slice)",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-BOK-HBX-A-BM",
+          "nameEn": "Banshee Mask",
+          "textEn": "Whenever this operative is fighting, worsen the Hit stat of the enemy operative's melee weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-BOK-HBX-A-EX",
+          "nameEn": "Exarch",
+          "textEn": "This operative can perform two Fight or two Shoot actions during its activation.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-BOK-SSX",
+      "nameEn": "Striking Scorpion Exarch",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 9,
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "LEADER",
+        "STRIKING SCORPION",
+        "EXARCH"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.2,
+        "silhouetteWidthMm": 49.6,
+        "headHeightMm": 40.12,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-BOK-SSX-SP-0",
+          "weaponId": "AEL-BOK-SSX-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-SSX-TSP-0",
+          "weaponId": "AEL-BOK-SSX-TSP",
+          "nameEn": "Twin Shuriken Pistols",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-SSX-BB-0",
+          "weaponId": "AEL-BOK-SSX-BB",
+          "nameEn": "Biting Blade",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-SSX-TCS-0",
+          "weaponId": "AEL-BOK-SSX-TCS",
+          "nameEn": "Twin Chainswords",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-CEASELESS"
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-SSX-SCC-0",
+          "weaponId": "AEL-BOK-SSX-SCC",
+          "nameEn": "Scorpion's Claw and Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 5,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-BOK-SSX-A-EX",
+          "nameEn": "Exarch",
+          "textEn": "This operative can perform two Fight or two Shoot actions during its activation.",
+          "apCost": null
+        },
+        {
+          "id": "AEL-BOK-SSX-A-M",
+          "nameEn": "Mandiblasters",
+          "textEn": "Whenever this operative performs the **Fight** action, at the start of the Roll Attack Dice step, inflict 2 damage on the enemy operative in that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-BOK-DAW",
+      "nameEn": "Dire Avenger Warrior",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "DIRE AVENGER",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 51.2,
+        "silhouetteWidthMm": 34.3,
+        "headHeightMm": 43.52,
+        "torsoRadiusMm": 12.35,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-BOK-DAW-SC-0",
+          "weaponId": "AEL-BOK-DAW-SC",
+          "nameEn": "Shuriken Catapult",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-DAW-F-0",
+          "weaponId": "AEL-BOK-DAW-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 4,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-BOK-DAW-A-DT",
+          "nameEn": "Defence Tactics",
+          "textEn": "Whenever this operative contests an objective marker or one of your mission markers, or whenever it's shooting an enemy operative that does, this operative's weapons have the Balanced weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-BOK-HBW",
+      "nameEn": "Howling Banshee Warrior",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 4,
+      "wounds": 8,
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "HOWLING BANSHEE",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.5,
+        "silhouetteWidthMm": 62.2,
+        "headHeightMm": 40.38,
+        "torsoRadiusMm": 15.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-BOK-HBW-SP-0",
+          "weaponId": "AEL-BOK-HBW-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-HBW-PW-0",
+          "weaponId": "AEL-BOK-HBW-PW",
+          "nameEn": "Power Weapon",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-BOK-HBW-A-BM",
+          "nameEn": "Banshee Mask",
+          "textEn": "Whenever this operative is fighting, worsen the Hit stat of the enemy operative's melee weapons by 1. This isn't cumulative with being injured.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "AEL-BOK-SSW",
+      "nameEn": "Striking Scorpion Warrior",
+      "moveIn": 7,
+      "apl": 3,
+      "save": 3,
+      "wounds": 8,
+      "keywords": [
+        "BLADES OF KHAINE",
+        "AELDARI",
+        "ASURYANI",
+        "STRIKING SCORPION",
+        "WARRIOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 28.0,
+        "shortMm": 28.0,
+        "rimHeightMm": 3.5,
+        "raw": "28"
+      },
+      "modelBox": {
+        "totalHeightMm": 39.5,
+        "silhouetteWidthMm": 34.9,
+        "headHeightMm": 33.57,
+        "torsoRadiusMm": 12.56,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "AEL-BOK-SSW-SP-0",
+          "weaponId": "AEL-BOK-SSW-SP",
+          "nameEn": "Shuriken Pistol",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        },
+        {
+          "id": "AEL-BOK-SSW-CS-0",
+          "weaponId": "AEL-BOK-SSW-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RENDING"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "AEL-BOK-SSW-A-M",
+          "nameEn": "Mandiblasters",
+          "textEn": "Whenever this operative performs the **Fight** action, at the start of the Roll Attack Dice step, inflict 2 damage on the enemy operative in that sequence.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "AEL-BOK-S-DOD",
+      "type": "strategy",
+      "nameEn": "Dance Of Death",
+      "textEn": "Select two friendly BLADES OF KHAINE operatives visible to and within 6\" of each other. Remove them both from the killzone and set them back up in each other's previous locations (in other words, swap their positions).",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-S-FW",
+      "type": "strategy",
+      "nameEn": "Forewarned",
+      "textEn": "Whenever an operative is shooting a ready friendly BLADES OF KHAINE operative, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-S-KV",
+      "type": "strategy",
+      "nameEn": "Khaine's Vengeance",
+      "textEn": "Whenever a friendly BLADES OF KHAINE operative is shooting an expended enemy operative, that friendly operative's ranged weapons have the Ceaseless weapon rule.  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-S-RP",
+      "type": "strategy",
+      "nameEn": "Ruthless Poise",
+      "textEn": "Whenever a friendly BLADES OF KHAINE operative is fighting a ready enemy operative, that friendly operative's melee weapons have the Ceaseless weapon rule.  \n**Ceaseless:** Can re-roll any or all results of one value (e.g. all results of 2)",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-T-BW",
+      "type": "firefight",
+      "nameEn": "Bladewind",
+      "textEn": "Use this firefight ploy during a friendly BLADES OF KHAINE operative's activation. During that activation, that operative can perform two Fight actions.",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-T-CON",
+      "type": "firefight",
+      "nameEn": "Contempt",
+      "textEn": "Use this firefight ploy when a friendly BLADES OF KHAINE operative is retaliating or an enemy operative is shooting it, after your opponent rolls their attack dice, but before re- rolls.\nUntil the end of the sequence, your opponent cannot re-roll their attack dice (if your opponent declared the use of any firefight ploys during that sequence that would allow them to re-roll,\nthat ploy is cancelled and the CP spent on it is refunded).",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-T-FL",
+      "type": "firefight",
+      "nameEn": "Fading Light",
+      "textEn": "Use this Tactical Ploy during a friendly BLADES OF KHAINES operative is activatedoperative's activation, before or after it performs an action. Until the end of its activation, that operative can perform the Fall Back action for one less action point (to a minimum of 0AP).",
+      "cpCost": 1
+    },
+    {
+      "id": "AEL-BOK-T-SF",
+      "type": "firefight",
+      "nameEn": "Starfall",
+      "textEn": "Use this firefight ploy during a friendly BLADES OF KHAINE operative's activation. During that activation, that operative can perform two Shoot actions.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "AEL-BOK-ROP",
+      "nameEn": "Rune Of Prophecy",
+      "textEn": "Once per battle, after rolling off to decide initiative, you can add D3 to, or subtract D3 from, your result."
+    },
+    {
+      "id": "AEL-BOK-ROS",
+      "nameEn": "Rune Of Shielding",
+      "textEn": "Once per battle, when an attack dice inflicts Normal Dmg on a friendly BLADES OF KHAINE operative, you can ignore that inflicted damage."
+    },
+    {
+      "id": "AEL-BOK-ROF",
+      "nameEn": "Rune Of Foresight",
+      "textEn": "When this equipment is revealed, roll one D3. In the Strategy phase of the turning point equal to the result, you gain 1 additional CP."
+    },
+    {
+      "id": "AEL-BOK-WBT",
+      "nameEn": "Wraithbone Talisman",
+      "textEn": "Once per turning point, when a friendly BLADES OF KHAINE operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "AEL-BOK-TA-ASTE",
+      "nameEn": "Aspect Techniques",
+      "textEn": "Each ASPECT TECHNIQUE is in a category: Dire Avenger, Howling Banshee and Striking Scorpion. Each ASPECT TECHNIQUE can only be used with a friendly operative that has the matching Aspect keyword, and each will specify when it can be used and what its effects are. In addition:\n- You cannot use more than one ASPECT TECHNIQUE per activation or counteraction.\n- You cannot use each ASPECT TECHNIQUE more than once per turning point.\n- If every friendly BLADES OF KHAINE operative selected for deployment has the same Aspect keyword (e.g. STRIKING SCORPION), you cannot use each ASPECT TECHNIQUE more than twice per turning point (instead of once)."
+    },
+    {
+      "id": "AEL-BOK-TA-ASTE-DA",
+      "nameEn": "Dire Avenger Aspect Technique",
+      "textEn": "**The Slicing Hurricane**  \n\nUse this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Reposition action.\nThat operative can perform the Shoot action during that action (it must do so in a location it can be placed, and any remaining move distance it had from that Reposition action can be used after it does so).\nYou must select its shuriken catapult, shuriken pistol or twin shuriken catapult for that Shoot action.\n  \n  \n\n**Death Of A Thousand Blades**  \n\nUse this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Shoot action and you select a shuriken catapult or twin shuriken catapult.\nUntil the end of that action, that weapon has the Torrent 2\" weapon rule, but you cannot select more than one secondary target.\n  \n  \n\n**Vigilance Of The Avenger**  \n\nUse this ASPECT TECHNIQUE when a friendly DIRE AVENGER operative is performing the Shoot action and you select a shuriken catapult or twin shuriken catapult. Until the end of that action, that weapon has the Lethal 5+ weapon rule.\n  \n  \n\n**Unstinting, Immovable**  \n\nUse this ASPECT TECHNIQUE when an operative is shooting a friendly DIRE AVENGER operative, and you've rolled two or more fails. You can discard one of them to retain the other as a normal success instead.\n  \n  \n\n**Raging Heat Of The Dying Flame**  \n\nUse this ASPECT TECHNIQUE during a friendly DIRE AVENGER operative's activation. Until the start of that operative's next activation, you can ignore any changes to its stats from being injured (including its weapons' stats)."
+    },
+    {
+      "id": "AEL-BOK-TA-ASTE-HB",
+      "nameEn": "Howling Banshee Aspect Technique",
+      "textEn": "**The Woe**  \n\nUse this ASPECT TECHNIQUE during a friendly HOWLING BANSHEE operative's activation, after it's performed the Charge action and incapacitated an enemy operative during the Fight action, and is no longer within control range of\nenemy operatives. That friendly operative can immediately perform a free Charge action using any remaining move distance it had from that first Charge action. That operative can perform two Charge actions during its activation to do so. The operative cannot have performed any other actions\nduring this activation (but can do so after resolving this ASPECT TECHNIQUE).\n\n**Rain of Tears**  \n\nUse this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is fighting, after you strike with a critical success, if the enemy operative isn't incapacitated. End that sequence (any remaining attack dice are discarded) and immediately perform a free Fall\nBack action up to 3\" with that operative (then the Fight action ends). That operative can do so even if it's performed an action that prevents it from performing the Fall Back action.\n\n**Shriek-That-Kills**  \n\nUse this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is performing the Shoot action. Until the end of that action, that operative can use the following ranged weapon:\n|**Name**|**ATK**|**HIT**|**DMG**|\n|-----|:---:|:---:|:---:|\n|Shriek-That-Kills|5|3+|1/2|\n|Weapon Rules|\n|Range 6\", Saturate, Seek Light, Stun, Torrent 1|\n\n**Acrobatic**  \n\nUse this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative performs an action in which it moves. Until the end of the action, that operative:\n\n- Can ignore all vertical distances whenever it drops and climbs.\n- Can move through enemy operatives, move within control range of them, and during the Charge action can leave their control range (it must still end the move following all requirements for that move).\n- Cannot move more than its Move stat if it's the Charge action.\n\n**Scream-That-Steals**  \n\nUse this ASPECT TECHNIQUE when a friendly HOWLING BANSHEE operative is fighting or retaliating, at the start of the Resolve Attack Dice step. You can resolve one of your successes before the normal order.\nIf you do, that success must be used to block."
+    },
+    {
+      "id": "AEL-BOK-TA-ASTE-SS",
+      "nameEn": "Striking Scorpion Aspect Technique",
+      "textEn": "**Patient Stalk, Sudden Blow**  \n\nUse this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative that has a Conceal order performs the Reposition action.\nDuring that action, that operative can move within control range of enemy operatives (it cannot end the move there),\nand you can inflict D3+2 damage on one enemy operative it moved within control range of after it has moved.\n  \n  \n\n**Strike and Fade**  \n\nUse this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative incapacitates an enemy operative during the Fight action, and is no longer within 3\" of enemy operatives.\nChange that friendly operative's order to Conceal and it can immediately perform a free Dash action, even if it has performed an action that prevents it from performing the Dash action.\n  \n  \n\n**Scorpion's Eye**  \n\nUse this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative is performing the Shoot action and you select a shuriken pistol. Until the end of that action, that weapon has the Seek Light weapon rule.\n  \n  \n\n**Merciless Strikes**  \n\nUse this ASPECT TECHNIQUE when a friendly STRIKING SCORPION operative is fighting, the first time you strike with a critical success during that sequence. Until the end of that sequence, that operative's melee weapon has the Shock weapon rule.\n  \n  \n\n**One with the Gloom**  \n\nUse this ASPECT TECHNIQUE during a friendly STRIKING SCORPION operative's activation. Until the start of its next activation, while that operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\"."
+    },
+    {
+      "id": "AEL-BOK-TA-AT",
+      "nameEn": "Archetypes",
+      "textEn": "Seek & Destroy, or the associated archetype of the most common Aspect Keyword in your kill team (if two keywords are equally most common, you can choose on of those keywords). Aspect keywords and their asociated archetypes are as follows:\n- **DIRE AVENGER**: Security\n- **HOWLING BANSHEE**: Recon\n- **STRIKING SCORPION**: Infiltration"
+    }
+  ],
+  "weaponRules": [],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "407f7f0d6d56eb2dcf41ebe94644cf3c9b12d0adab6198c93e018e225c9bb6ec",
+    "version": "April '26",
+    "compositionHash": "5a625b6d1eb1e8a8ee5a6441484ac1e9a3eacbaafa68ee4876ad816254ab6a33"
+  }
+}

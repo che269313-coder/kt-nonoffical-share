@@ -1,0 +1,1176 @@
+{
+  "killteamId": "IMP-SANC",
+  "factionId": "IMP",
+  "nameEn": "Sanctifiers",
+  "version": "February '26",
+  "season": "Volkus",
+  "classified": true,
+  "playable": false,
+  "archetypes": [
+    "Security",
+    "Seek & Destroy"
+  ],
+  "compositionEn": "A SANCTIFIER kill team is composed of:\n\n- 1 SANCTIFIER CONFESSOR\n- 1 SANCTIFIER CHERUB\n- 9 SANCTIFIER operatives selected from the following list:\n  - CONFLAGRATOR\n  - DEATH CULT ASSASSIN\n  - DRILL ABBOT\n  - MIRACULIST\n  - MISSIONARY with one of the following options:\n    - Ministorum flamer; brazier of holy fire\n    - Ministorum flamer; gun butt; holy relic\n  - MISSIONARY with one of the following options:\n    - Meltagun; chainsword; holy relic\n    - Plasma gun; chainsword; brazier of holy fire\n  - PERSECUTOR\n  - PREACHER\n  - RELIQUANT\n  - SALVATIONIST\n\nOther than PREACHER operatives, your kill team can only include each operative above once.  \n\nYour kill team can only include up to four PREACHER operatives.  \n\nYou cannot select an option that includes a brazier of holy fire more than once per battle.",
+  "operatives": [
+    {
+      "id": "IMP-SANC-CFS",
+      "nameEn": "Sanctifier Confessor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 10,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "LEADER",
+        "CONFESSOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 32.0,
+        "shortMm": 32.0,
+        "rimHeightMm": 3.5,
+        "raw": "32"
+      },
+      "modelBox": {
+        "totalHeightMm": 63.2,
+        "silhouetteWidthMm": 33.8,
+        "headHeightMm": 53.72,
+        "torsoRadiusMm": 12.17,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-CFS-MOC-0",
+          "weaponId": "IMP-SANC-CFS-MOC",
+          "nameEn": "Mace of Censure",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 5,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-CFS-A-CD",
+          "nameEn": "Commanding Declamation",
+          "textEn": "Whenever an enemy operative would perform an action during an activation or counteraction while visible to and within 6\" of this operative, you can use this rule.\nIf you do, roll one D6: if the result is higher than that enemy operative's APL stat:\n\n- It cannot perform that action during that activation/counteraction (the AP spent on it isn't refunded). If it's a counteraction, that counteraction ends.\n- You cannot use this rule again during the battle.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-CFS-A-LTP",
+          "nameEn": "Lead The Procession",
+          "textEn": "In each turning point after the first, whenever this operative is an ORATOR and performs the Charge, Fall Back or Reposition action during its activation, you can use this rule before it moves. If you do, determine each other friendly SANCTIFIER operative that's benefitting from the SERMON and is visible to this operative (or vice versa).\r After this operative ends that action, each of those friendly SANCTIFIER operatives can immediately perform a free Charge, Fall Back or Reposition action in an order of your choice (choose separately for each), but each cannot move more than 3\" and must end that move in a location where they are still benefitting from the SERMON.\r If this operative is incapacitated before this rule is fully resolved, e.g. from the Guard action's interruption (see close quarters rules, Kill Team Core Book), don't remove it from the killzone until this rule has been resolved.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-CRB",
+      "nameEn": "Sanctifier Cherub",
+      "moveIn": 7,
+      "apl": 2,
+      "save": 5,
+      "wounds": 5,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "CHERUB"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 47.0,
+        "silhouetteWidthMm": 40.3,
+        "headHeightMm": 39.95,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-CRB-INC-0",
+          "weaponId": "IMP-SANC-CRB-INC",
+          "nameEn": "Incentiviser",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-CRB-A-CRB",
+          "nameEn": "Cherub",
+          "textEn": "\n- Whenever determining control of an objective marker, treat this operative's APL stat as 1 lower. Note this isn't a change to its APL stat, so any changes are cumulative with this.\n- Whenever this operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\n- This operative cannot use any weapons that aren't on its datacard, or perform unique actions other than Incentivise.\n",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-CRB-A-FLY",
+          "nameEn": "Fly",
+          "textEn": "Whenever this operative is performing the Charge, Fall Back or Reposition action, it can FLY. If it does, don't move it.\nInstead, remove it from the killzone and set it back up wholly within a distance equal to its Move stat horizontally of its original location (in a killzone that uses the close quarters rules, e.g. Killzone: Gallowdark, this distance cannot be measured over or through Wall terrain).\nNote that it gains no additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless it's the Charge action, it cannot be set up within control range of an enemy operative.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-CRB-INC",
+          "nameEn": "Incentivise",
+          "textEn": "SUPPORT. Select one other friendly SANCTIFIER operative (excluding CONFESSOR, DEATH CULT ASSASSIN, MIRACULIST and ORATOR) visible to and within 2\" of this operative.\nUntil the end of that operative's next activation, add 1 to its APL stat.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-CFG",
+      "nameEn": "Sanctifier Conflagrator",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "CONFLAGRATOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 37.9,
+        "silhouetteWidthMm": 27.1,
+        "headHeightMm": 32.21,
+        "torsoRadiusMm": 9.76,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-CFG-THF-0",
+          "weaponId": "IMP-SANC-CFG-THF",
+          "nameEn": "Twin Hand Flamers",
+          "profileNameEn": "Focused",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-CFG-THF-1",
+          "weaponId": "IMP-SANC-CFG-THF",
+          "nameEn": "Twin Hand Flamers",
+          "profileNameEn": "Twin Torrent",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 0
+            },
+            {
+              "id": "WR-IMP-SANC-TWIN"
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-CFG-GB-0",
+          "weaponId": "IMP-SANC-CFG-GB",
+          "nameEn": "Gun Butts",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-CFG-A-SR",
+          "nameEn": "Sanctification Rack",
+          "textEn": "This operative can perform the Sanctification Orb action (see faction equipment). Doing so in this manner doesn't count towards the once per turning point limit (i.e. if you also select that equipment for other operatives).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-ASS",
+      "nameEn": "Sanctifier Cult Assassin",
+      "moveIn": 6,
+      "apl": 3,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "DEATH CULT ASSASSIN"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 38.6,
+        "silhouetteWidthMm": 32.2,
+        "headHeightMm": 32.81,
+        "torsoRadiusMm": 11.59,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-ASS-TK-0",
+          "weaponId": "IMP-SANC-ASS-TK",
+          "nameEn": "Throwing Knives",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 2,
+          "critDmg": 5,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SILENT"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-ASS-RB-0",
+          "weaponId": "IMP-SANC-ASS-RB",
+          "nameEn": "Ritual Blades",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-ASS-A-BS",
+          "nameEn": "Bladed Stance",
+          "textEn": "Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-ASS-TA",
+          "nameEn": "Trained Assassin",
+          "textEn": "Change this operative's order.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-ABB",
+      "nameEn": "Sanctifier Drill Abbot",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "DRILL ABBOT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 36.7,
+        "silhouetteWidthMm": 28.5,
+        "headHeightMm": 31.2,
+        "torsoRadiusMm": 10.26,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-ABB-GH-0",
+          "weaponId": "IMP-SANC-ABB-GH",
+          "nameEn": "Great Hammer",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-SHOCK"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-ABB-A-NS",
+          "nameEn": "Null Skull",
+          "textEn": "Whenever an enemy operative is within 4\" of this operative, that enemy operative's APL stat cannot be added to (remove all positive APL stat changes it has). If an enemy operative that's more than 4\" from this operative has a positive APL stat change and your opponent spends its final AP to move that operative within 4\" of this operative, this can cause your opponent to have spent more AP than its APL stat - this is permitted in this situation.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-ABB-A-SPD",
+          "nameEn": "Schola Progenium Disciplinarian",
+          "textEn": "Whenever a friendly SANCTIFIER operative is within 6\" of this operative, you can ignore any changes to that operative's stats from being injured (including its weapons' stats).",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-PER",
+      "nameEn": "Sanctifier Persecutor",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "PERSECUTOR"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 40.0,
+        "silhouetteWidthMm": 39.7,
+        "headHeightMm": 34.0,
+        "torsoRadiusMm": 13.75,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-PER-HF-0",
+          "weaponId": "IMP-SANC-PER-HF",
+          "nameEn": "Hand Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 3,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-PER-EV-0",
+          "weaponId": "IMP-SANC-PER-EV",
+          "nameEn": "Eviscerator",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-PER-A-FR",
+          "nameEn": "Fanatical Retribution",
+          "textEn": "If this operative is incapacitated during the Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before this operative is removed from the killzone.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-PER-A-MC",
+          "nameEn": "Merciless Castigation",
+          "textEn": "The first time this operative performs the Fight action during each of its activations, if neither it nor the enemy operative in that sequence is incapacitated, this operative can immediately perform a free Fight action afterwards, but you cannot select any other enemy operative to fight against during that action (and only if it's still valid to fight against).\nThis takes precedence over action restrictions.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-MIR",
+      "nameEn": "Sanctifier Miraculist",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 4,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "MIRACULIST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 45.2,
+        "silhouetteWidthMm": 28.9,
+        "headHeightMm": 38.42,
+        "torsoRadiusMm": 10.4,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-MIR-HL-0",
+          "weaponId": "IMP-SANC-MIR-HL",
+          "nameEn": "Holy Light",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 3
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIR-WIF-0",
+          "weaponId": "IMP-SANC-MIR-WIF",
+          "nameEn": "Wreath In Fire",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-BLAST",
+              "value": 1
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-IMP-SANC-WREATHED"
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIR-BH-0",
+          "weaponId": "IMP-SANC-MIR-BH",
+          "nameEn": "Burning Hands",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 1,
+          "hit": 2,
+          "normalDmg": 7,
+          "critDmg": 8,
+          "rules": [
+            {
+              "id": "WR-UNIV-BRUTAL"
+            },
+            {
+              "id": "WR-UNIV-LIMITED",
+              "value": 1
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIR-F-0",
+          "weaponId": "IMP-SANC-MIR-F",
+          "nameEn": "Fists",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 1,
+          "hit": 5,
+          "normalDmg": 1,
+          "critDmg": 2,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-MIR-A-MIR",
+          "nameEn": "Miracle",
+          "textEn": "The first time this operative would be incapacitated during the battle, it's not incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action.\nAll remaining attack dice are discarded (including yours if this operative is fighting or retaliating), then this operative can immediately perform a free Dash or Fall Back action (for the latter, it cannot move more than 3\"), even if it's performed an action that prevents it from performing those actions.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-MIS",
+      "nameEn": "Sanctifier Missionary",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 8,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "MISSIONARY"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 59.1,
+        "silhouetteWidthMm": 28.0,
+        "headHeightMm": 50.23,
+        "torsoRadiusMm": 10.08,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-MIS-BOHFR-0",
+          "weaponId": "IMP-SANC-MIS-BOHFR",
+          "nameEn": "Brazier Of Holy Fire",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIS-MG-0",
+          "weaponId": "IMP-SANC-MIS-MG",
+          "nameEn": "Meltagun",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 6,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-DEVASTATING",
+              "value": 4
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 2
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIS-MF-0",
+          "weaponId": "IMP-SANC-MIS-MF",
+          "nameEn": "Ministorum Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 8
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 2
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIS-PG-0",
+          "weaponId": "IMP-SANC-MIS-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Standard",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIS-PG-1",
+          "weaponId": "IMP-SANC-MIS-PG",
+          "nameEn": "Plasma Gun",
+          "profileNameEn": "Supercharge",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 5,
+          "critDmg": 6,
+          "rules": [
+            {
+              "id": "WR-UNIV-HOT"
+            },
+            {
+              "id": "WR-UNIV-LETHAL",
+              "value": 5
+            },
+            {
+              "id": "WR-UNIV-PIERCING",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIS-BOHFM-0",
+          "weaponId": "IMP-SANC-MIS-BOHFM",
+          "nameEn": "Brazier Of Holy Fire",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 4,
+          "rules": [
+            {
+              "id": "WR-UNIV-SHOCK"
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-MIS-CS-0",
+          "weaponId": "IMP-SANC-MIS-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        },
+        {
+          "id": "IMP-SANC-MIS-GB-0",
+          "weaponId": "IMP-SANC-MIS-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-MIS-A-HR",
+          "nameEn": "Holy Relic",
+          "textEn": " If this operative has a holy relic, it's always benefitting from the SERMON",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-MIS-A-STWOTGE",
+          "nameEn": "Spread The Word Of The God-Emperor",
+          "textEn": "Whenever this operative is more than 6\" from other friendly operatives, its weapons have the Severe weapon rule.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-PRC",
+      "nameEn": "Sanctifier Preacher",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "PREACHER"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 35.7,
+        "silhouetteWidthMm": 28.5,
+        "headHeightMm": 30.35,
+        "torsoRadiusMm": 10.26,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-PRC-HF-0",
+          "weaponId": "IMP-SANC-PRC-HF",
+          "nameEn": "Hand Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-PRC-CS-0",
+          "weaponId": "IMP-SANC-PRC-CS",
+          "nameEn": "Chainsword",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 4,
+          "hit": 4,
+          "normalDmg": 4,
+          "critDmg": 5,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-PRC-A-DTF",
+          "nameEn": "Defend The Faith",
+          "textEn": "Whenever this operative controls an objective marker, it's benefitting from the SERMON.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-REL",
+      "nameEn": "Sanctifier Reliquant",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "RELIQUANT"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 69.8,
+        "silhouetteWidthMm": 34.8,
+        "headHeightMm": 59.33,
+        "torsoRadiusMm": 12.53,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-REL-HF-0",
+          "weaponId": "IMP-SANC-REL-HF",
+          "nameEn": "Hand Flamer",
+          "profileNameEn": "",
+          "type": "ranged",
+          "atk": 4,
+          "hit": 2,
+          "normalDmg": 3,
+          "critDmg": 3,
+          "rules": [
+            {
+              "id": "WR-UNIV-RANGE",
+              "value": 6
+            },
+            {
+              "id": "WR-UNIV-SATURATE"
+            },
+            {
+              "id": "WR-UNIV-TORRENT",
+              "value": 1
+            },
+            {
+              "id": "WR-IMP-SANC-BLAZE"
+            }
+          ]
+        },
+        {
+          "id": "IMP-SANC-REL-GB-0",
+          "weaponId": "IMP-SANC-REL-GB",
+          "nameEn": "Gun Butt",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 4,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-REL-A-CI",
+          "nameEn": "Cult Icon",
+          "textEn": "Whenever determining control of a marker within 4\" of this operative, treat the total APL stat of friendly SANCTIFIER operatives that contest it as 1 higher if at least one friendly SANCTIFIER operative contests that marker.\nNote this isn't a change to the APL stat, so any changes are cumulative with this.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-REL-A-ICD",
+          "nameEn": "Imperial Cult Devotion",
+          "textEn": "Once per turning point, when a ready friendly SANCTIFIER operative is incapacitated while visible to and within 6\" of this operative, you can use this rule.\r If you do, before that operative is removed from the killzone, it can perform one free action (excluding Fight), and you can change its order to do so.\r It's then removed from the killzone as normal.",
+          "apCost": null
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    },
+    {
+      "id": "IMP-SANC-SAL",
+      "nameEn": "Sanctifier Salvationist",
+      "moveIn": 6,
+      "apl": 2,
+      "save": 5,
+      "wounds": 7,
+      "keywords": [
+        "SANCTIFIER",
+        "IMPERIUM",
+        "ADEPTUS MINISTORUM",
+        "SALVATIONIST"
+      ],
+      "base": {
+        "shape": "round",
+        "longMm": 25.0,
+        "shortMm": 25.0,
+        "rimHeightMm": 3.5,
+        "raw": "25"
+      },
+      "modelBox": {
+        "totalHeightMm": 54.4,
+        "silhouetteWidthMm": 26.0,
+        "headHeightMm": 46.24,
+        "torsoRadiusMm": 9.5,
+        "sizeSource": "photo-measured"
+      },
+      "weapons": [
+        {
+          "id": "IMP-SANC-SAL-SS-0",
+          "weaponId": "IMP-SANC-SAL-SS",
+          "nameEn": "Soulstave",
+          "profileNameEn": "",
+          "type": "melee",
+          "atk": 3,
+          "hit": 5,
+          "normalDmg": 2,
+          "critDmg": 3,
+          "rules": []
+        }
+      ],
+      "abilities": [
+        {
+          "id": "IMP-SANC-SAL-A-CF",
+          "nameEn": "Conversion Field",
+          "textEn": "Whenever an operative more than 6\" from this operative is shooting a friendly SANCTIFIER operative within 6\" of this operative, improve that friendly operative's Save stat by 1.",
+          "apCost": null
+        },
+        {
+          "id": "IMP-SANC-SAL-MED",
+          "nameEn": "Medikit",
+          "textEn": "Select one friendly SANCTIFIER operative within this operative's control range to regain up to 2D3 lost wounds.\nThis operative cannot perform this action while within control range of an enemy operative.",
+          "apCost": 1
+        }
+      ],
+      "artUrl": null,
+      "miniUrl": null
+    }
+  ],
+  "ploys": [
+    {
+      "id": "IMP-SANC-S-FB",
+      "type": "strategy",
+      "nameEn": "Fervent Brawl",
+      "textEn": "Whenever a friendly SANCTIFIER operative that's benefitting from the SERMON is fighting or retaliating, its melee weapons have the Ceaseless weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-S-RTF",
+      "type": "strategy",
+      "nameEn": "Rally The Flock",
+      "textEn": "Each friendly SANCTIFIER operative (excluding ORATOR) that's benefitting from the SERMON can immediately perform a free Dash or Fall Back action in an order of your choice (choose separately for each and, for the latter, it cannot move more than 3\").\nEach that does so must end that move closer and visible to (or vice versa) a friendly ORATOR operative. You cannot use this ploy during the first turning point.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-S-TEP",
+      "type": "strategy",
+      "nameEn": "The Emperor Protects",
+      "textEn": "Whenever an operative is shooting a friendly SANCTIFIER operative that's benefitting from the SERMON, you can re-roll any of your defence dice results of one result (e.g. results of 2).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-S-ZB",
+      "type": "strategy",
+      "nameEn": "Zealous Persecution",
+      "textEn": "Whenever a friendly SANCTIFIER operative is fighting during an activation in which it performed the Charge action, its melee weapons have the Lethal 5+ weapon rule.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-T-AE",
+      "type": "firefight",
+      "nameEn": "Ardent Eradication",
+      "textEn": "Use this firefight ploy after rolling your attack dice for a friendly SANCTIFIER operative, if it's shooting against or fighting against an enemy operative that's within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR).\nYou can re-roll any of your attack dice.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-T-RF",
+      "type": "firefight",
+      "nameEn": "Redeemed Through Fire",
+      "textEn": "Use this firefight ploy when a friendly SANCTIFIER operative that has a weapon with the Blaze weapon rule is incapacitated, before it's removed from the killzone.\nEach enemy operative visible to and within 2\" of it gains one of your Blaze tokens (if it doesn't already have one).",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-T-ROS",
+      "type": "firefight",
+      "nameEn": "Rosarius",
+      "textEn": "Use this firefight ploy when an attack dice inflicts Normal Dmg on a friendly SANCTIFIER operative. Ignore that inflicted damage.",
+      "cpCost": 1
+    },
+    {
+      "id": "IMP-SANC-T-UWD",
+      "type": "firefight",
+      "nameEn": "Unwavering Devotion",
+      "textEn": "Use this firefight ploy when a friendly SANCTIFIER ORATOR or SANCTIFIER MIRACULIST operative is selected as the valid target of a Shoot action or to fight against during the Fight action.\nSelect one other friendly SANCTIFIER operative (excluding CONFESSOR, MIRACULIST and ORATOR) visible to and within 3\" of that first friendly operative to become the valid target or to be fought against (as appropriate)\ninstead (even if it wouldn't normally be valid for this).\nIf it's the Fight action, treat that other operative as being within the fighting operative's control range for the duration of that action.\nIf it's the Shoot action, that other operative is only in cover or obscured if the original target was.  \n\nThis ploy has no effect if it's the Shoot action and the ranged weapon has the Blast or Torrent weapon rule.",
+      "cpCost": 1
+    }
+  ],
+  "equipments": [
+    {
+      "id": "IMP-SANC-SO",
+      "nameEn": "Sanctification Orbs",
+      "textEn": "Once per turning point, one friendly SANCTIFIER operative (excluding CHERUB, DEATH CULT ASSASSIN and MIRACULIST) can perform the following unique action:  \n\n**SANCTIFICATION ORB (1AP):**\n\n- Select one enemy operative visible to and within 6\" of this operative. That operative and each other enemy operative within 1\" of it takes a doused test.\nFor an operative to take a doused test, roll one D6: on a 3+, it gains one of your Doused tokens.\n- Whenever a friendly SANCTIFIER operative is shooting against an operative that has one of your Doused tokens with a weapon that has the Blaze weapon rule, that weapon also has the Seek weapon rule.\n- After a friendly SANCTIFIER operative uses a weapon that has the Blaze weapon rule against an enemy operative that has one of your Doused tokens, remove that token (even if the Seek weapon rule wasn't used).  \n\n- This operative cannot perform this action while within control range of an enemy operative.\n"
+    },
+    {
+      "id": "IMP-SANC-PS",
+      "nameEn": "Purity Seals",
+      "textEn": "Once per turning point, when a friendly SANCTIFIER operative is shooting or fighting, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+    },
+    {
+      "id": "IMP-SANC-ET",
+      "nameEn": "Ecclesiarchy Texts",
+      "textEn": "In the Ready step of each Strategy phase, roll 3D6: if the result is less than the remaining wounds of a friendly ORATOR operative, you gain 1CP.\nNote that this is done before the Gambit step, so if there isn't a valid ORATOR operative, you cannot use this rule during that turning point (e.g. during the first turning point)."
+    },
+    {
+      "id": "IMP-SANC-ICS",
+      "nameEn": "Imperial Cult Symbols",
+      "textEn": "Once per turning point, when an operative is shooting a friendly SANCTIFIER operative that's benefitting from the SERMON, when you collect your defence dice, you can use this rule.\nIf you do, change one of the attacker's retained critical successes to a normal success (any weapon rules they've already resolved aren't affected, e.g. Piercing Crits)."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "id": "IMP-SANC-TA-MISE",
+      "nameEn": "Ministorum Sermon",
+      "textEn": "STRATEGIC GAMBIT. Select one friendly SANCTIFIER operative. If a friendly CONFESSOR operative hasn't been incapacitated, you must select it.\nUntil you use this STRATEGIC GAMBIT again during the battle, that operative has the ORATOR keyword.  \n\nWhenever a friendly SANCTIFIER operative is within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR), that friendly SANCTIFIER operative is benefitting from the SERMON.  \n\nWhenever a friendly SANCTIFIER operative is activated within 3\" of a friendly ORATOR operative (or 6\" if the ORATOR is a CONFESSOR), that friendly SANCTIFIER operative is benefitting\nfrom the SERMON until the end of that activation (i.e. even if it then moves more than the distance requirement from the ORATOR operative).  \n\nWhenever a friendly SANCTIFIER operative is benefitting from the SERMON, Normal and Critical Dmg of 4 or more inflicts 1 less damage on it."
+    }
+  ],
+  "weaponRules": [
+    {
+      "id": "WR-IMP-SANC-BLAZE",
+      "nameEn": "Blaze",
+      "textEn": "If you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Blaze tokens (if it doesn't already have one).\r Whenever an operative that has one of your Blaze tokens is activated, inflict D3 damage on it. Then that operative's controlling player selects one of the following:\r \r - Roll one D6: on a 3+, remove that token.\r - Subtract 1 from the operative's APL stat until the end of that activation to remove that token.\r ",
+      "sourcePath": "raw.weapon_rules[0]",
+      "sourceTextHash": "36e2d5dcf49e07e28d212bd190dd3d1bc49eee4b12108363de2b51a60655790a"
+    },
+    {
+      "id": "WR-IMP-SANC-TWIN",
+      "nameEn": "Twin Torrent",
+      "textEn": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately). Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book).",
+      "sourcePath": "raw.weapon_rules[1]",
+      "sourceTextHash": "19372fb9a8e375e415e6f738c2bb35c0d0f65c689a3a2fdb6c8034ec996ed265"
+    },
+    {
+      "id": "WR-IMP-SANC-WREATHED",
+      "nameEn": "Wreathed",
+      "textEn": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative.\nDon't select a valid target. Instead, this operative is always the primary target, but only shoot against secondary targets and they cannot be in cover or obscured (in other words, determine Blast from this operative, but this operative isn't affected).",
+      "sourcePath": "raw.weapon_rules[2]",
+      "sourceTextHash": "abaebb0064ca4c5168f111de518108bc4668ec2281bd10e4cc141f30046172ca"
+    }
+  ],
+  "standaloneActions": [],
+  "alternativeTeamAbilitySources": [],
+  "sourceFingerprints": {
+    "rawFileSha256": "04ca1cf8689b768ad5e6cef6d27a080c6064ee46cc0cbe47a4f397540879292c",
+    "version": "February '26",
+    "compositionHash": "d4ec61647c8288275157fa8d83eb96c95466ef5ede2aad152a4f3f81892769ce"
+  }
+}
