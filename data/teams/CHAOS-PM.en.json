@@ -122,7 +122,7 @@
         }
       ],
       "artUrl": "/art/portraits/chaos-pm-champ.webp?v=7e043ea6",
-      "miniUrl": "/art/miniatures/chaos-pm-champ.webp?v=4d9cce8c"
+      "miniUrl": "/art/miniatures/chaos-pm-champ.webp?v=f20ee9eb"
     },
     {
       "id": "CHAOS-PM-MAL",
@@ -255,7 +255,7 @@
         }
       ],
       "artUrl": "/art/portraits/chaos-pm-mal.webp?v=2a790c87",
-      "miniUrl": "/art/miniatures/chaos-pm-mal.webp?v=387fd7b5"
+      "miniUrl": "/art/miniatures/chaos-pm-mal.webp?v=7a3dc4c7"
     },
     {
       "id": "CHAOS-PM-BOMB",
@@ -376,7 +376,7 @@
         }
       ],
       "artUrl": "/art/portraits/chaos-pm-bomb.webp?v=ae52aeda",
-      "miniUrl": "/art/miniatures/chaos-pm-bomb.webp?v=1642aede"
+      "miniUrl": "/art/miniatures/chaos-pm-bomb.webp?v=30991a82"
     },
     {
       "id": "CHAOS-PM-FTR",
@@ -458,7 +458,7 @@
         }
       ],
       "artUrl": "/art/portraits/chaos-pm-ftr.webp?v=f135fa8c",
-      "miniUrl": "/art/miniatures/chaos-pm-ftr.webp?v=d60d045c"
+      "miniUrl": "/art/miniatures/chaos-pm-ftr.webp?v=b2978433"
     },
     {
       "id": "CHAOS-PM-HGNR",
@@ -550,7 +550,7 @@
       ],
       "abilities": [],
       "artUrl": "/art/portraits/chaos-pm-hgnr.webp?v=cb8635f6",
-      "miniUrl": "/art/miniatures/chaos-pm-hgnr.webp?v=e19c390d"
+      "miniUrl": "/art/miniatures/chaos-pm-hgnr.webp?v=2564512f"
     },
     {
       "id": "CHAOS-PM-IB",
@@ -632,7 +632,7 @@
         }
       ],
       "artUrl": "/art/portraits/chaos-pm-ib.webp?v=543a8d2e",
-      "miniUrl": "/art/miniatures/chaos-pm-ib.webp?v=fe5a2867"
+      "miniUrl": "/art/miniatures/chaos-pm-ib.webp?v=1e571220"
     },
     {
       "id": "CHAOS-PM-WAR",
@@ -707,7 +707,7 @@
         }
       ],
       "artUrl": "/art/portraits/chaos-pm-war.webp?v=b789700f",
-      "miniUrl": "/art/miniatures/chaos-pm-war.webp?v=a44ec7ca"
+      "miniUrl": "/art/miniatures/chaos-pm-war.webp?v=ff1ccf8e"
     }
   ],
   "ploys": [

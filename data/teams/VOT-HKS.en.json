@@ -27,8 +27,8 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
@@ -208,7 +208,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-th.webp?v=12a75769",
-      "miniUrl": "/art/miniatures/vot-hks-th.webp?v=8e647b6c"
+      "miniUrl": "/art/miniatures/vot-hks-th.webp?v=30415242"
     },
     {
       "id": "VOT-HKS-DO",
@@ -224,14 +224,14 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
       "modelBox": {
         "totalHeightMm": 34.4,
-        "silhouetteWidthMm": 28.0,
+        "silhouetteWidthMm": 28,
         "headHeightMm": 29.24,
         "torsoRadiusMm": 10.64,
         "sizeSource": "photo-measured"
@@ -297,7 +297,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-do.webp?v=8571a6de",
-      "miniUrl": "/art/miniatures/vot-hks-do.webp?v=08cf0f28"
+      "miniUrl": "/art/miniatures/vot-hks-do.webp?v=3acdf8d3"
     },
     {
       "id": "VOT-HKS-MDC",
@@ -314,14 +314,14 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
       "modelBox": {
-        "totalHeightMm": 42.0,
-        "silhouetteWidthMm": 30.0,
+        "totalHeightMm": 42,
+        "silhouetteWidthMm": 30,
         "headHeightMm": 35.7,
         "torsoRadiusMm": 10.8,
         "sizeSource": "base-tier-fallback"
@@ -377,7 +377,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-mdc.webp?v=ebe86f99",
-      "miniUrl": "/art/miniatures/vot-hks-mdc.webp?v=6f7cdc69"
+      "miniUrl": "/art/miniatures/vot-hks-mdc.webp?v=d812af6e"
     },
     {
       "id": "VOT-HKS-GRN",
@@ -393,8 +393,8 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
@@ -534,7 +534,7 @@
         {
           "id": "VOT-HKS-GRN-SMK",
           "nameEn": "Smoke Grenade",
-          "textEn": "Place one of your Smoke Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that is visible to this operative. The marker creates an area of smoke 1\" horizontally and unlimited height vertically from (but not below) it.\nWhile an operative is wholly within an area of smoke, it is obscured to operatives more than 2\" from it, and vice versa.\nIn addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they\u2019re within 2\" of each other.\nIn the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).\nAn operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.",
+          "textEn": "Place one of your Smoke Grenade markers within 6\" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that is visible to this operative. The marker creates an area of smoke 1\" horizontally and unlimited height vertically from (but not below) it.\nWhile an operative is wholly within an area of smoke, it is obscured to operatives more than 2\" from it, and vice versa.\nIn addition, whenever an operative is shooting an enemy operative wholly within an area of smoke, weapons with the Piercing 2 or Piercing Crits 2 weapon rule have the Piercing 1 or Piercing Crits 1 weapon rule (respectively) instead, unless they’re within 2\" of each other.\nIn the Ready step of the next Strategy phase, roll one D3. Remove that Smoke Grenade marker after a number of activations equal to that D3 have been completed or at the end of the turning point (whichever comes first).\nAn operative cannot perform this action while within control range of an enemy operative, or if you have reached the total number of times your kill team can perform it.",
           "apCost": 1
         },
         {
@@ -545,7 +545,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-grn.webp?v=a86a09f6",
-      "miniUrl": "/art/miniatures/vot-hks-grn.webp?v=69d57e08"
+      "miniUrl": "/art/miniatures/vot-hks-grn.webp?v=7d92bbb7"
     },
     {
       "id": "VOT-HKS-GNR",
@@ -561,8 +561,8 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
@@ -737,7 +737,7 @@
       ],
       "abilities": [],
       "artUrl": "/art/portraits/vot-hks-gnr.webp?v=92c209cf",
-      "miniUrl": "/art/miniatures/vot-hks-gnr.webp?v=281ad1f6"
+      "miniUrl": "/art/miniatures/vot-hks-gnr.webp?v=ff7c686c"
     },
     {
       "id": "VOT-HKS-JMP",
@@ -754,8 +754,8 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
@@ -818,7 +818,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-jmp.webp?v=13a9c89c",
-      "miniUrl": "/art/miniatures/vot-hks-jmp.webp?v=6983fb0a"
+      "miniUrl": "/art/miniatures/vot-hks-jmp.webp?v=4f40ce9d"
     },
     {
       "id": "VOT-HKS-KL",
@@ -834,14 +834,14 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
       "modelBox": {
         "totalHeightMm": 47.2,
-        "silhouetteWidthMm": 28.0,
+        "silhouetteWidthMm": 28,
         "headHeightMm": 40.12,
         "torsoRadiusMm": 10.64,
         "sizeSource": "photo-measured"
@@ -910,7 +910,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-kl.webp?v=4696f620",
-      "miniUrl": "/art/miniatures/vot-hks-kl.webp?v=5f5efb43"
+      "miniUrl": "/art/miniatures/vot-hks-kl.webp?v=c73b071e"
     },
     {
       "id": "VOT-HKS-KOG",
@@ -926,8 +926,8 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
@@ -1002,7 +1002,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-kog.webp?v=d6e01d03",
-      "miniUrl": "/art/miniatures/vot-hks-kog.webp?v=127cd404"
+      "miniUrl": "/art/miniatures/vot-hks-kog.webp?v=eda2e4ff"
     },
     {
       "id": "VOT-HKS-LOK",
@@ -1018,14 +1018,14 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
       "modelBox": {
-        "totalHeightMm": 42.0,
-        "silhouetteWidthMm": 30.0,
+        "totalHeightMm": 42,
+        "silhouetteWidthMm": 30,
         "headHeightMm": 35.7,
         "torsoRadiusMm": 10.8,
         "sizeSource": "base-tier-fallback"
@@ -1094,7 +1094,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-lok.webp?v=d206e697",
-      "miniUrl": "/art/miniatures/vot-hks-lok.webp?v=6e954bdc"
+      "miniUrl": "/art/miniatures/vot-hks-lok.webp?v=4f979424"
     },
     {
       "id": "VOT-HKS-LUG",
@@ -1110,8 +1110,8 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
@@ -1186,7 +1186,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-lug.webp?v=83168f98",
-      "miniUrl": "/art/miniatures/vot-hks-lug.webp?v=71ada2f3"
+      "miniUrl": "/art/miniatures/vot-hks-lug.webp?v=3cf3aeb4"
     },
     {
       "id": "VOT-HKS-WAR",
@@ -1202,14 +1202,14 @@
       ],
       "base": {
         "shape": "round",
-        "longMm": 28.0,
-        "shortMm": 28.0,
+        "longMm": 28,
+        "shortMm": 28,
         "rimHeightMm": 3.5,
         "raw": "28"
       },
       "modelBox": {
         "totalHeightMm": 35.6,
-        "silhouetteWidthMm": 28.0,
+        "silhouetteWidthMm": 28,
         "headHeightMm": 30.26,
         "torsoRadiusMm": 10.64,
         "sizeSource": "photo-measured"
@@ -1272,7 +1272,7 @@
         }
       ],
       "artUrl": "/art/portraits/vot-hks-war.webp?v=b510643e",
-      "miniUrl": "/art/miniatures/vot-hks-war.webp?v=e1048c75"
+      "miniUrl": "/art/miniatures/vot-hks-war.webp?v=284b8127"
     }
   ],
   "ploys": [
@@ -1342,7 +1342,7 @@
     {
       "id": "VOT-HKS-CR",
       "nameEn": "Climbing Rigs",
-      "textEn": "During each friendly HEARTHKYN SALVAGER operative's activation, you can do one of the following:\n\u2022 When that operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).\n\u2022 When that operative is dropping, ignore the vertical distance."
+      "textEn": "During each friendly HEARTHKYN SALVAGER operative's activation, you can do one of the following:\n• When that operative is climbing up, you can treat the vertical distance as 2\" (regardless of how far the operative actually moves vertically).\n• When that operative is dropping, ignore the vertical distance."
     },
     {
       "id": "VOT-HKS-ET",

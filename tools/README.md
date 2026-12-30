@@ -32,6 +32,8 @@ blue plasma pistol, normal upright 3/4 heroic bust angle, smoky gothic ruins
 > `HIGH 45-DEGREE ISOMETRIC TOP-DOWN TABLETOP VIEW (looking down at ~42-48 degrees from above...)` 改成
 > `HIGH ~58-DEGREE ELEVATION TOP-DOWN TABLETOP VIEW (camera ~58 degrees above the horizon / ~32 degrees off vertical, the round base reads as a clear ellipse under the model...)`，
 > 并把 `sand3d.ts` 里的 `k` 从 0.72 改到约 `sin(58°) ≈ 0.85` 重新校准底盘椭圆；3D 战桌视图（`table3d.ts`）默认 pitch 是 `0.74 rad ≈ 42.4°`，不受影响。
+>
+> 补充（2026-12-30）：上游主项目已按 58° 新规范重出了 `AEL-MND`/`CHAOS-PM`/`ORK-KOM`/`TAU-SB`/`VOT-HKS` 五队共 43 张贴片（图集逐格裁切、原生透明底、单张尺寸不一，规范见主项目 `docs/TEAM_ART.md`），并已同步进本仓库；本目录的 45° 脚本只对应更早的 21 张 512×512 贴片。
 
 - 目标：**1:1，1024×1024 出图 → 512×512 RGBA WebP q88**，Flood-Fill 抠纯白底（luma≥228、chroma≤26），2px 羽化 + 白色去污染，底部 488px 处居中贴底
 - 每个干员一条 `desc` + 一条 `base`（底盘尺寸）
