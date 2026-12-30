@@ -24,6 +24,7 @@ data/
 ├─ teams/<ID>.en.json      50 份英文完整队伍数据（干员、武器、规则）
 ├─ locales/zh-CN/teams/    50 份简体中文词条（干员名、武器名、规则名…）
 ├─ locales/zh-CN/core.json 核心规则中文词条
+├─ locales/zh-CN/plugin-supplements.json 插件补充词条
 ├─ core-rules.en.json      核心规则英文
 ├─ rules-ledger.json       规则账本
 ├─ manual-rules-ledger.json 人工校对账本
